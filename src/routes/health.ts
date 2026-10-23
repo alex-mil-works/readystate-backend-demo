@@ -14,6 +14,7 @@ healthRouter.get('/health', async (_req, res, next) => {
       ts: new Date().toISOString(),
       artifacts,
       corsOrigins: env.corsOrigins,
+      accessConfigured: Boolean(env.accessCode),
     });
   } catch (error) {
     next(error);

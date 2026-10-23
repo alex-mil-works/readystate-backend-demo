@@ -41,11 +41,12 @@ Optional: **Deployment branches** → limit to `main` only.
 
 **Settings → Secrets and variables → Actions → Secrets**:
 
-| Name                | Value            |
-| ------------------- | ---------------- |
+| Name                | Value |
+| ------------------- | ----- |
 | `VERCEL_TOKEN`      | Vercel API token |
-| `VERCEL_ORG_ID`     | Team/org ID      |
-| `VERCEL_PROJECT_ID` | Project ID       |
+| `VERCEL_ORG_ID`     | Team/org ID |
+| `VERCEL_PROJECT_ID` | Project ID |
+| `ACCESS_CODE`       | Unlock code for full curriculum (Settings on FE). **Not** a `VITE_*` FE secret — stays on the API only. |
 
 Repository-level secrets are enough. **Important:** if the same secret names exist under **Environment → Production**, those values **override** repository secrets — empty or wrong environment secrets break deploy.
 
@@ -54,7 +55,7 @@ Repository-level secrets are enough. **Important:** if the same secret names exi
 1. CI runs: typecheck → Vitest → `yarn build` (`.courses/` → `artifacts/`)
 2. Job **Deploy to Vercel (approval)** waits on environment **Production**
 3. Open the workflow run → **Review deployments** → **Approve and deploy**
-4. Job runs `vercel build --prod` + `vercel deploy --prebuilt --prod` with `CORS_ORIGIN`
+4. Job runs `vercel build --prod` + `vercel deploy --prebuilt --prod` with `CORS_ORIGIN` + `ACCESS_CODE`
 5. Live API URL appears in the job Summary — use it as FE `VITE_CONTENT_API_URL`
 
 Deploy always uses `--prod` (production Vercel alias).
@@ -96,6 +97,9 @@ Not synced. Vercel project env should stay empty. The deploy job passes `CORS_OR
 
 **FE shows `Failed to fetch` but `/v1/disciplines` is 200 in Vercel logs?**  
 Almost always CORS: response has no `Access-Control-Allow-Origin`. Check `GET /v1/health` → `corsOrigins` must include `https://readystate-frontend-demo.vercel.app`, then redeploy BE after fixing the Variable.
+
+**Access / demo slice**  
+Without a valid unlock token, `GET /v1/courses/...` returns only the first playable stage (`demo: true`). FE stores the token from `POST /v1/access/unlock` in `localStorage` and sends `Authorization: Bearer …`. Secret `ACCESS_CODE` must never be a frontend `VITE_*` variable.
 
 **503 / artifacts not ready?**  
 Build must run `yarn content:compile`. `vercel.json` `buildCommand` is `yarn build`. `includeFiles: artifacts/**` ships compiled JSON with the function.

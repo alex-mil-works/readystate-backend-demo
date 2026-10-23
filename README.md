@@ -46,4 +46,5 @@ Compile when YAML changes — **not** on every `yarn dev` (dev assumes you compi
 | --- | --- |
 | `PORT` | default `3001` |
 | `CORS_ORIGIN` | Allowed browser origins (comma-separated) |
+| `ACCESS_CODE` | Unlock code for full curriculum (unset locally = full access; required in prod) |
 | `COURSES_DIR` | optional override (default `.courses`) |

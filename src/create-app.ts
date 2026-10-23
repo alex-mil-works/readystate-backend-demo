@@ -3,6 +3,7 @@ import cors from 'cors';
 import express, { type Express } from 'express';
 
 import { env } from './env.js';
+import { accessRouter } from './routes/access.js';
 import { contentRouter } from './routes/content.js';
 import { healthRouter } from './routes/health.js';
 
@@ -18,6 +19,7 @@ export function configureApp(app: Express): Express {
   app.use(express.json({ limit: '2mb' }));
 
   app.use('/v1', healthRouter);
+  app.use('/v1', accessRouter);
   app.use('/v1', contentRouter);
 
   app.use((_req, res) => {
