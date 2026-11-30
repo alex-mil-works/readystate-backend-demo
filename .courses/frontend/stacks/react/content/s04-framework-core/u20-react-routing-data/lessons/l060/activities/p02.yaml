@@ -9,12 +9,12 @@ question: Медленный ответ для id=A приходит после 
   id=B. Что увидит экран без отмены?
 choices:
   - id: a
+    text: React отменяет then при смене id сам
+  - id: b
+    text: setLesson сравнивает id внутри ответа всегда
+  - id: c
     text: Урок A может затереть уже показанный B
     correct: true
-  - id: b
-    text: React отменяет then при смене id сам
-  - id: c
-    text: setLesson сравнивает id внутри ответа всегда
   - id: d
     text: Эффект не перезапускается
 explain: Нет abort и нет проверки, что ответ ещё актуален. Cleanup как раз для этого.

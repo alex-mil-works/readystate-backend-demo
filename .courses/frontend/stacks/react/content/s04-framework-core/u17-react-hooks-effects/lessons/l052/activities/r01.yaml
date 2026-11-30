@@ -5,12 +5,12 @@ prompt: Хук `useDocumentTitle(title)` ставит title и в cleanup воз
   старый. Куда его вызывать?
 options:
   - id: a
+    text: Внутри обработчика клика
+  - id: b
+    text: В условии после раннего return
+  - id: c
     text: С верхнего уровня компонента, рядом с другими хуками
     correct: true
-  - id: b
-    text: Внутри обработчика клика
-  - id: c
-    text: В условии после раннего return
   - id: d
     text: В обычном map без компонента
 explain: Иначе слоты и линтер зависимостей не работают.

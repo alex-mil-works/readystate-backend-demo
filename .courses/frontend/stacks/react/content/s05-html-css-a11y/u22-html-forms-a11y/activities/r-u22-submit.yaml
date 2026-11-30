@@ -4,12 +4,21 @@ phase: revision
 prompt: Иконка внутри формы не должна её отправлять. Какой type?
 options:
   - id: a
+    text: submit
+  - id: b
     text: button
     correct: true
-  - id: b
-    text: submit
   - id: c
     text: можно опустить
   - id: d
     text: reset на каждое поле
-explain: Кнопка без type в form — submit.
+explain: Кнопка без type в form — submit. Для «не отправлять» нужен type=button.
+hints:
+  - title: По умолчанию
+    markdown: Внутри form кнопка без type ведёт себя как submit.
+tags:
+  - a11y
+  - html
+reinforces:
+  - L065-html-native-forms
+source: original

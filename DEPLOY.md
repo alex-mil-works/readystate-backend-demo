@@ -30,3 +30,4 @@ docker run --rm -p 3001:3001 \
 | ------------- | ----- |
 | `PORT`        | default `3001` (local / Docker) |
 | `CORS_ORIGIN` | comma-separated FE origins (**required in prod**) |
+| `ACCESS_CODE` | unlock code for full curriculum (optional locally; **required in prod deploy**) |

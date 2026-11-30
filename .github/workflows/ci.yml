@@ -177,9 +177,16 @@ jobs:
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
           CORS_ORIGIN: ${{ vars.CORS_ORIGIN }}
+          ACCESS_CODE: ${{ secrets.ACCESS_CODE }}
         run: |
+          test -n "$ACCESS_CODE" || {
+            echo "::error::Set repository Secret ACCESS_CODE (unlock code for full curriculum)"
+            exit 1
+          }
           # Express reads process.env at runtime — pass via --env (not only build-time .env files)
-          url=$(vercel deploy --prebuilt --prod --token="$VERCEL_TOKEN" --env "CORS_ORIGIN=$CORS_ORIGIN")
+          url=$(vercel deploy --prebuilt --prod --token="$VERCEL_TOKEN" \
+            --env "CORS_ORIGIN=$CORS_ORIGIN" \
+            --env "ACCESS_CODE=$ACCESS_CODE")
           echo "url=$url" >> "$GITHUB_OUTPUT"
           echo "Deployed to $url"
 

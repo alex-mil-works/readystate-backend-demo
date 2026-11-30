@@ -4,12 +4,21 @@ phase: revision
 prompt: Пустой input required внутри form. Что сделает браузер на submit без JS?
 options:
   - id: a
+    text: Отправит пустоту
+  - id: b
+    text: Удалит label
+  - id: c
     text: Остановит отправку
     correct: true
-  - id: b
-    text: Отправит пустоту
-  - id: c
-    text: Удалит label
   - id: d
     text: Поставит tabindex 1
 explain: required останавливает отправку до вашего скрипта.
+hints:
+  - title: Платформа
+    markdown: Сообщение браузера грубое, но проверка уже есть без библиотеки.
+tags:
+  - a11y
+  - html
+reinforces:
+  - L065-html-native-forms
+source: original

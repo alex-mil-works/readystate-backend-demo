@@ -4,12 +4,12 @@ phase: revision
 prompt: Счётчик видимых строк нужен в двух местах. Куда его писать?
 options:
   - id: a
+    text: В state, который эффект догоняет
+  - id: b
+    text: В key списка
+  - id: c
     text: В константу рендера от уже отфильтрованного списка
     correct: true
-  - id: b
-    text: В state, который эффект догоняет
-  - id: c
-    text: В key списка
   - id: d
     text: В document.title
 explain: Производное не хранят.

@@ -1,0 +1,34 @@
+id: r-s04-abort-data-bridge
+kind: single_choice
+phase: revision
+prompt: >-
+  Пользователь ушёл с урока A на B. Запрос A ещё в полёте. Что связывает
+  AbortController в fetch и cleanup эффекта загрузки?
+options:
+  - id: a
+    text: Abort нужен только при unmount, смена id его не касается
+  - id: b
+    text: React сам отменяет then при смене JSX
+  - id: c
+    text: >-
+      Тот же signal/abort, что и у fetch: cleanup эффекта вызывает abort, чтобы
+      поздний ответ A не затёр B и не попал в error B
+    correct: true
+  - id: d
+    text: Достаточно флага «смонтирован» — сеть можно не трогать
+explain: >-
+  AbortController из JS (fetch) и cleanup эффекта — одна отмена: оборвать прошлый
+  запрос при смене id/unmount, а AbortError не маскировать под ошибку нового экрана.
+hints:
+  - title: L026 → L060
+    markdown: >-
+      L026: abort + имя ошибки. L060: эффект зависит от id, в cleanup — abort;
+      catch игнорирует aborted signal.
+tags:
+  - react
+  - fetch
+  - data
+reinforces:
+  - L026-js-fetch-abort
+  - L060-react-data-loading
+source: original

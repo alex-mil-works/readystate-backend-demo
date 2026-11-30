@@ -2,8 +2,8 @@ id: L058-react-render-profiling
 order: 58
 title: Профилирование рендеров и выбор оптимизаций
 titleEn: Profiling Renders and Choosing Optimizations
-essence: Сначала узнайте, кто рендерится и почему. Оптимизация без замера прячет
-  state не там и плодит memo.
+essence: Сначала профиль — много дешёвых vs один дорогой коммит. Одно
+  вмешательство и отменяющий замер; memo без этого прячет state не там.
 depth: perf
 required: true
 insights:
@@ -13,5 +13,6 @@ activities:
   - activities/p01.yaml
   - activities/p02.yaml
   - activities/p03.yaml
+  - activities/p04.yaml
   - activities/r01.yaml
   - activities/i01-phrasing.yaml

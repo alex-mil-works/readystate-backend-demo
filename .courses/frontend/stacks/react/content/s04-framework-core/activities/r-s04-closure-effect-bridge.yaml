@@ -1,0 +1,34 @@
+id: r-s04-closure-effect-bridge
+kind: single_choice
+phase: revision
+prompt: >-
+  Эффект с `[]` ставит interval и логирует `count` из рендера. Count уже 5, в
+  консоли всё ещё 0. Какой общий механизм это объясняет?
+options:
+  - id: a
+    text: React запрещает читать state внутри setInterval
+  - id: b
+    text: >-
+      Замыкание держит binding первого рендера; пустые deps не
+      пересоздают эффект — тот же принцип, что у JS-замыкания на переменную
+    correct: true
+  - id: c
+    text: Cleanup всегда подставляет актуальное значение в старый колбэк
+  - id: d
+    text: count живёт только в DOM, не в замыкании
+explain: >-
+  Колбэк interval закрыл переменную первого запуска. Без count в deps эффект не
+  перезапускается — как замыкание на старый binding в обычном JS.
+hints:
+  - title: L009 → L051
+    markdown: >-
+      L009: функция + лексическое окружение. L051: эффект с [] — одноразовое
+      замыкание; deps и cleanup обновляют подписку.
+tags:
+  - react
+  - closures
+  - effects
+reinforces:
+  - L009-js-closures
+  - L051-react-effects-cleanup
+source: original

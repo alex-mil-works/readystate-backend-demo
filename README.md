@@ -21,9 +21,12 @@ Production-style: `yarn start` (compiles first via `prestart`). Deploy: [`.githu
 | --- | --- |
 | `GET /v1/health` | `{ ok, artifacts }` — `503` if not compiled |
 | `GET /v1/disciplines` | `{ roles }` |
-| `GET /v1/courses/:roleId/:stackId` | `{ course }` |
+| `GET /v1/courses/:roleId/:stackId` | `{ course }` — demo slice or full (see Access) |
+| `POST /v1/access/unlock` | `{ code }` → `{ token }` (HMAC bearer for full curriculum) |
 
-Access limits come later. For now the API serves the full compiled curriculum to the frontend.
+### Access
+
+Without unlock, `GET /v1/courses/...` returns the **first playable stage** only (course-level pools dropped). With a valid bearer from `ACCESS_CODE` (Settings unlock on FE), the full course is returned. Locally, if `ACCESS_CODE` is unset, the API serves the **full** curriculum; production deploy requires the secret.
 
 ## Content
 
@@ -40,10 +43,32 @@ yarn typecheck
 
 Compile when YAML changes — **not** on every `yarn dev` (dev assumes you compiled once).
 
+### React Frontend (current)
+
+- Required map authored: S01–S08 (8 stages, 39 units, 118 lessons). Optional U39 / U41 not written.
+- Pools: unit / stage / course activities; review eligibility = every `reinforces` lesson completed.
+- Recent content work: U16–U17 option honesty + Speak cards; orphan `reinforces` on S05 pool items; deepen L058 / L060 / L093; JS↔React bridges (L009↔L051, L026↔L060).
+- Compile counts drift with authoring — see `yarn content:compile` output (do not hard-code in docs).
+
+### Other stacks
+
+- QA Automation Java: S01 authored; later stages are empty skeletons.
+- Angular, Vue, QA Python, QA TypeScript: listed in the catalog, not authored.
+
 ## Env
 
 | Variable | Meaning |
 | --- | --- |
 | `PORT` | default `3001` |
 | `CORS_ORIGIN` | Allowed browser origins (comma-separated) |
+| `ACCESS_CODE` | Unlock code for full curriculum (unset locally = full course; deploy workflow requires it in prod) |
 | `COURSES_DIR` | optional override (default `.courses`) |
+
+## Worklog
+
+| When | What |
+| --- | --- |
+| 2026-10 | Content API + compiler; React S02–S08 required map in `.courses/` |
+| 2026-10 | Demo first-stage slice + `ACCESS_CODE` unlock; Vercel CI deploy |
+| 2026-11 | Content honesty: U16–U17 Speak/options; L058/L060/L093 deepen; bridges; S05 `reinforces` |
+| Next | Further roll-out only from practice; Flask/Express after FE STATUS gate |

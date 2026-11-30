@@ -31,9 +31,21 @@ const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'
  * Local: run via yarn from repo root. Vercel: `includeFiles` lands under `/var/task`.
  * Prefer cwd over `import.meta.url` so a bundled entry still finds compiled JSON.
  */
+function optionalSecret(name: string): string | undefined {
+  const raw = process.env[name];
+  if (raw === undefined) return undefined;
+  const trimmed = raw.trim();
+  return trimmed === '' ? undefined : trimmed;
+}
+
 export const env = {
   port: requiredInt('PORT', 3001),
   corsOrigins: parseCorsOrigins(process.env.CORS_ORIGIN),
+  /**
+   * Unlock code for full curriculum. When unset (typical local), API serves full courses.
+   * Production: set via `vercel deploy --env ACCESS_CODE=…` from GitHub Secret.
+   */
+  accessCode: optionalSecret('ACCESS_CODE'),
   repoRoot,
   artifactsDir: path.join(process.cwd(), ARTIFACTS_DIR_RELATIVE),
 };

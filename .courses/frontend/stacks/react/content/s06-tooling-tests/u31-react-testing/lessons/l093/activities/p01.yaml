@@ -4,10 +4,10 @@ phase: practice
 prompt: Как найти кнопку «Сохранить» в тесте?
 options:
   - id: a
+    text: По классу .btn-primary
+  - id: b
     text: По роли button и доступному имени
     correct: true
-  - id: b
-    text: По классу .btn-primary
   - id: c
     text: По числу вызовов useState
   - id: d
