@@ -4,10 +4,10 @@ phase: practice
 prompt: Как отличить первую загрузку от ошибки, если оба раза данных ещё нет?
 options:
   - id: a
+    text: По длине JSX
+  - id: b
     text: Отдельным status, а не одним null
     correct: true
-  - id: b
-    text: По длине JSX
   - id: c
     text: По key маршрута
   - id: d

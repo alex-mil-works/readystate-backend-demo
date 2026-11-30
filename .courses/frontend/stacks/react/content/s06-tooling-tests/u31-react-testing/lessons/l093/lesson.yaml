@@ -3,15 +3,17 @@ order: 93
 title: "Тесты компонента: Testing Library"
 titleEn: Component Tests with Testing Library
 essence: "Компонент проверяют так, как его видит человек: роль, имя, текст.
-  Состояние хука и классы — не контракт."
+  Асинхронный статус — findBy, не синхронный getBy. Классы и хуки — не контракт."
 depth: application
 required: true
 insights:
   - insights/01-role.md
   - insights/02-integration.md
+  - insights/03-async-queries.md
 activities:
   - activities/p01.yaml
   - activities/p02.yaml
   - activities/p03.yaml
+  - activities/p04.yaml
   - activities/r01.yaml
   - activities/i01-phrasing.yaml

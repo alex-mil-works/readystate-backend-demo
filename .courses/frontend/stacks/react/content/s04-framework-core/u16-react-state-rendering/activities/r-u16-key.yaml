@@ -4,14 +4,14 @@ phase: revision
 prompt: Список переставляют, у строки есть локальный черновик. Какой key?
 options:
   - id: a
+    text: Индекс после сортировки
+  - id: b
+    text: Math.random() каждый рендер
+  - id: c
+    text: Длина имени
+  - id: d
     text: Стабильный id сущности
     correct: true
-  - id: b
-    text: Индекс после сортировки
-  - id: c
-    text: Math.random() каждый рендер
-  - id: d
-    text: Длина имени
 explain: Индекс и random не сохраняют личность строки.
 hints:
   - title: Тип

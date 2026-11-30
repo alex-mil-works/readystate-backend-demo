@@ -14,10 +14,10 @@ code: |-
 question: Почему `LessonMap` участвует в рендере при вводе, даже без props от q?
 choices:
   - id: a
+    text: setQ написан в LessonMap
+  - id: b
     text: Родитель Page рендерится из-за своего state и снова вызывает LessonMap
     correct: true
-  - id: b
-    text: setQ написан в LessonMap
   - id: c
     text: useState всегда рендерит соседей через Context
   - id: d

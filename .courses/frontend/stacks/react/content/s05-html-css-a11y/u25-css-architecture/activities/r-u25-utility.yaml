@@ -4,12 +4,20 @@ phase: revision
 prompt: Что утилита отступа не заменяет?
 options:
   - id: a
+    text: gap
+  - id: b
+    text: класс модуля
+  - id: c
+    text: Шкалу темы
+  - id: d
     text: Тег кнопки или ссылки и доступное имя
     correct: true
-  - id: b
-    text: Шкалу темы
-  - id: c
-    text: gap
-  - id: d
-    text: класс модуля
 explain: Утилита задаёт шаг темы. Роль элемента она не создаёт.
+hints:
+  - title: Семантика
+    markdown: p-4 на div не делает его кнопкой и не даёт имени для скринридера.
+tags:
+  - css
+reinforces:
+  - L075-css-tailwind
+source: original

@@ -10,12 +10,12 @@ code: |-
 question: Почему такой апдейт ненадёжен?
 choices:
   - id: a
+    text: spread запрещён в React
+  - id: b
+    text: name нельзя хранить в state
+  - id: c
     text: Мутируется текущий объект, ссылка та же, прошлый снимок тоже меняется
     correct: true
-  - id: b
-    text: spread запрещён в React
-  - id: c
-    text: name нельзя хранить в state
   - id: d
     text: setUser ждёт только число
 explain: Нужен новый объект. Иначе нечего сравнить с прошлым рендером.

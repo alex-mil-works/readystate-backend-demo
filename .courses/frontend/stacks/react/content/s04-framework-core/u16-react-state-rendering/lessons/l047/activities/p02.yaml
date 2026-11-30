@@ -9,10 +9,10 @@ code: |-
 question: Чему будет равен счётчик после клика, если до него был 0?
 choices:
   - id: a
+    text: "1"
+  - id: b
     text: "2: каждый updater видит результат предыдущего"
     correct: true
-  - id: b
-    text: "1"
   - id: c
     text: "0"
   - id: d

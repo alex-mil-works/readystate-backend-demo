@@ -105,8 +105,8 @@ describe.skipIf(!hasFrontendCurriculum)('content-compiler frontend react', () =>
     expect(result.emptyStageCount).toBe(0);
     expect(result.unitCount).toBe(39);
     expect(result.lessonCount).toBe(118);
-    expect(result.activityCount).toBe(598);
-    expect(result.poolCount).toBe(190);
+    expect(result.activityCount).toBe(601);
+    expect(result.poolCount).toBe(195);
     expect(result.outPath).toMatch(/artifacts\/frontend\/react\/course\.json$/);
   });
 

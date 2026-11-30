@@ -4,14 +4,14 @@ phase: revision
 prompt: Почему хук нельзя вызывать под if?
 options:
   - id: a
+    text: if запрещён в JSX
+  - id: b
+    text: useState тогда становится props
+  - id: c
+    text: Так начальное значение обновляется из props
+  - id: d
     text: Слоты съедут, и state попадёт не в ту переменную
     correct: true
-  - id: b
-    text: if запрещён в JSX
-  - id: c
-    text: useState тогда становится props
-  - id: d
-    text: Так начальное значение обновляется из props
 explain: Порядок вызовов между рендерами постоянный.
 hints:
   - title: Старт

@@ -4,12 +4,12 @@ phase: revision
 prompt: Эффект с пустым массивом логирует count раз в секунду. Count уже 3. Что в логе?
 options:
   - id: a
+    text: "3"
+  - id: b
+    text: Интервал сам подписан на state
+  - id: c
     text: 0, снимок первого запуска
     correct: true
-  - id: b
-    text: "3"
-  - id: c
-    text: Интервал сам подписан на state
   - id: d
     text: cleanup подставляет новое число
 explain: Зависимости перечисляют прочитанные значения.

@@ -4,12 +4,12 @@ phase: revision
 prompt: Куда класть fetch по кнопке «Сохранить»?
 options:
   - id: a
+    text: В эффект без зависимостей
+  - id: b
+    text: В тело рендера
+  - id: c
     text: В обработчик submit
     correct: true
-  - id: b
-    text: В эффект без зависимостей
-  - id: c
-    text: В тело рендера
   - id: d
     text: В key кнопки
 explain: Событие — не синхронизация. Эффект легко отправит форму ещё раз.

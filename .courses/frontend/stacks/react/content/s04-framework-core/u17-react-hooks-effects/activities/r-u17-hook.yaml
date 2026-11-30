@@ -4,12 +4,12 @@ phase: revision
 prompt: Два компонента вызвали useToggle. Их boolean…
 options:
   - id: a
+    text: всегда равны
+  - id: b
+    text: живут в одном Context
+  - id: c
     text: независимы
     correct: true
-  - id: b
-    text: всегда равны
-  - id: c
-    text: живут в одном Context
   - id: d
     text: сбрасываются при любом рендере соседа
 explain: Каждый вызов хука — свои слоты.
