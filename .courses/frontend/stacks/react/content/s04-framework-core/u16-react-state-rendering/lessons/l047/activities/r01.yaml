@@ -3,13 +3,13 @@ kind: single_choice
 phase: revision
 prompt: Когда обязателен функциональный updater?
 options:
+  - id: c
+    text: Следующее значение считают из предыдущего state
+    correct: true
   - id: a
     text: Всегда, иначе React не батчит
   - id: b
     text: Только в эффектах
-  - id: c
-    text: Следующее значение считают из предыдущего state
-    correct: true
   - id: d
     text: Когда передают props
 explain: От абсолютного следующего значения достаточно `setN(1)`. От «текущее

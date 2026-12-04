@@ -1,9 +1,8 @@
 id: L060-react-data-loading
 order: 60
-title: Загрузка данных, ошибки и pending UI
+title: "Загрузка данных при смене маршрута"
 titleEn: Data Loading, Errors, and Pending UI
-essence: Запрос из эффекта отменяется в cleanup. Abort прошлого id не маскируют
-  под ошибку текущего. Экран явно показывает pending, error или data.
+essence: "При смене маршрута экран должен показывать результат текущего запроса. Отмена предыдущего запроса и ошибка нового требуют разной обработки."
 depth: application
 required: true
 insights:

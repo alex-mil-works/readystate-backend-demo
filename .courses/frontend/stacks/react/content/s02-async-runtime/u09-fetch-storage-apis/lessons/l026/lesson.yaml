@@ -1,6 +1,6 @@
 id: L026-js-fetch-abort
 order: 26
-title: Семантика Fetch, HTTP errors и Abort
+title: "Ошибки HTTP и отмена запроса fetch"
 titleEn: Fetch Semantics, HTTP Errors & Abort
 essence: >-
   fetch отклоняет промис на сбое сети, не на статусе 404 или 500. Отмена — отдельный signal, а не игнор опоздавшего then.

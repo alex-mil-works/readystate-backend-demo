@@ -10,14 +10,13 @@ code: |
   console.log(user.name);
 question: Что выведет?
 choices:
-  - id: a
-    text: "'Alice'"
   - id: b
     text: "'Bob'"
     correct: true
+  - id: a
+    text: "'Alice'"
   - id: c
     text: undefined
   - id: d
     text: TypeError
-explain: |
-  Объекты передаются по ссылке. `obj` внутри функции — та же ссылка на объект в heap, что и `user`. Мутация видна снаружи.
+explain: "Параметр obj получил копию ссылки на user. Запись в obj.name изменила тот же объект, который затем читает вызывающий код."

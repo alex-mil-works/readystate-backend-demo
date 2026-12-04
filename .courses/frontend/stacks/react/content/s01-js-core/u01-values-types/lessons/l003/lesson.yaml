@@ -1,9 +1,8 @@
 id: L003-js-equality-coercion
 order: 3
-title: Равенство, coercion и sameness
+title: "Сравнение значений и приведение типов"
 titleEn: Equality, Coercion & Sameness
-essence: >-
-  `==` vs `===` vs `Object.is` и таблица sameness. Predict-output и abstract equality.
+essence: "Строгое и нестрогое равенство по-разному сравнивают значения разных типов. Object.is отдельно различает знаки нуля и считает два NaN одинаковыми."
 depth: application
 required: true
 

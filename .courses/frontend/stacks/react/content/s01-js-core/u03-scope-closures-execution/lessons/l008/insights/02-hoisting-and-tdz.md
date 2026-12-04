@@ -1,11 +1,11 @@
 ---
 id: i02
 kind: insight
-title: Hoisting и TDZ
+title: "Объявление и инициализация"
 minutes: 5
 ---
 
-# Hoisting и Temporal Dead Zone
+# Объявление и инициализация
 
 ## Что такое hoisting
 

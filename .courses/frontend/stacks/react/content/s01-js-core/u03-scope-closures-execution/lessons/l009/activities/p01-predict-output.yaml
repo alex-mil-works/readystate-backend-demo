@@ -11,11 +11,11 @@ code: |
   console.log(outer()());
 question: Что выведет `outer()()`?
 choices:
-  - id: a
-    text: '10'
   - id: b
     text: '20'
     correct: true
+  - id: a
+    text: '10'
   - id: c
     text: undefined
   - id: d

@@ -1,22 +1,18 @@
 ---
 id: i02
 kind: insight
-title: Holes vs empty slots
+title: "Пропуск в массиве и значение undefined"
 minutes: 2
 ---
 
-# Holes vs empty slots
+# Пропуск в массиве и значение undefined
 
-**Hole** (пропуск) — отсутствующий элемент: `const a = [1, , 3]` или `delete a[1]`.
-
-- `forEach`, `map`, `filter` **пропускают** holes.
-- `for...of` и spread **видят** holes как `undefined` (или пропуск в некоторых случаях — проверяйте версию).
-
+У массива `[1, , 3]` длина 3, но собственного элемента с индексом 1 нет. У массива `[1, undefined, 3]` этот элемент есть.
 ```js
-[1, , 3].map((x) => x * 2); // [2, empty, 6] — callback не вызван для hole
-Array.from([1, , 3]); // [1, undefined, 3]
+const slots = [1, , 3];
+Object.hasOwn(slots, 1);         // false
+slots.map(n => n * 2);           // [2, <пропуск>, 6]
+[...slots];                      // [1, undefined, 3]
+JSON.stringify(slots);           // "[1,null,3]"
 ```
-
-## Production note
-
-API и JSON не имеют holes — это артефакт sparse arrays. В UI-коде лучше `.filter(Boolean)` или явные `undefined`.
+У обычного массива `map`, `filter` и `forEach` пропускают отсутствующие элементы. Итератор массива при обходе такой позиции возвращает `undefined`. Если в данных нужно сохранить нули и пустые строки, проверяйте условие явно: `filter(Boolean)` удалит и их.

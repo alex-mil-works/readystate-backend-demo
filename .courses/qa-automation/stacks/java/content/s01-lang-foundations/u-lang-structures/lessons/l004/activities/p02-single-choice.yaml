@@ -4,11 +4,11 @@ phase: practice
 prompt: |
   Какой метод в test helper предпочтительнее?
 options:
-  - id: a
-    text: '`void runEverything()` на 150 строк — login, API, DB, assert'
   - id: b
     text: '`loginAs(user)` + `fetchOrder(id)` + отдельные asserts в тесте'
     correct: true
+  - id: a
+    text: '`void runEverything()` на 150 строк — login, API, DB, assert'
   - id: c
     text: Один static метод с 12 boolean флагами поведения
   - id: d

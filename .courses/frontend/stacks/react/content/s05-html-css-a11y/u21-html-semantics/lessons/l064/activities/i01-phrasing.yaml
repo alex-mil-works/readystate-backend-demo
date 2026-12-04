@@ -1,7 +1,7 @@
 id: i01
 kind: interview_phrasing
 phase: phrasing
-prompt: Что должно быть у документа до вашего JavaScript?
+prompt: "Объясните вслух, какая информация должна быть доступна до загрузки скриптов и как её передаёт HTML."
 rubric: |-
   Ожидаемые пункты:
   - lang и осмысленный title

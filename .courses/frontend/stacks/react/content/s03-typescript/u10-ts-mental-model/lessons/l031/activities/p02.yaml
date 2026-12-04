@@ -2,20 +2,17 @@ id: p02
 kind: predict_output
 phase: practice
 code: |-
-  function fail(message: string): never {
-    throw new Error(message);
+  function assertNever(value: never): never {
+    throw new Error('Неизвестный вариант: ' + value);
   }
   function label(kind: 'a' | 'b') {
     switch (kind) {
-      case 'a':
-        return 'A';
-      case 'b':
-        return 'B';
-      default:
-        return fail('unexpected');
+      case 'a': return 'A';
+      case 'b': return 'B';
+      default: return assertNever(kind);
     }
   }
-question: Зачем в `default` возврат типа `never`?
+question: "Зачем передавать kind функции с параметром типа never?"
 choices:
   - id: a
     text: Если в union появится новый член, эта ветка перестанет компилироваться
@@ -26,5 +23,4 @@ choices:
     text: Так `label` начинает возвращать `any`
   - id: d
     text: Компилятор пропускает `default` только с `any`
-explain: Исчерпывающий `switch` плюс `never` подсвечивает забытый вариант на
-  этапе сборки.
+explain: "После обработки обоих вариантов kind имеет тип never. При добавлении варианта без соответствующей ветки тип аргумента перестанет подходить. Один лишь возвращаемый тип never такой проверки не даёт."

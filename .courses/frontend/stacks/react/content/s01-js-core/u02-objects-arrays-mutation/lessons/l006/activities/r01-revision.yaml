@@ -4,11 +4,11 @@ phase: revision
 prompt: |
   Что безопаснее для React state: `items.push(x)` или `setItems([...items, x])`?
 options:
-  - id: a
-    text: '`push` — быстрее и React сам отследит'
   - id: b
     text: '`[...items, x]` — новая ссылка, immutability'
     correct: true
+  - id: a
+    text: '`push` — быстрее и React сам отследит'
   - id: c
     text: Оба эквивалентны при functional update
   - id: d
@@ -19,6 +19,6 @@ hints:
   - title: Immutable update
     markdown: |
       `setItems([...items, x])` или `setItems((prev) => [...prev, x])` — типичный паттерн.
-  - title: Anti-pattern
+  - title: Типичная ошибка
     markdown: |
       `items.push(x); setItems(items)` — та же ссылка, баг в списках и memo.

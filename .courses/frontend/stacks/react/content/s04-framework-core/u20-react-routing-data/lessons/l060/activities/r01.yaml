@@ -3,14 +3,14 @@ kind: single_choice
 phase: revision
 prompt: Почему «не вызывать setState, если размонтировались» слабее abort?
 options:
-  - id: a
-    text: setState после unmount официально обновляет соседний экран
-  - id: b
-    text: abort не существует у fetch
   - id: c
     text: Запрос всё равно дорабатывает и может записать данные, если проверка
       опоздала
     correct: true
+  - id: a
+    text: setState после unmount официально обновляет соседний экран
+  - id: b
+    text: abort не существует у fetch
   - id: d
     text: Эффект нельзя вешать на id
 explain: Отмена останавливает работу. Флаг «я ещё смонтирован» только молчит в конце.

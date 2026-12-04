@@ -1,23 +1,25 @@
 ---
 id: i02
 kind: insight
-title: Отмена через AbortSignal
+title: "Как отменить запрос"
 minutes: 3
 ---
 
-# Отмена через AbortSignal
+# Как отменить запрос
 
-`AbortController` отдаёт `signal`. Его передают в `fetch`. `controller.abort()` отклоняет промис с `DOMException`, у которого `name === 'AbortError'`.
-
-Игнорировать результат в `then` — не отмена. Запрос доработает, а поздний `setState` запишет данные уже ушедшего экрана.
-
+Передайте сигнал в запрос до его запуска. В этом примере пользователь может отменить загрузку, пока ответ или его тело ещё читаются:
 ```js
 const controller = new AbortController();
-const res = await fetch(url, { signal: controller.signal });
-// на уходе со страницы:
-controller.abort();
+const loading = fetch(url, { signal: controller.signal })
+  .then(response => {
+    if (!response.ok) throw new Error('HTTP ' + response.status);
+    return response.json();
+  });
+cancelButton.onclick = () => controller.abort();
+try {
+  showData(await loading);
+} catch (error) {
+  if (!controller.signal.aborted) showError(error);
+}
 ```
-
-Один `signal` можно отдать нескольким `fetch`. Повторный `abort` безопасен. Для нового запроса нужен **новый** controller: aborted signal уже не «отпускается».
-
-В эффекте React cleanup как раз место для `abort`, иначе гонка двух ответов решается не сетью, а тем, кто последним записал стейт.
+Для `abort()` без аргумента обычная причина отмены — `AbortError`. Уже завершённый промис не меняет своего результата. Сигнал остаётся отменённым, поэтому следующему запросу понадобится новый контроллер.

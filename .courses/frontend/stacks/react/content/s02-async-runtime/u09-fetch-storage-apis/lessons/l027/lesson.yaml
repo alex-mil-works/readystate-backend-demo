@@ -1,9 +1,8 @@
 id: L027-js-storage-blobs
 order: 27
-title: localStorage, Files, Blobs и границы данных
+title: "localStorage, File и Blob"
 titleEn: localStorage, Files, Blobs & Data Boundaries
-essence: >-
-  localStorage — синхронные строки в origin, не сейф. Файл в браузере — Blob, а объектный URL нужно освобождать.
+essence: "localStorage хранит строки в пределах источника. File расширяет Blob сведениями о файле, а созданный для предпросмотра объектный URL можно освободить."
 depth: application
 required: true
 

@@ -7,11 +7,11 @@ source: original
 prompt: |
   Когда `Object.is(a, b)` может отличаться от `a === b`?
 options:
-  - id: a
-    text: Никогда — это синонимы
   - id: b
     text: Для NaN и для различения +0 / -0
     correct: true
+  - id: a
+    text: Никогда — это синонимы
   - id: c
     text: Только при сравнении строк разной длины
   - id: d

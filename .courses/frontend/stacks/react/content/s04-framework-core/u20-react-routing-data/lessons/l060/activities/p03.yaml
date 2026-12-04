@@ -3,13 +3,13 @@ kind: single_choice
 phase: practice
 prompt: Запрос стартует из эффекта по id урока в адресе. Что вернуть из эффекта?
 options:
+  - id: d
+    text: Функцию, которая вызовет abort у текущего запроса
+    correct: true
   - id: a
     text: "Ничего: сеть умрёт вместе с компонентом сама"
   - id: b
     text: Новый setState со старым уроком
   - id: c
     text: Только console.log
-  - id: d
-    text: Функцию, которая вызовет abort у текущего запроса
-    correct: true
 explain: Смена id и unmount должны оборвать прошлый signal.

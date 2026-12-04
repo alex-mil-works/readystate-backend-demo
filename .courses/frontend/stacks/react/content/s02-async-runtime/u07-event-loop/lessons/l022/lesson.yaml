@@ -1,6 +1,6 @@
 id: L022-js-long-tasks-raf
 order: 22
-title: Long Tasks, requestAnimationFrame и отзывчивость
+title: "Длинные задачи и отзывчивость интерфейса"
 titleEn: Long Tasks, rAF & Responsiveness
 essence: >-
   Пока стек занят дольше кадра, ввод и отрисовка стоят. rAF не режет синхронную работу — отдать поток можно только вернувшись из задачи.

@@ -1,6 +1,6 @@
 id: L053-react-controlled-inputs
 order: 53
-title: События и controlled inputs
+title: "События форм и управляемые поля"
 titleEn: Events and Controlled Inputs
 essence: Controlled-поле читает value из state и пишет каждое изменение обратно.
   Без onChange такое поле только для чтения.

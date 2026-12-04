@@ -1,11 +1,11 @@
 ---
 id: i02
 kind: insight
-title: Nullish coalescing и NaN
+title: "Значение по умолчанию и проверка NaN"
 minutes: 3
 ---
 
-# `??` и `||`
+# Значение по умолчанию и проверка NaN
 
 **Logical OR (`||`)** возвращает первый **truthy** операнд:
 

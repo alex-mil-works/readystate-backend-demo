@@ -30,42 +30,41 @@ const ChoiceOptionSchema = v.object({
 
 export type ChoiceOption = v.InferOutput<typeof ChoiceOptionSchema>;
 
-const withOneCorrect = <T extends { options: ChoiceOption[] } | { choices: ChoiceOption[] }>(
-  label: string,
-) =>
-  v.check((entry: T) => {
-    const options = 'options' in entry ? entry.options : entry.choices;
-    return options.some((option) => option.correct === true);
-  }, `${label} must have exactly one option with correct: true`);
-
-export const SingleChoiceActivitySchema = v.pipe(
-  v.object({
-    id: v.string(),
-    kind: v.literal('single_choice'),
-    phase: ActivityPhaseSchema,
-    prompt: v.string(),
-    options: v.pipe(v.array(ChoiceOptionSchema), v.minLength(2)),
-    explain: v.string(),
-    ...ActivityMetaFields,
-  }),
-  withOneCorrect('single_choice'),
+const AuthoredChoicesSchema = v.pipe(
+  v.array(ChoiceOptionSchema),
+  v.minLength(2),
+  v.check(
+    (options) => options[0]?.correct === true && options.slice(1).every((option) => !option.correct),
+    'Only the first option must have correct: true',
+  ),
+  v.check(
+    (options) => new Set(options.map((option) => option.id)).size === options.length,
+    'Option IDs must be unique within an activity',
+  ),
 );
+
+export const SingleChoiceActivitySchema = v.object({
+  id: v.string(),
+  kind: v.literal('single_choice'),
+  phase: ActivityPhaseSchema,
+  prompt: v.string(),
+  options: AuthoredChoicesSchema,
+  explain: v.string(),
+  ...ActivityMetaFields,
+});
 
 export type SingleChoiceActivity = v.InferOutput<typeof SingleChoiceActivitySchema>;
 
-export const PredictOutputActivitySchema = v.pipe(
-  v.object({
-    id: v.string(),
-    kind: v.literal('predict_output'),
-    phase: ActivityPhaseSchema,
-    code: v.string(),
-    question: v.string(),
-    choices: v.pipe(v.array(ChoiceOptionSchema), v.minLength(2)),
-    explain: v.string(),
-    ...ActivityMetaFields,
-  }),
-  withOneCorrect('predict_output'),
-);
+export const PredictOutputActivitySchema = v.object({
+  id: v.string(),
+  kind: v.literal('predict_output'),
+  phase: ActivityPhaseSchema,
+  code: v.string(),
+  question: v.string(),
+  choices: AuthoredChoicesSchema,
+  explain: v.string(),
+  ...ActivityMetaFields,
+});
 
 export type PredictOutputActivity = v.InferOutput<typeof PredictOutputActivitySchema>;
 

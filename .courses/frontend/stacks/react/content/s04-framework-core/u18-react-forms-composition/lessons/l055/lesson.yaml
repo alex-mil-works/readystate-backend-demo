@@ -1,6 +1,6 @@
 id: L055-react-composition
 order: 55
-title: Children, composition и границы компонентов
+title: "Композиция и границы компонентов"
 titleEn: Children, Composition, and Component Boundaries
 essence: Граница компонента — это место, где есть свой state или смысл.
   Содержимое передают детьми, а не флагами на все случаи.

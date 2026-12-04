@@ -1,10 +1,10 @@
 id: r-u33-star
 kind: single_choice
 phase: revision
-prompt: Почему нельзя совместить звёздочку origin и учётные данные?
+prompt: "Почему Access-Control-Allow-Origin: * не разрешает читать межсайтовый ответ при credentials: \"include\"?"
 options:
   - id: a
-    text: браузер не отдаст cookie «всем сайтам сразу»
+    text: для чтения такого ответа требуется явно указать разрешённый источник
     correct: true
   - id: b
     text: звёздочка как раз включает все сессии
@@ -12,7 +12,7 @@ options:
     text: так запрещён GET
   - id: d
     text: это требование DNS
-explain: Для cookie называют конкретный источник.
+explain: "Правило относится к доступу скрипта к ответу. Отправка самой cookie зависит также от режима запроса и правил для cookie."
 hints:
   - title: Не браузер
     markdown: Другой HTTP-клиент CORS не соблюдает. Сервер проверяет права сам.

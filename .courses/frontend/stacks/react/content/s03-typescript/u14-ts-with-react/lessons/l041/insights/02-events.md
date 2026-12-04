@@ -16,5 +16,3 @@ function onName(event: React.ChangeEvent<HTMLInputElement>) {
 ```
 
 Клик по кнопке — `React.MouseEvent<HTMLButtonElement>`. Тип элемента и есть constraint.
-
-Коротко: _событие типизируют элементом, который его шлёт_.

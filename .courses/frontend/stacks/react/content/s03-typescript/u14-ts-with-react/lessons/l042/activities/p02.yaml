@@ -3,11 +3,13 @@ kind: predict_output
 phase: practice
 code: |-
   const inputRef = useRef<HTMLInputElement>(null);
-  inputRef.current?.focus();
-question: Почему у вызова стоит `?.`?
+  function handleFocusClick() {
+    inputRef.current?.focus();
+  }
+question: "Зачем в обработчике проверять inputRef.current, если ожидается HTMLInputElement?"
 choices:
   - id: a
-    text: До commit в DOM `current` ещё null
+    text: "Если поле ещё не появилось или уже удалено, current равен null."
     correct: true
   - id: b
     text: "`useRef` всегда возвращает undefined значение"
@@ -15,4 +17,4 @@ choices:
     text: focus есть только у `number`
   - id: d
     text: Оператор нужен, потому что ref это state
-explain: Инициализация `null` честно попадает в тип `HTMLInputElement | null`.
+explain: "Пока поле не смонтировано или после его удаления current равен null. Проверка ?. пропускает вызов при отсутствии узла."

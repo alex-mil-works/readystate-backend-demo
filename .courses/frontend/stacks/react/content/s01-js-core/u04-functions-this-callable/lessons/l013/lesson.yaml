@@ -1,9 +1,8 @@
 id: L013-js-arrow-call-bind
 order: 13
-title: 'Arrow functions, call/apply/bind и ловушки'
+title: "Стрелочные функции и методы call, apply, bind"
 titleEn: 'Arrow Functions, call/apply/bind & Pitfalls'
-essence: >-
-  Arrow function не имеет собственного this. call/apply/bind на arrow — noop для this. Partial application через bind.
+essence: "Стрелочная функция читает this из внешней области. С помощью bind можно заранее передать часть аргументов даже стрелочной функции."
 depth: application
 required: true
 

@@ -1,6 +1,6 @@
 id: L025-js-history-navigation
 order: 25
-title: History, URL и navigation state
+title: "История переходов и состояние в URL"
 titleEn: History, URL & Navigation State
 essence: >-
   pushState меняет запись истории и URL без запроса к серверу и без popstate. Назад — это уже другое событие.

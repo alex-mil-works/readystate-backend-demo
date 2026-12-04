@@ -1,15 +1,15 @@
 id: r01
 kind: single_choice
 phase: revision
-prompt: Какой порядок оптимизаций честный?
+prompt: В каком порядке стоит проверять возможные оптимизации?
 options:
+  - id: c
+    text: Замер, место state, потом ссылки и memo
+    correct: true
   - id: a
     text: Сначала memo всего дерева, замер не нужен
   - id: b
     text: Сначала убрать все эффекты
-  - id: c
-    text: Замер, место state, потом ссылки и memo
-    correct: true
   - id: d
     text: Сначала random key, чтобы сбросить кэш
 explain: Без коммита в профайлере непонятно, какой state широкий. После правки

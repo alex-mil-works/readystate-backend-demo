@@ -2,9 +2,9 @@ id: p03
 kind: predict_output
 phase: practice
 code: |-
-  VITE_SITE_PASSWORD=hunter2
-  # сборка Vite
-question: Где окажется это значение?
+  // Клиентский код приложения Vite
+  console.log(import.meta.env.VITE_EXAMPLE_VALUE);
+question: "При сборке задали VITE_EXAMPLE_VALUE. Кто сможет узнать значение, если этот код входит в приложение?"
 choices:
   - id: a
     text: В клиентском бандле, его увидит любой, кто откроет скрипт
@@ -15,4 +15,4 @@ choices:
     text: "Нигде: префикс VITE_ как раз прячет секрет"
   - id: d
     text: В git reflog вместо бандла
-explain: Префикс означает «отдать браузеру». Для настоящего секрета это не место.
+explain: "Vite подставляет использованную переменную в клиентский код. Секреты должны обрабатываться на сервере."

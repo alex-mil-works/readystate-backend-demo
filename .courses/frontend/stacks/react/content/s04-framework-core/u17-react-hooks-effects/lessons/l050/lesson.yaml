@@ -1,6 +1,6 @@
 id: L050-react-state-hooks
 order: 50
-title: State hooks и функциональные обновления
+title: "useState и очередь обновлений"
 titleEn: State Hooks and Functional Updates
 essence: useState хранит снимок между рендерами. Несколько вызовов хуков идут в
   одном порядке. Шаг от прошлого значения — через функцию.

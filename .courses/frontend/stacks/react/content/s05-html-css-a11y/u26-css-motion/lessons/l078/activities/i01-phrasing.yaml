@@ -1,8 +1,7 @@
 id: i01
 kind: interview_phrasing
 phase: phrasing
-prompt: Почему анимацию сдвига делают transform, а не top, и что такое layout
-  thrashing?
+prompt: "Объясните вслух, чем сдвиг через `transform` отличается от изменения геометрии и почему чередование чтений и записей может замедлить кадр."
 rubric: |-
   Ожидаемые пункты:
   - top и width запускают layout

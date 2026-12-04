@@ -1,17 +1,10 @@
 id: i01
 kind: interview_phrasing
 phase: phrasing
-prompt: |
-  Объясните вслух: class в JS, prototype chain, и разницу между ES Modules и CommonJS.
-rubric: |
-  - class = сахар над prototype chain
-  - extends, super, static
-  - typeof class → function
-  - ESM: static, tree-shaking, strict
-  - CJS: runtime require, нет tree-shaking
-sampleAnswer: |
-  class в JS — синтаксический сахар. typeof class → 'function', наследование через
-  prototype chain. extends устанавливает связь прототипов, super вызывает родительский
-  конструктор или метод. ES Modules — статические import/export, анализируемые до runtime,
-  что позволяет tree-shaking. CommonJS — runtime require(), условные зависимости возможны,
-  но tree-shaking невозможен.
+prompt: "Объясните вслух, где экземпляр класса находит метод и чем импорт из ES-модуля отличается от `require`."
+rubric: |-
+  - метод экземпляра обычно определён в прототипе
+  - статический метод принадлежит конструктору
+  - статический import анализируется до выполнения
+  - require вызывается во время выполнения
+sampleAnswer: "Экземпляр сначала ищет метод у себя, затем в цепочке прототипов. Статический метод вызывают у самого класса. В ES-модуле статический импорт задаёт зависимость заранее и даёт доступ к экспортированному имени. В CommonJS require можно вызвать в условии во время выполнения."

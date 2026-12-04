@@ -3,11 +3,11 @@ kind: single_choice
 phase: revision
 prompt: Иконка внутри формы не должна её отправлять. Какой type?
 options:
-  - id: a
-    text: submit
   - id: b
     text: button
     correct: true
+  - id: a
+    text: submit
   - id: c
     text: можно опустить
   - id: d

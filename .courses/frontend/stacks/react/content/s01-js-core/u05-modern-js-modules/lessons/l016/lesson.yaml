@@ -1,9 +1,8 @@
 id: L016-js-classes-modules
 order: 16
-title: Classes, prototypes и ES Modules
+title: "Классы, прототипы и модули JavaScript"
 titleEn: Classes, Prototypes & ES Modules
-essence: >-
-  class — синтаксический сахар поверх прототипов. extends/super, static. ES Modules: export/import, named vs default.
+essence: "Метод класса обычно находится в прототипе. ES-модули позволяют экспортировать классы и функции и импортировать их по имени."
 depth: mechanism
 required: true
 

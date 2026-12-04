@@ -1,6 +1,6 @@
 id: L081-git-pr-conflicts
 order: 81
-title: Remotes, pull request и конфликты
+title: "Удалённые репозитории и конфликты при слиянии"
 titleEn: Remotes, Pull Requests, and Conflicts
 essence: Remote — другой репозиторий. PR — предложение влить ветку после
   просмотра и проверок. Конфликт — две правки одного места, его решают смыслом.

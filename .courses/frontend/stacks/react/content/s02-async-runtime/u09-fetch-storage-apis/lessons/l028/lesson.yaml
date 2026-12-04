@@ -1,6 +1,6 @@
 id: L028-js-capability-apis
 order: 28
-title: Permissions, Visibility и Capability APIs
+title: "Возможности браузера, разрешения и видимость страницы"
 titleEn: Permissions, Visibility & Capability APIs
 essence: >-
   Запрос разрешения и проверка возможности — разные шаги. Скрытая вкладка не должна крутить ту же работу, что видимая.

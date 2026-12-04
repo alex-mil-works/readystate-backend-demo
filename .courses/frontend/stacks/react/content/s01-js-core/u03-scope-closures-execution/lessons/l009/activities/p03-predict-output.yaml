@@ -15,13 +15,13 @@ code: |
   console.log(c.get());
 question: Что выведет `c.get()`?
 choices:
+  - id: c
+    text: '2'
+    correct: true
   - id: a
     text: '0'
   - id: b
     text: '1'
-  - id: c
-    text: '2'
-    correct: true
   - id: d
     text: NaN
 explain: |

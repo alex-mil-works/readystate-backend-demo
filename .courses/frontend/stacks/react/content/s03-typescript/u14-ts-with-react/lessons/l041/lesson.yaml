@@ -1,9 +1,8 @@
 id: L041-ts-react-props
 order: 41
-title: Типизация props, children и events
+title: "Типы пропсов, дочерних элементов и событий"
 titleEn: Typing Props, Children, and Events
-essence: Props — явный объектный тип. Children и колбэки входят в него сами.
-  `React.FC` не нужен, чтобы тип был честным.
+essence: "В типе пропсов явно описывают содержимое, события и другие аргументы компонента. Для этого подходит обычный объектный тип."
 depth: application
 required: true
 insights:

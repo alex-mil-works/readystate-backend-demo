@@ -1,6 +1,6 @@
 id: U10
 stageId: S03
-title: Ментальная модель и границы
+title: "Система типов и её границы"
 titleEn: Mental Model and Boundaries
 lessons:
   - lessons/l029

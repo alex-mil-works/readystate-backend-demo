@@ -1,7 +1,7 @@
 id: i01
 kind: interview_phrasing
 phase: phrasing
-prompt: Чем SSG отличается от SSR и что такое остров?
+prompt: "Объясните вслух, когда можно собрать страницу заранее и каким её частям понадобится JavaScript в браузере."
 rubric: |-
   Ожидаемые пункты:
   - SSG считает HTML на сборке

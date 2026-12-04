@@ -1,9 +1,8 @@
 id: L033-ts-function-types
 order: 33
-title: Function types, optionality и overloads
+title: "Типы функций, необязательные параметры и перегрузки"
 titleEn: Function Types, Optionality, and Overloads
-essence: Тип функции — это параметры и возврат. Необязательный параметр и
-  перегрузки описывают вызов, а не «любой any».
+essence: "Сигнатура задаёт параметры и результат. Перегрузки описывают несколько допустимых вариантов вызова одной функции."
 depth: application
 required: true
 insights:

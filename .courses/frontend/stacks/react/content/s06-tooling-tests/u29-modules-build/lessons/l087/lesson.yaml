@@ -1,9 +1,8 @@
 id: L087-mod-vite
 order: 87
-title: "Vite: дев-сервер и прод-сборка"
+title: "Разработка и выпуск приложения с Vite"
 titleEn: Vite Dev Server and Production Build
-essence: В разработке Vite отдаёт модули браузеру почти как есть. Прод-сборку
-  делает отдельным шагом и не повторяет её на каждый сейв.
+essence: "Vite обслуживает модули по запросу во время разработки. Отдельная сборка для публикации обрабатывает граф приложения."
 depth: application
 required: true
 insights:

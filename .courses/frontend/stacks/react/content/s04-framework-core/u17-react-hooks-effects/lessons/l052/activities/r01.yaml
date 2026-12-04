@@ -4,13 +4,13 @@ phase: revision
 prompt: Хук `useDocumentTitle(title)` ставит title и в cleanup возвращает
   старый. Куда его вызывать?
 options:
+  - id: c
+    text: С верхнего уровня компонента, рядом с другими хуками
+    correct: true
   - id: a
     text: Внутри обработчика клика
   - id: b
     text: В условии после раннего return
-  - id: c
-    text: С верхнего уровня компонента, рядом с другими хуками
-    correct: true
   - id: d
     text: В обычном map без компонента
 explain: Иначе слоты и линтер зависимостей не работают.

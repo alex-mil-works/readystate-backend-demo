@@ -1,14 +1,11 @@
 id: i01
 kind: interview_phrasing
 phase: phrasing
-prompt: Чем controlled input отличается от defaultValue и как отправить форму?
+prompt: "Объясните вслух, как меняется значение управляемого поля, чем отличается `defaultValue` и где обработать отправку формы."
 rubric: |-
   Ожидаемые пункты:
   - value из state, onChange обратно
   - value без onChange только для чтения
   - defaultValue отдаёт текст браузеру
   - onSubmit и preventDefault
-sampleAnswer: Controlled-поле показывает state и на каждое изменение пишет его
-  обратно. Без onChange React вернёт старое value. defaultValue задаёт только
-  старт, дальше текст живёт в DOM. Форму я отправляю событием submit и вызываю
-  preventDefault, чтобы страница не перезагрузилась.
+sampleAnswer: "В управляемом поле текущее значение задаёт value, а onChange обновляет состояние. DefaultValue задаёт начальный текст неуправляемого поля. Отправку я обрабатываю в onSubmit формы: это работает и при нажатии Enter. Если отправляю запрос сам, отменяю стандартную навигацию формы."

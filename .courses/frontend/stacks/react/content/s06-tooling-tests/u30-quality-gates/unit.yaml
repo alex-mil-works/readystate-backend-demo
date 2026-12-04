@@ -1,6 +1,6 @@
 id: U30
 stageId: S06
-title: Линт, формат и ворота качества
+title: "Проверка типов, линтер и форматирование"
 titleEn: Lint, Format, and Quality Gates
 lessons:
   - lessons/l089

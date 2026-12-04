@@ -1,6 +1,6 @@
 id: L072-css-grid
 order: 72
-title: Grid и двумерный layout
+title: "Grid и двумерная раскладка"
 titleEn: Grid and Two-Dimensional Layout
 essence: Grid задаёт и строки, и колонки. Flex остаётся для одной оси внутри ячейки.
 depth: application

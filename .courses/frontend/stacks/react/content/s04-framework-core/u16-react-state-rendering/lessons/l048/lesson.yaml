@@ -1,9 +1,8 @@
 id: L048-react-keys-identity
 order: 48
-title: Identity, keys и reconciliation
+title: "Как ключи влияют на сохранение состояния"
 titleEn: Identity, Keys, and Reconciliation
-essence: React сопоставляет дерево по позиции и key. Key — это личность строки
-  среди соседей, не индекс, если список переставляют.
+essence: "Стабильный ключ помогает React связать строку с прежним состоянием при перестановке, добавлении или удалении соседних элементов."
 depth: mechanism
 required: true
 insights:

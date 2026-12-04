@@ -3,13 +3,13 @@ kind: single_choice
 phase: practice
 prompt: Зачем не ставить `key={Math.random()}`?
 options:
+  - id: c
+    text: Каждый рендер считает строку новой и сбрасывает её state
+    correct: true
   - id: a
     text: Random быстрее индекса
   - id: b
     text: Так ключи гарантированно уникальны между списками
-  - id: c
-    text: Каждый рендер считает строку новой и сбрасывает её state
-    correct: true
   - id: d
     text: React сам запоминает random
 explain: Key должен совпасть в следующем дереве. Иначе reconciliation не узнает строку.

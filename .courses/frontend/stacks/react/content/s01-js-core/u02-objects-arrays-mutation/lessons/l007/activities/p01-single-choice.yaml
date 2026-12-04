@@ -4,11 +4,11 @@ phase: practice
 prompt: |
   Что верно про `const copy = { ...original }`?
 options:
-  - id: a
-    text: Глубокая копия всех уровней
   - id: b
     text: 'Shallow copy: вложенные объекты shared'
     correct: true
+  - id: a
+    text: Глубокая копия всех уровней
   - id: c
     text: Копирует только enumerable own keys прототипа
   - id: d

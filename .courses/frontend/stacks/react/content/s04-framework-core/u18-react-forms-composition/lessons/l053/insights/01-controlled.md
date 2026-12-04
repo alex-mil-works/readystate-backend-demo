@@ -1,21 +1,14 @@
 ---
 id: i01
 kind: insight
-title: "Значение принадлежит state"
+title: "Управляемое и неуправляемое поле"
 minutes: 3
 ---
 
-# Значение принадлежит state
+# Управляемое и неуправляемое поле
 
-Controlled input показывает `value` и в `onChange` кладёт `event.currentTarget.value` в state. Экран после рендера совпадает с данными, а не с тем, что браузер помнит сам.
-
+В управляемом текстовом поле проп `value` задаёт отображаемое значение. Обработчик `onChange` сразу записывает новый текст в состояние:
 ```jsx
-<input
-  value={query}
-  onChange={(event) => setQuery(event.currentTarget.value)}
-/>
+<input value={query} onChange={event => setQuery(event.currentTarget.value)} />
 ```
-
-`value` без `onChange` замораживает поле. `defaultValue` — другой режим: браузер хранит текст, React задаёт только старт.
-
-Коротко: _controlled значит «источник правды в state на каждый кадр»_.
+Начните с пустой строки, если текста ещё нет. Переход от `undefined` к строке переключил бы поле из неуправляемого режима в управляемый. Для неуправляемого поля `defaultValue` задаёт начальное значение, а текущий текст хранит браузер. У флажка соответствующая пара — `checked` и `defaultChecked`.

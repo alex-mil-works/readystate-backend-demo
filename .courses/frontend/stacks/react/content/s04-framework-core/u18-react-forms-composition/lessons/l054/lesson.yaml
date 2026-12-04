@@ -1,9 +1,8 @@
 id: L054-react-refs-dom
 order: 54
-title: Refs, escape hatches и DOM interop
+title: "useRef и доступ к DOM"
 titleEn: Refs, Escape Hatches, and DOM Interop
-essence: Ref держит мутабельный бокс и не запускает рендер. Им берут узел, фокус
-  и интеграцию, не данные экрана.
+essence: "Объект ref сохраняется между рендерами. Изменение current не обновляет экран, зато позволяет обратиться к узлу или таймеру из обработчика."
 depth: application
 required: true
 insights:

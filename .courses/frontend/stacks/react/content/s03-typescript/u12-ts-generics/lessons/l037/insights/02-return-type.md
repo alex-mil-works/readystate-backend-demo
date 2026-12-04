@@ -17,5 +17,3 @@ type Loaded = Awaited<ReturnType<typeof loadUser>>;
 ```
 
 `ReturnType` берёт возврат. `Awaited` снимает `Promise`. Параметры читает `Parameters<typeof fn>`.
-
-Коротко: _тип API выводят из реализации, когда реализация и есть контракт_.

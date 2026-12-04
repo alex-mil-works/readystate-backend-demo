@@ -3,11 +3,11 @@ kind: single_choice
 phase: revision
 prompt: Эффект копирует `first + last` в `fullName` state. Какой симптом типичен?
 options:
-  - id: a
-    text: spread начинает мутировать props
   - id: b
     text: Лишний рендер и окно, где полное имя ещё старое
     correct: true
+  - id: a
+    text: spread начинает мутировать props
   - id: c
     text: filter перестаёт быть чистой функцией
   - id: d

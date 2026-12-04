@@ -1,7 +1,7 @@
 id: i01
 kind: interview_phrasing
 phase: phrasing
-prompt: Что такое remote, PR и честный конфликт?
+prompt: "Объясните вслух, что обновляет `fetch`, как предложить изменение через pull request и как проверить результат разрешения конфликта."
 rubric: |-
   Ожидаемые пункты:
   - origin и разница fetch/pull

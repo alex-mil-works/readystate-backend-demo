@@ -1,9 +1,8 @@
 id: L030-ts-inference-annotations
 order: 30
-title: Inference, annotations и ответ компилятора
+title: "Вывод типов и явные аннотации"
 titleEn: Inference, Annotations, and Compiler Feedback
-essence: Вывод типов закрывает локальные переменные. Аннотации нужны на
-  границах. `let` расширяет литерал до широкого типа.
+essence: "Тип локальной переменной часто можно вывести из значения. Аннотация полезна, когда нужно явно задать допустимые входы или результат функции."
 depth: application
 required: true
 insights:

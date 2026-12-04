@@ -1,22 +1,23 @@
 ---
 id: i02
 kind: insight
-title: "Отмена прошлого запроса"
+title: "Отмена предыдущего запроса"
 minutes: 3
 ---
 
-# Отмена прошлого запроса
+# Отмена предыдущего запроса
 
-Эффект, который грузит урок по id из URL, обязан отменить прошлый запрос, когда id сменился или экран ушёл.
-
+Если после перехода с урока A на B ответ A придёт последним, он может заменить данные B. При смене `id` снимите предыдущую подписку на результат и передайте сигнал отмены в `fetch`. Здесь `loadLesson` проверяет `response.ok` и возвращает проверенные данные.
 ```jsx
 useEffect(() => {
-  const ctrl = new AbortController();
-  loadLesson(id, ctrl.signal).then(setLesson).catch(handle);
-  return () => ctrl.abort();
+  const controller = new AbortController();
+  const { signal } = controller;
+  setResult({ status: 'pending', id });
+  loadLesson(id, signal).then(
+    lesson => { if (!signal.aborted) setResult({ status: 'ready', id, lesson }); },
+    error => { if (!signal.aborted) setResult({ status: 'error', id, error }); }
+  );
+  return () => controller.abort();
 }, [id]);
 ```
-
-Иначе медленный ответ старого id запишет чужой урок. Игнор `setState` после unmount не отменяет сеть.
-
-Коротко: _cleanup запроса — abort, не пустой catch_.
+При рендере проверяйте и `result.id`: сразу после смены адреса эффект ещё мог не запуститься. Пока результат относится к предыдущему уроку, показывайте загрузку.

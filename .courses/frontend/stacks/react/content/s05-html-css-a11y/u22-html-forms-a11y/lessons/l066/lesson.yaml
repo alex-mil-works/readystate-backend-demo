@@ -2,8 +2,7 @@ id: L066-html-labels-focus
 order: 66
 title: Подписи, фокус, клавиатура и доступное имя
 titleEn: Labels, Focus, Keyboard, and Accessible Names
-essence: У каждого поля есть имя, у интерактива есть видимый фокус и порядок
-  Tab. placeholder именем не является.
+essence: "Связанная подпись помогает распознать поле и перейти в него нажатием. Placeholder может служить подсказкой. Для навигации с клавиатуры нужны видимый фокус и понятный порядок переходов."
 depth: application
 required: true
 insights:

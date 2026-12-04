@@ -3,13 +3,13 @@ kind: single_choice
 phase: practice
 prompt: Почему `console.log(n)` сразу после `setN(n + 1)` печатает старое `n`?
 options:
+  - id: c
+    text: Текущий обработчик держит снимок, экран обновится следующим рендером
+    correct: true
   - id: a
     text: setState сломан
   - id: b
     text: Лог читает DOM, а не state
-  - id: c
-    text: Текущий обработчик держит снимок, экран обновится следующим рендером
-    correct: true
   - id: d
     text: n меняется, но console его кэширует навсегда
 explain: Обновление запланировано. Константа `n` этого вызова не переприсваивается.

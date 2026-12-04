@@ -1,25 +1,15 @@
 ---
 id: i01
 kind: insight
-title: Immutable iterators
+title: "Какие методы изменяют массив"
 minutes: 3
 ---
 
-# Immutable iterators
+# Какие методы изменяют массив
 
-| Метод                              | Мутирует? | Возвращает   |
-| ---------------------------------- | --------- | ------------ |
-| `map`, `filter`, `slice`, `concat` | нет       | новый массив |
-| `push`, `pop`, `splice`, `sort`    | да        | varies       |
-
+`map`, `filter`, `slice` и `concat` возвращают новый массив. Если элементы — объекты, они могут остаться общими у старого и нового массивов.
 ```js
-const ids = users.map((u) => u.id);
-const active = users.filter((u) => u.active);
-const sum = nums.reduce((acc, n) => acc + n, 0);
+const active = users.filter(user => user.active);
+const names = active.map(user => user.name);
 ```
-
-В React state и props предпочитайте **не мутировать** исходный массив — возвращайте новую ссылку.
-
-## Best practice
-
-Цепочки `filter → map` читаемы для UI-данных; для больших коллекций иногда один `reduce` или один проход — меньше аллокаций.
+`push` меняет массив и возвращает его новую длину. `splice` меняет массив и возвращает удалённые элементы. `sort` сортирует на месте, а `toSorted` создаёт отсортированную копию. Для массива из пропсов это существенно: сортировка на месте изменит порядок и у родителя.

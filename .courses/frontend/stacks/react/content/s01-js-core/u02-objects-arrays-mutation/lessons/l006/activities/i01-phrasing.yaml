@@ -1,13 +1,9 @@
 id: i01
 kind: interview_phrasing
 phase: phrasing
-prompt: |
-  Объясните вслух: чем `map`/`filter` отличаются от `push`/`splice` и почему это важно в React.
+prompt: "Объясните вслух, что возвращают `map` и `filter` и почему вызов `splice` у массива из props изменит данные родителя."
 rubric: |
   - non-mutating vs mutating
   - новая ссылка для reconciliation
   - holes vs dense arrays (кратко)
-sampleAnswer: |
-  `map` и `filter` возвращают новые массивы и не меняют исходник; `push` и `splice` мутируют.
-  В React обновление state должно давать новую reference, иначе компонент может не увидеть изменение.
-  Sparse holes в массивах ведут себя иначе в `forEach` и spread — в данных UI лучше явные значения.
+sampleAnswer: "Map создаёт массив из результатов преобразования, filter оставляет подходящие элементы. Splice меняет исходный массив. Если я получил его от родителя, такую правку увидит и родитель. Сначала создам новый массив или воспользуюсь toSpliced."

@@ -1,9 +1,8 @@
 id: L119-web-components
 order: 119
-title: Custom Elements, Shadow DOM и шаблоны
+title: "Собственные HTML-элементы, Shadow DOM и шаблоны"
 titleEn: Custom Elements, Shadow DOM, and Templates
-essence: Свой элемент и теневое дерево изолируют разметку и стили. Это граница
-  виджета для разных страниц, не повод переписать приложение.
+essence: "Собственный элемент даёт виджету HTML-интерфейс. Shadow DOM задаёт границу для разметки и селекторов, сохраняя управляемые способы оформления снаружи."
 depth: tradeoff
 required: true
 insights:

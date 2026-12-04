@@ -4,11 +4,11 @@ phase: practice
 prompt: |
   Когда результат `Object.is(a, b)` может отличаться от `a === b`?
 options:
-  - id: a
-    text: Когда оба операнда — строки
   - id: b
     text: Когда один из операндов — NaN или пара +0 / -0
     correct: true
+  - id: a
+    text: Когда оба операнда — строки
   - id: c
     text: Когда оба — plain objects с одинаковыми полями
   - id: d

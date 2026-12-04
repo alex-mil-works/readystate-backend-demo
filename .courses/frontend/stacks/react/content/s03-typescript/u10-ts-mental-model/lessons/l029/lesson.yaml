@@ -1,9 +1,8 @@
 id: L029-ts-compile-boundary
 order: 29
-title: Что добавляет TypeScript — и чего нет
+title: "Что TypeScript проверяет до запуска"
 titleEn: What TypeScript Adds — and What It Does Not
-essence: TypeScript проверяет программу до запуска и стирается в JavaScript.
-  Зелёная сборка не проверяет JSON, DOM и сеть.
+essence: "Аннотации типов помогают проверить программу до запуска. Полученные из сети значения всё равно требуют проверки."
 depth: mechanism
 required: true
 insights:

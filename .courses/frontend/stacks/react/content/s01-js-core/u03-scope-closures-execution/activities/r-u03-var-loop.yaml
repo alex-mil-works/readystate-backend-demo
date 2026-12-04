@@ -7,11 +7,11 @@ source: original
 prompt: |
   `for (var i = 0; i < 3; i++) { setTimeout(() => console.log(i), 0); }` — что выведет?
 options:
-  - id: a
-    text: 0, 1, 2
   - id: b
     text: 3, 3, 3
     correct: true
+  - id: a
+    text: 0, 1, 2
   - id: c
     text: undefined, undefined, undefined
   - id: d

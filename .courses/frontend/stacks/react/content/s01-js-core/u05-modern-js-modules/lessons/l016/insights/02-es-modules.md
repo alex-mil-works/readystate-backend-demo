@@ -1,71 +1,21 @@
 ---
 id: i02
 kind: insight
-title: ES Modules
+title: "Именованный, основной и динамический импорт"
 minutes: 4
 ---
 
-# ES Modules: export и import
+# Именованный, основной и динамический импорт
 
-## Named exports
-
+В модуле может быть несколько именованных экспортов и не более одного экспорта по умолчанию:
 ```js
 // math.js
-export function add(a, b) {
-  return a + b;
-}
-export const PI = 3.14159;
+export const pi = Math.PI;
+export default function square(x) { return x * x; }
 ```
-
 ```js
-// app.js
-import { PI, add } from './math.js';
+import square, { pi as circleRatio } from './math.js';
 ```
+Статические объявления импорта размещают на верхнем уровне модуля. Если редактор нужен только после клика, можно вызвать `import('./editor.js')` в обработчике: выражение вернёт промис с объектом модуля.
 
-Можно переименовывать при импорте:
-
-```js
-import { add as sum } from './math.js';
-```
-
-## Default export
-
-Один на модуль — «главная» сущность:
-
-```js
-// Person.js
-export default class Person { ... }
-```
-
-```js
-import Person from './Person.js';
-
-// имя при импорте — произвольное
-```
-
-## Namespace import
-
-```js
-import * as math from './math.js';
-
-math.add(1, 2);
-math.PI;
-```
-
-## Ключевые свойства ES Modules
-
-1. **Статическая структура** — imports/exports анализируются до выполнения. Нельзя делать условный import.
-2. **Strict mode** — модули всегда в strict mode.
-3. **Singleton** — модуль исполняется **один раз**, результат кешируется.
-4. **Live bindings** — named export — живая ссылка на binding (если значение изменится в модуле, импортёр увидит новое значение).
-
-## CommonJS vs ES Modules
-
-|              | CommonJS                       | ES Modules            |
-| ------------ | ------------------------------ | --------------------- |
-| Синтаксис    | `require()` / `module.exports` | `import` / `export`   |
-| Загрузка     | runtime                        | static (compile-time) |
-| Tree-shaking | нет                            | да                    |
-| Default      | `module.exports = ...`         | `export default ...`  |
-
-В React-экосистеме используются ES Modules. Vite, webpack, esbuild полагаются на static imports для tree-shaking.
+Импортированное имя отражает изменения соответствующего экспорта, но ему нельзя присвоить другое значение в импортирующем модуле. В CommonJS вызов `require()` получает экспорт во время выполнения. Статическая структура ES-модулей упрощает анализ зависимостей и удаление неиспользуемого кода при сборке.

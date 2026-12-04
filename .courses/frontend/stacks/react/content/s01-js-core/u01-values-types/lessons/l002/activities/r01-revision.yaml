@@ -4,11 +4,11 @@ phase: revision
 prompt: |
   `typeof new Number(5)` равно…
 options:
-  - id: a
-    text: '"number"'
   - id: b
     text: '"object"'
     correct: true
+  - id: a
+    text: '"number"'
   - id: c
     text: '"bigint"'
   - id: d

@@ -1,6 +1,6 @@
 id: L031-ts-any-unknown-never
 order: 31
-title: "`any`, `unknown`, `never` и пустые значения"
+title: "any, unknown, never и пустые значения"
 titleEn: any, unknown, never, and Empty Values
 essence: "`any` выключает проверку. `unknown` заставляет сузить. `never` —
   ветка, которой не бывает. `void` — про игнорируемый результат."

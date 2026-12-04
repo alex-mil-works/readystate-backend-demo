@@ -1,6 +1,6 @@
 id: U23
 stageId: S05
-title: Каскад и коробка
+title: "Каскад и блочная модель CSS"
 titleEn: Cascade and Box Model
 lessons:
   - lessons/l068

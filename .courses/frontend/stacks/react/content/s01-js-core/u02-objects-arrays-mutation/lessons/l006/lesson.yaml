@@ -1,9 +1,8 @@
 id: L006-js-arrays-iteration
 order: 6
-title: Массивы, iteration и transformations
+title: "Массивы и методы преобразования"
 titleEn: Arrays, Iteration & Transformations
-essence: >-
-  `map`/`filter`/`reduce` vs мутирующие методы; holes vs empty. Выбор метода и побочные эффекты.
+essence: "Одни методы массива изменяют его на месте, другие создают новый массив. Пропущенная позиция ведёт себя иначе, чем элемент со значением undefined."
 depth: trace
 required: true
 

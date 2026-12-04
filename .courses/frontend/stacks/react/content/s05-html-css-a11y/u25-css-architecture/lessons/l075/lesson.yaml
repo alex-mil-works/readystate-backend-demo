@@ -1,6 +1,6 @@
 id: L075-css-tailwind
 order: 75
-title: Tailwind и цена utility-first
+title: "Tailwind и служебные классы"
 titleEn: Tailwind and Utility-First Trade-offs
 essence: Утилиты ускоряют экран и прижимают значения к шкале. Они не заменяют
   семантику и раздувают разметку, если нет своих блоков.

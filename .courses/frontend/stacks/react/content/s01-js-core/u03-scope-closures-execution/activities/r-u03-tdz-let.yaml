@@ -11,11 +11,11 @@ prompt: |
   let x = 5;
   ```
 options:
-  - id: a
-    text: Выведет undefined
   - id: b
     text: ReferenceError — переменная в TDZ
     correct: true
+  - id: a
+    text: Выведет undefined
   - id: c
     text: Выведет 5
   - id: d

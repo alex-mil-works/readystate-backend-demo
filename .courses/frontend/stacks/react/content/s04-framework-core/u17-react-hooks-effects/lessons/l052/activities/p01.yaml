@@ -3,13 +3,13 @@ kind: single_choice
 phase: practice
 prompt: Два компонента вызывают `useToggle()`. Что у них общего?
 options:
+  - id: d
+    text: Только код хука; state у каждого свой
+    correct: true
   - id: a
     text: Один и тот же boolean
   - id: b
     text: Обязательный Context
   - id: c
     text: Один эффект на всё приложение
-  - id: d
-    text: Только код хука; state у каждого свой
-    correct: true
 explain: Хук — функция. Данные появляются в слотах того компонента, который её вызвал.

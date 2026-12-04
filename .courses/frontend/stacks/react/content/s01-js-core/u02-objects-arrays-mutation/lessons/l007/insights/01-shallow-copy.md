@@ -1,11 +1,11 @@
 ---
 id: i01
 kind: insight
-title: Shallow copy
+title: "Какие данные разделяет поверхностная копия"
 minutes: 3
 ---
 
-# Shallow copy
+# Какие данные разделяет поверхностная копия
 
 Spread и `Object.assign` копируют **первый уровень**; вложенные объекты остаются **общими ссылками**.
 
@@ -17,6 +17,6 @@ const next = { ...state, user: { ...state.user, name: 'Bob' } };
 
 **Deep clone** (`structuredClone`, JSON round-trip с ограничениями) нужен реже — чаще точечный immutable update.
 
-## Anti-pattern
+## Типичная ошибка
 
 `const next = { ...state }; next.user.name = 'Bob'` — мутирует вложенный объект, shared с `state`.

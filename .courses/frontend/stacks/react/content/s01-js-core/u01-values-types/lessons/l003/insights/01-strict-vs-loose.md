@@ -1,13 +1,13 @@
 ---
 id: i01
 kind: insight
-title: Strict vs loose equality
+title: "Строгое и нестрогое равенство"
 minutes: 4
 ---
 
-# `===` и `==`
+# Строгое и нестрогое равенство
 
-**Strict equality (`===`)** сравнивает без приведения типов. Если типы разные — сразу `false` (кроме одного случая с `NaN`, см. ниже).
+**Strict equality (`===`)** сравнивает без приведения типов. Если типы разные — сразу `false`.
 
 **Loose equality (`==`)** применяет **abstract equality comparison**: может приводить string ↔ number, boolean ↔ number, `null` ↔ `undefined`, объекты к примитивам.
 

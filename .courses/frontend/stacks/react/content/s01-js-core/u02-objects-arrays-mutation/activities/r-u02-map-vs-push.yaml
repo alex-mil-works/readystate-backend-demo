@@ -8,7 +8,7 @@ prompt: |
   После `const items = [1]; items.push(2); setItems(items)` список может не обновиться. Почему?
 options:
   - id: a
-    text: '`push` мутирует массив, reference `items` не меняется'
+    text: 'Метод push меняет прежний массив, и сеттер получает тот же объект'
     correct: true
   - id: b
     text: '`push` запрещён в strict mode'
@@ -17,7 +17,7 @@ options:
   - id: d
     text: Нужен `useMemo`
 explain: |
-  Новая reference обязательна для корректного update; используйте `[...items, 2]`.
+  Сеттер получил прежний массив. Передайте новый массив, например `setItems([...items, 2])`.
 hints:
   - title: Immutable list update
     markdown: |

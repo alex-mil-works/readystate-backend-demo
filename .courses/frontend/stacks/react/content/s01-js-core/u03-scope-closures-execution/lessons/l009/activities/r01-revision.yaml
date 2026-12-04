@@ -12,11 +12,11 @@ prompt: |
   }
   ```
 options:
-  - id: a
-    text: "'Alice'"
   - id: b
     text: "'Bob'"
     correct: true
+  - id: a
+    text: "'Alice'"
   - id: c
     text: undefined
   - id: d

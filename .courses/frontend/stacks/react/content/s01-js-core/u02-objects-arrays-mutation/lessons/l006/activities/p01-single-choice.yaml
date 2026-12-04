@@ -4,13 +4,13 @@ phase: practice
 prompt: |
   Какой метод **не мутирует** исходный массив?
 options:
+  - id: c
+    text: '`arr.filter(fn)`'
+    correct: true
   - id: a
     text: '`arr.sort()`'
   - id: b
     text: '`arr.splice(0, 1)`'
-  - id: c
-    text: '`arr.filter(fn)`'
-    correct: true
   - id: d
     text: '`arr.push(x)`'
 explain: |

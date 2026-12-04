@@ -1,7 +1,7 @@
 id: p03
 kind: single_choice
 phase: practice
-prompt: Пустой массив `const ids = []` и потом `ids.push(1)`. Что не так без аннотации?
+prompt: "В модуле при strict: true объявили const state = { ids: [] }. Почему TypeScript отклоняет state.ids.push(1)?"
 options:
   - id: a
     text: Массив выводится как `never[]`, push числа спорит с компилятором
@@ -12,4 +12,4 @@ options:
     text: TypeScript запрещает `const` для массивов
   - id: d
     text: Тип станет `number[]` по первому `push` задним числом
-explain: Пустой массив не из чего вывести. Нужно `number[]` или начальное значение.
+explain: "Пустой массив в этом свойстве без контекстного типа получает тип never[]. Задайте тип объекта, например { ids: number[] }. Вывод типа отдельной локальной переменной с [] может вести себя иначе."

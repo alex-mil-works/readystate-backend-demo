@@ -3,15 +3,15 @@ kind: single_choice
 phase: revision
 prompt: Как обновить имя в объекте state?
 options:
+  - id: d
+    text: Передать новый объект, не мутировать старый
+    correct: true
   - id: a
     text: Присвоить поле и вернуть тот же объект
   - id: b
     text: push в тот же массив пользователя
   - id: c
     text: Поменять key и мутировать
-  - id: d
-    text: Передать новый объект, не мутировать старый
-    correct: true
 explain: Новая ссылка отделяет следующий снимок от прошлого.
 hints:
   - title: Derived

@@ -2,7 +2,7 @@
 
 id: U07
 stageId: S02
-title: Event Loop и планирование
+title: "Цикл событий и планирование задач"
 titleEn: Event Loop & Scheduling
 
 lessons:

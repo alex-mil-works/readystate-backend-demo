@@ -1,10 +1,8 @@
 id: L121-credentials-payments
 order: 121
-title: Ключи, оплата и сценарий от возможности
+title: "Вход с passkey и оплата через браузер"
 titleEn: Credentials, Payments, and Capability-Driven UX
-essence: Passkey подтверждает устройство ключом, не паролем в хранилище.
-  Платёжный диалог браузера не делает вас хранителем карт. Нет API — есть другой
-  путь.
+essence: "При входе с passkey сервер проверяет подпись одноразового запроса. Наличие Payment Request API проверяют до запуска оплаты и предусматривают запасной способ."
 depth: tradeoff
 required: true
 insights:

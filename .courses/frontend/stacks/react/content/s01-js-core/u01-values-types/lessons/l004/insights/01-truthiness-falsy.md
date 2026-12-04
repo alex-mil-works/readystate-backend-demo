@@ -1,11 +1,11 @@
 ---
 id: i01
 kind: insight
-title: Truthiness и falsy-значения
+title: "Значения, ложные в условии"
 minutes: 3
 ---
 
-# Truthiness
+# Значения, ложные в условии
 
 В boolean-контексте (`if`, `&&`, `||`, `!`) значения приводятся к **true/false**.
 

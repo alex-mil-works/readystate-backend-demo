@@ -8,11 +8,11 @@ code: |
   console.log(mult(2, 3));
 question: Что выведет?
 choices:
-  - id: a
-    text: '6'
   - id: b
     text: undefined
     correct: true
+  - id: a
+    text: '6'
   - id: c
     text: NaN
   - id: d

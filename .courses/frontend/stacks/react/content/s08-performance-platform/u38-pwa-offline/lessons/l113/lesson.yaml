@@ -1,6 +1,6 @@
 id: L113-pwa-service-worker
 order: 113
-title: Service Worker и жизнь кэша
+title: "Жизненный цикл Service Worker и обновление кэша"
 titleEn: Service Workers and the Cache Lifecycle
 essence: Service Worker — отдельный прокси со своим циклом. Он может отдать кэш
   мимо сети и так же легко запереть пользователя на старой версии.

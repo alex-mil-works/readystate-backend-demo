@@ -3,15 +3,15 @@ kind: single_choice
 phase: revision
 prompt: Компонент на этом месте сменили с `Input` на `Text`. Что с его state?
 options:
+  - id: d
+    text: "State сбрасывается: это другая личность в дереве"
+    correct: true
   - id: a
     text: State переедет в Text
   - id: b
     text: State останется, если совпали props
   - id: c
     text: Key родителя это запрещает
-  - id: d
-    text: "State сбрасывается: это другая личность в дереве"
-    correct: true
 explain: Тип в этой позиции — часть идентичности.
 hints:
   - title: Соседи

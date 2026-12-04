@@ -16,5 +16,3 @@ function len(value: string) {
 ```
 
 После `tsc` останется функция с `value.length`. Аннотация `: string` не превращается в runtime-проверку.
-
-Коротко: _тип живёт в сборке, не в движке JavaScript_.

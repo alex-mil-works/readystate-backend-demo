@@ -1,9 +1,8 @@
 id: L039-ts-discriminated-satisfies
 order: 39
-title: Discriminated unions, guards и `satisfies`
+title: "Объединения с общим признаком и satisfies"
 titleEn: Discriminated Unions, Guards, and satisfies
-essence: Общее поле-тег сужает union в switch. `satisfies` проверяет выражение и
-  не расширяет его тип, в отличие от аннотации.
+essence: "Проверка общего поля с литеральными значениями сужает тип. Оператор satisfies проверяет совместимость выражения с заданным типом."
 depth: application
 required: true
 insights:

@@ -1,8 +1,7 @@
 id: i01
 kind: interview_phrasing
 phase: phrasing
-prompt: Чем dependencies, devDependencies и peerDependencies отличаются и что
-  значит мажор?
+prompt: "Объясните вслух, чем различаются зависимости приложения, инструменты разработки и требования к совместимой версии библиотеки у потребителя."
 rubric: |-
   Ожидаемые пункты:
   - runtime против инструментов разработки

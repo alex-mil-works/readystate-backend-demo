@@ -1,9 +1,8 @@
 id: L014-js-destructuring-spread
 order: 14
-title: Destructuring, rest/spread и defaults
+title: "Деструктуризация, сбор и разворачивание значений"
 titleEn: Destructuring, Rest/Spread & Defaults
-essence: >-
-  Разборка массивов и объектов, rest parameters, spread operator и default values — ежедневный синтаксис современного JS.
+essence: "Деструктуризация извлекает значения. Остаточные параметры собирают аргументы в массив, а spread разворачивает элементы или копирует свойства."
 depth: application
 required: true
 

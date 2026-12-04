@@ -1,7 +1,7 @@
 id: i01
 kind: interview_phrasing
 phase: phrasing
-prompt: Почему ESLint и Prettier не заменяют друг друга?
+prompt: "Объясните вслух, какие проблемы выявляет ESLint и какие изменения вносит Prettier."
 rubric: |-
   Ожидаемые пункты:
   - линтер ловит опасные конструкции

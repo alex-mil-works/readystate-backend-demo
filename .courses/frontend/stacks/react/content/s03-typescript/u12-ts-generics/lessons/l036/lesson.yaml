@@ -1,9 +1,8 @@
 id: L036-ts-keyof-mapped
 order: 36
-title: "`keyof`, indexed access и mapped types"
+title: "Ключи объектов и типы их свойств"
 titleEn: keyof, Indexed Access, and Mapped Types
-essence: "`keyof` — имена полей. `T[K]` — тип поля. Mapped type строит новый
-  объект, проходя по ключам."
+essence: "keyof даёт тип ключей, T[K] — тип соответствующего свойства. Отображаемый тип позволяет получить из этих ключей новый тип объекта."
 depth: mechanism
 required: true
 insights:

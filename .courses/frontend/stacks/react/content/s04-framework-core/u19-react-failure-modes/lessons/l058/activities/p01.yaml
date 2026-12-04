@@ -3,11 +3,11 @@ kind: single_choice
 phase: practice
 prompt: Поиск в шапке перерисовывает карту курса на каждый символ. Что смотреть первым?
 options:
-  - id: a
-    text: Сразу обернуть каждый урок в memo
   - id: b
     text: Не лежит ли query в родителе, который рендерит и шапку, и карту
     correct: true
+  - id: a
+    text: Сразу обернуть каждый урок в memo
   - id: c
     text: Убрать key у уроков
   - id: d

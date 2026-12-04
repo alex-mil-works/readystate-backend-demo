@@ -1,21 +1,17 @@
 ---
 id: i01
 kind: insight
-title: "any против unknown"
+title: "Проверка значения типа unknown"
 minutes: 3
 ---
 
-# `any` против `unknown`
+# Проверка значения типа unknown
 
-`any` совместим почти со всем и **глушит** следующую проверку. Ошибка уезжает в runtime. `unknown` тоже значит «не знаю», но читать поля и передавать дальше нельзя, пока тип не сужен.
-
+Переменная типа `unknown` может содержать любое значение. Её можно передать дальше как `unknown`. Чтобы вызвать строковый метод, компилятору нужно подтверждение типа:
 ```ts
-function read(input: unknown) {
-  if (typeof input === 'string') return input.toUpperCase();
+function normalize(input: unknown) {
+  if (typeof input === 'string') return input.trim();
   return '';
 }
 ```
-
-На границе с JSON, `postMessage` и сторонним SDK берите `unknown`, не `any`.
-
-Коротко: _`any` — дыра, `unknown` — дверь с проверкой_.
+При типе `any` вызов `input.trim()` прошёл бы проверку и без условия. Для числа он завершился бы ошибкой во время выполнения.

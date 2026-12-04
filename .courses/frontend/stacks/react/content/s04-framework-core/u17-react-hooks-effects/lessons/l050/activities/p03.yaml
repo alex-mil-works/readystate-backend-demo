@@ -4,14 +4,14 @@ phase: practice
 prompt: Начальное `useState(props.seed)` потом не меняется, когда родитель
   передал другой seed. Почему?
 options:
+  - id: d
+    text: Аргумент useState — только первый рендер, не синхронизация с props
+    correct: true
   - id: a
     text: props после маунта заморожены
   - id: b
     text: Нужен второй useState
   - id: c
     text: React копирует seed в каждый рендер сам
-  - id: d
-    text: Аргумент useState — только первый рендер, не синхронизация с props
-    correct: true
 explain: Чтобы подхватить новый seed, нужен key на компоненте или явная логика,
   а не надежда на начальное значение.

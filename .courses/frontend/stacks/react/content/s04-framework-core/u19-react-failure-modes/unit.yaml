@@ -1,6 +1,6 @@
 id: U19
 stageId: S04
-title: Поломки рендера React
+title: "Диагностика лишних и дорогих рендеров"
 titleEn: React Render Failure Modes
 lessons:
   - lessons/l056

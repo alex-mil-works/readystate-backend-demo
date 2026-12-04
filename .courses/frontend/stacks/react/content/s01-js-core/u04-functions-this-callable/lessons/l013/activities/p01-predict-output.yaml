@@ -7,16 +7,15 @@ code: |
     getName: () => this.name,
   };
   console.log(obj.getName());
-question: Что выведет (в модуле / strict mode)?
+question: "Что произойдёт при запуске этого кода на верхнем уровне ES-модуля в браузере?"
 choices:
+  - id: d
+    text: TypeError
+    correct: true
   - id: a
     text: "'X'"
   - id: b
     text: undefined
   - id: c
     text: "''"
-  - id: d
-    text: TypeError
-    correct: true
-explain: |
-  Arrow function берёт `this` из лексического scope. В модуле / strict mode этот `this` — `undefined`, а чтение `undefined.name` бросает TypeError. Это не `obj.name`.
+explain: "Стрелочная функция берёт this из внешней области. На верхнем уровне ES-модуля this равен undefined, поэтому чтение this.name вызовет TypeError. В обычном браузерном скрипте верхнеуровневый this указывает на window даже при строгом режиме."

@@ -13,15 +13,13 @@ minutes: 3
 type ButtonProps = {
   label: string;
   disabled?: boolean;
-  onPress: (id: string) => void;
+  onPress: (label: string) => void;
   children?: React.ReactNode;
 };
 
-function Button({ label, onPress, children }: ButtonProps) {
-  return <button onClick={() => onPress(label)}>{children ?? label}</button>;
+function Button({ label, disabled, onPress, children }: ButtonProps) {
+  return <button type="button" disabled={disabled} onClick={() => onPress(label)}>{children ?? label}</button>;
 }
 ```
 
 `React.ReactNode` — то, что можно положить в дерево: строка, элемент, массив, `null`. Это не `ReactElement`.
-
-Коротко: _контракт компонента — это type props, не обёртка FC_.

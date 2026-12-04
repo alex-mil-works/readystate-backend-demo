@@ -1,11 +1,11 @@
 ---
 id: i02
 kind: insight
-title: Reference identity
+title: "Как сравниваются объекты"
 minutes: 2
 ---
 
-# Reference identity
+# Как сравниваются объекты
 
 `===` для объектов сравнивает **ссылки**, не структуру.
 
@@ -18,6 +18,6 @@ console.log(a === a); // true
 
 React `memo`, `useEffect` deps и `useMemo` часто завязаны на reference equality.
 
-## Best practice
+## Выбор способа обновления
 
 При обновлении state создавайте новые ссылки на изменённые ветки; неизменённые ветки можно переиспользовать (structural sharing).

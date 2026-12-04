@@ -2,8 +2,7 @@ id: L058-react-render-profiling
 order: 58
 title: Профилирование рендеров и выбор оптимизаций
 titleEn: Profiling Renders and Choosing Optimizations
-essence: Сначала профиль — много дешёвых vs один дорогой коммит. Одно
-  вмешательство и отменяющий замер; memo без этого прячет state не там.
+essence: "Профиль конкретного действия помогает найти дорогую работу. Повторный замер в тех же условиях показывает, стало ли действие быстрее."
 depth: perf
 required: true
 insights:

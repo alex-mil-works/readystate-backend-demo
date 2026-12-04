@@ -3,13 +3,13 @@ kind: single_choice
 phase: revision
 prompt: Куда класть fetch по кнопке «Сохранить»?
 options:
+  - id: c
+    text: В обработчик submit
+    correct: true
   - id: a
     text: В эффект без зависимостей
   - id: b
     text: В тело рендера
-  - id: c
-    text: В обработчик submit
-    correct: true
   - id: d
     text: В key кнопки
 explain: Событие — не синхронизация. Эффект легко отправит форму ещё раз.

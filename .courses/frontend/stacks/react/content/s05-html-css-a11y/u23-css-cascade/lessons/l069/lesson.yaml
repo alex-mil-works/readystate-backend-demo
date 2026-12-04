@@ -1,6 +1,6 @@
 id: L069-css-box-model
 order: 69
-title: Box model, box-sizing и overflow
+title: "Размеры блока, box-sizing и переполнение"
 titleEn: Box Model, box-sizing, and Overflow
 essence: Ширина — не вся коробка, пока в неё не входят padding и border.
   Overflow решает, куда девается то, что не влезло.

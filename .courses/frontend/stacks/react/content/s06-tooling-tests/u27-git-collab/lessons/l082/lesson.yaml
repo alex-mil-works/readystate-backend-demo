@@ -1,6 +1,6 @@
 id: L082-git-reflog-restore
 order: 82
-title: Reflog, reset, revert и восстановление
+title: "reflog, reset и revert"
 titleEn: Reflog, Reset, Revert, and Recovery
 essence: Reflog помнит, где была ветка. Reset двигает указатель. Revert
   добавляет коммит, который отменяет уже опубликованное.

@@ -4,11 +4,11 @@ phase: revision
 prompt: |
   `{items.length && <List />}` — при `items = []` что увидит пользователь?
 options:
-  - id: a
-    text: Ничего — пустой массив falsy
   - id: b
     text: 'Число `0` на экране'
     correct: true
+  - id: a
+    text: Ничего — пустой массив falsy
   - id: c
     text: '`<List />` с пустым массивом'
   - id: d

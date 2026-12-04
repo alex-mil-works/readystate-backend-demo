@@ -1,6 +1,6 @@
 id: L115-pwa-storage
 order: 115
-title: Хранилища браузера и граница синхронизации
+title: "Хранилища браузера и синхронизация"
 titleEn: Browser Storage and Sync Boundaries
 essence: localStorage маленький и синхронный. IndexedDB держит структуры. Cache
   API держит ответы. Ни одно из них не является общей базой между людьми и

@@ -1,9 +1,8 @@
 id: L090-qa-check-loop
 order: 90
-title: "Typecheck, lint, test, build: один контур"
+title: "Проверки перед выпуском"
 titleEn: Typecheck, Lint, Test, Build as One Loop
-essence: Быстрый локальный контур и CI вызывают одни и те же команды. Красный
-  шаг останавливает поставку, а не «посмотрим на проде».
+essence: "Локальные команды и CI проверяют типы, правила кода, тесты и сборку. Каждая проверка выявляет свой класс ошибок."
 depth: application
 required: true
 insights:

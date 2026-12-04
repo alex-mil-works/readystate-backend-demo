@@ -1,9 +1,8 @@
 id: L019-js-promise-combinators
 order: 19
-title: Promise combinators и concurrency
+title: "Как дождаться нескольких промисов"
 titleEn: Promise Combinators & Concurrency
-essence: >-
-  all, allSettled, race и any по-разному ждут уже запущенные промисы. Параллельность начинается в момент создания, не внутри combinator.
+essence: "Вызов fetch начинает запрос. Комбинаторы промисов определяют, каких результатов ждать и как обработать отказ."
 depth: application
 required: true
 

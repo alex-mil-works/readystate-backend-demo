@@ -22,6 +22,6 @@ hints:
   - title: Значение vs переменная
     markdown: |
       `const` фиксирует binding (ссылку), не делает объект immutable. Две переменные могут указывать на один object — мутация видна с обеих сторон.
-  - title: Production note
+  - title: Пример
     markdown: |
       В React мутация props/state по ссылке — антипаттерн. Обновляйте иммутабельно (`{ ...obj, x: 1 }`).

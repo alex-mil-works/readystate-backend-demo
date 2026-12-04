@@ -1,6 +1,6 @@
 id: L078-css-paint-cost
 order: 78
-title: Цена layout, paint и composite
+title: "Расчёт геометрии, отрисовка и композиция слоёв"
 titleEn: Layout, Paint, and Composite Cost
 essence: Ширина и верх заново считают раскладку. Цвет перекрашивает. Transform и
   opacity чаще остаются на композите.

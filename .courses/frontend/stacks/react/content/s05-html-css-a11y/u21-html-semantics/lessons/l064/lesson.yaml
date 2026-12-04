@@ -1,6 +1,6 @@
 id: L064-html-metadata-enhancement
 order: 64
-title: Metadata, основы SEO и progressive enhancement
+title: "Метаданные и поэтапное улучшение страницы"
 titleEn: Metadata, SEO Basics, and Progressive Enhancement
 essence: "Документ называет себя: язык, title, описание. Базовое содержимое и
   действия живут в HTML, а не появляются только после скрипта."

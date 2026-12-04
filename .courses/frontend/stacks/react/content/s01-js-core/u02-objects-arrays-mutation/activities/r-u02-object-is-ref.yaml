@@ -7,17 +7,17 @@ source: original
 prompt: |
   `{} === {}` — результат?
 options:
-  - id: a
-    text: 'true'
   - id: b
     text: 'false'
     correct: true
+  - id: a
+    text: 'true'
   - id: c
     text: 'TypeError'
   - id: d
     text: 'undefined'
 explain: |
-  Разные объекты в heap — разные ссылки, даже при одинаковой структуре.
+  Два объектных литерала создают два разных объекта, даже если у них совпадают поля.
 hints:
   - title: Reference identity
     markdown: |

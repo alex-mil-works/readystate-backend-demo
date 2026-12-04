@@ -1,9 +1,8 @@
 id: L001-js-values-model
 order: 1
-title: Модель значений и динамическая типизация
+title: "Значения и динамическая типизация"
 titleEn: JavaScript's Value Model & Dynamic Typing
-essence: >-
-  Как JS хранит значения в runtime и почему тип принадлежит значению, а не переменной.
+essence: "Как ведут себя присваивание и изменение значений в JavaScript. Для объекта присваивание копирует ссылку."
 depth: mechanism
 required: true
 

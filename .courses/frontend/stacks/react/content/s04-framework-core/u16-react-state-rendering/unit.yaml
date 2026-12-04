@@ -1,6 +1,6 @@
 id: U16
 stageId: S04
-title: State, identity и rendering
+title: "Состояние, ключи и рендеринг"
 titleEn: State, Identity, and Rendering
 lessons:
   - lessons/l047

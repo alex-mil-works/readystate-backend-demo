@@ -1,7 +1,7 @@
 id: i01
 kind: interview_phrasing
 phase: phrasing
-prompt: Чем Next, Astro и фреймворк-роутер отличаются как продукты?
+prompt: "Объясните вслух, как требования к данным и интерактивности повлияют на выбор между Next.js, Astro и React Router."
 rubric: |-
   Ожидаемые пункты:
   - Next совмещает маршруты, данные и режимы рендера

@@ -35,6 +35,8 @@ Without unlock, `GET /v1/courses/...` returns the **first playable stage** only 
 | `.courses/` | Source of truth (YAML/MD) — **committed** |
 | `artifacts/` | Compiled JSON — gitignored; regenerate with `yarn content:compile` |
 
+In `single_choice.options` and `predict_output.choices`, put the correct answer first and mark it with `correct: true`. Give each option a unique ID and keep that ID with its text when reordering. The player shuffles options for display, so questions and explanations should refer to answers by their content.
+
 ```bash
 yarn content:compile
 yarn test:run
@@ -71,4 +73,5 @@ Compile when YAML changes — **not** on every `yarn dev` (dev assumes you compi
 | 2026-10 | Content API + compiler; React S02–S08 required map in `.courses/` |
 | 2026-10 | Demo first-stage slice + `ACCESS_CODE` unlock; Vercel CI deploy |
 | 2026-11 | Content honesty: U16–U17 Speak/options; L058/L060/L093 deepen; bridges; S05 `reinforces` |
+| 2026-12 | Correct-first choice authoring + compiler checks; React/QA option reorder               |
 | Next | Further roll-out only from practice; Flask/Express after FE STATUS gate |

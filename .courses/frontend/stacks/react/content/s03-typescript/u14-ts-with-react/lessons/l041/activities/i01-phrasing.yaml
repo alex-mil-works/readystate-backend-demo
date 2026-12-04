@@ -1,7 +1,7 @@
 id: i01
 kind: interview_phrasing
 phase: phrasing
-prompt: Как вы опишете props кнопки с колбэком и необязательными children?
+prompt: "Объясните вслух, как описать пропсы кнопки, её обработчик и необязательное содержимое."
 rubric: |-
   Ожидаемые пункты:
   - отдельный type props

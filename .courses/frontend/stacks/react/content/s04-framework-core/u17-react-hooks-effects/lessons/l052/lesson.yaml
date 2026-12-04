@@ -1,9 +1,8 @@
 id: L052-react-custom-hooks
 order: 52
-title: Custom hooks и переиспользуемая логика
+title: "Логика в собственных хуках"
 titleEn: Custom Hooks and Reusable Logic
-essence: Свой хук прячет связку state и эффектов за именем use*. Каждый вызов —
-  свои слоты, не общий синглтон.
+essence: "Собственный хук объединяет повторяющуюся логику. У каждого вызова остаётся своё локальное состояние."
 depth: application
 required: true
 insights:

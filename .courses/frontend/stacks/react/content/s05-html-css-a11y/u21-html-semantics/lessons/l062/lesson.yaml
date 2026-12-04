@@ -1,6 +1,6 @@
 id: L062-html-landmarks
 order: 62
-title: Landmarks и структура документа
+title: "Области страницы и заголовки"
 titleEn: Landmarks and Document Structure
 essence: Страница — это ориентиры и заголовки, а не ровная каша из div. У
   документа один main и понятный контур h1–h2.

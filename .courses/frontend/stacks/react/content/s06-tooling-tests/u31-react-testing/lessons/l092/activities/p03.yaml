@@ -2,9 +2,9 @@ id: p03
 kind: predict_output
 phase: practice
 code: |-
-  const items = pickRecall(pool, 2);
+  const items = pickRecall({ pool, n: 2, scope: 'unit' });
   expect(items).toHaveLength(2);
-question: Тест зелёный. Что он на самом деле доказал?
+question: "В тестовом пуле есть три подходящие карточки. Какое свойство результата проверяет это ожидание?"
 choices:
   - id: a
     text: Что эта функция на этом пуле вернула два элемента

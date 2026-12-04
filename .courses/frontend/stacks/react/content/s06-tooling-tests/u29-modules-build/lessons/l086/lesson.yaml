@@ -1,9 +1,8 @@
 id: L086-mod-esm-splitting
 order: 86
-title: ESM, граф модулей и нарезка кода
+title: "ES-модули и разделение кода"
 titleEn: ESM, the Module Graph, and Code Splitting
-essence: import и export задают статический граф. Динамический import() отрезает
-  кусок, который не нужен первому экрану.
+essence: "Статические импорты образуют граф зависимостей. Динамический import() позволяет запросить модуль позже, например при открытии редактора."
 depth: mechanism
 required: true
 insights:

@@ -2,8 +2,7 @@ id: L011-js-function-forms
 order: 11
 title: Формы функций и способы вызова
 titleEn: Function Forms & Invocation Patterns
-essence: >-
-  Declaration vs expression vs arrow; functions are objects; arguments, defaults и return undefined.
+essence: "Объявление, функциональное выражение и стрелочная функция отличаются правилами вызова и доступностью до строки объявления."
 depth: mechanism
 required: true
 

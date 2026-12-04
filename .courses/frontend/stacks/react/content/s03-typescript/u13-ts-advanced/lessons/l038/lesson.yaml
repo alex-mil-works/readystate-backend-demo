@@ -1,9 +1,8 @@
 id: L038-ts-structural-excess
 order: 38
-title: Structural typing и excess properties
+title: "Структурная типизация и лишние свойства"
 titleEn: Structural Typing and Excess Properties
-essence: TypeScript сравнивает форму, не имя типа. Лишние поля запрещены у
-  свежего литерала и разрешены у уже присвоенной переменной.
+essence: "TypeScript сравнивает структуру типов. Литерал, переданный напрямую, в некоторых случаях проходит дополнительную проверку на лишние поля."
 depth: tradeoff
 required: true
 insights:

@@ -3,15 +3,15 @@ kind: single_choice
 phase: revision
 prompt: Почему хук нельзя вызывать под if?
 options:
+  - id: d
+    text: Слоты съедут, и state попадёт не в ту переменную
+    correct: true
   - id: a
     text: if запрещён в JSX
   - id: b
     text: useState тогда становится props
   - id: c
     text: Так начальное значение обновляется из props
-  - id: d
-    text: Слоты съедут, и state попадёт не в ту переменную
-    correct: true
 explain: Порядок вызовов между рендерами постоянный.
 hints:
   - title: Старт

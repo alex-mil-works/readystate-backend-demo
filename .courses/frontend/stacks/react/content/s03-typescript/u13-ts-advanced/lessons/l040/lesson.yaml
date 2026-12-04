@@ -1,9 +1,8 @@
 id: L040-ts-runtime-validation
 order: 40
-title: Runtime validation и typed fetch
+title: "Проверка данных на границе API"
 titleEn: Runtime Validation and Typed Fetch
-essence: После `response.json()` тип честно `unknown`. Узкий тип появляется из
-  проверки, не из `as`.
+essence: "Результат response.json() можно присвоить переменной типа unknown. Проверка структуры позволит безопасно использовать его как User."
 depth: application
 required: true
 insights:

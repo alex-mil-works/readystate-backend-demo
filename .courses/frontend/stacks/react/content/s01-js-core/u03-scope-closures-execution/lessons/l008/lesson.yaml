@@ -1,9 +1,8 @@
 id: L008-js-lexical-scope-tdz
 order: 8
-title: Lexical scope, hoisting и TDZ
+title: "Лексическая область видимости и доступ до объявления"
 titleEn: Lexical Scope, Hoisting & TDZ
-essence: >-
-  Как движок находит переменную: цепочка scope, поднятие объявлений и temporal dead zone для let/const.
+essence: "Место объявления определяет, где искать переменную. Попытка прочитать let или const до инициализации вызовет ReferenceError."
 depth: mechanism
 required: true
 

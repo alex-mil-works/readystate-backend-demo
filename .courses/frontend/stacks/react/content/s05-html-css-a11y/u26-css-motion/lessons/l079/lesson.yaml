@@ -1,6 +1,6 @@
 id: L079-css-reduced-motion
 order: 79
-title: Reduced motion и доступное движение
+title: "Анимация при включённом уменьшении движения"
 titleEn: Reduced Motion and Accessible Motion
 essence: Движение не единственный способ сказать «открыто» или «ошибка».
   prefers-reduced-motion выключает декоративную анимацию.

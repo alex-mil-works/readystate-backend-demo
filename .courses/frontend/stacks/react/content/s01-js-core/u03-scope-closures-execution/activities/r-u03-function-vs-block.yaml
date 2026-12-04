@@ -13,11 +13,11 @@ prompt: |
   ```
   Что произойдёт?
 options:
-  - id: a
-    text: '1, 2'
   - id: b
     text: '1, затем ReferenceError для b'
     correct: true
+  - id: a
+    text: '1, 2'
   - id: c
     text: 'undefined, undefined'
   - id: d

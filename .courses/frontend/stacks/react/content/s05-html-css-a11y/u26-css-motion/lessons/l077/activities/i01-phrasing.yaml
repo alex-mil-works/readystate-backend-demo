@@ -1,7 +1,7 @@
 id: i01
 kind: interview_phrasing
 phase: phrasing
-prompt: Чем transition отличается от keyframes и что не стоит анимировать оптом?
+prompt: "Объясните вслух, когда достаточно CSS-перехода и когда нужны промежуточные ключевые кадры."
 rubric: |-
   Ожидаемые пункты:
   - transition между двумя значениями

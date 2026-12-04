@@ -1,7 +1,7 @@
 id: i01
 kind: interview_phrasing
 phase: phrasing
-prompt: Зачем BEM и CSS Modules, если можно писать короткие классы?
+prompt: "Объясните вслух, как избежать конфликтов имён классов с помощью БЭМ или CSS Modules."
 rubric: |-
   Ожидаемые пункты:
   - имя блока не бьёт чужой экран

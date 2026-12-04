@@ -1,62 +1,20 @@
 ---
 id: i01
 kind: insight
-title: Arrow function и this
+title: "Откуда стрелочная функция берёт this"
 minutes: 5
 ---
 
-# Arrow function не имеет собственного `this`
+# Откуда стрелочная функция берёт this
 
-Arrow function берёт `this` из **лексического scope** — того места, где она определена:
-
+Стрелочная функция обращается к `this` из области своего объявления. Вызов через точку не меняет этот контекст.
 ```js
 const timer = {
   seconds: 0,
-  start() {
-    setInterval(() => {
-      this.seconds++; // this = timer (из start)
-    }, 1000);
+  tickLater() {
+    setTimeout(() => { this.seconds++; }, 1000);
   },
 };
+timer.tickLater();
 ```
-
-Если бы вместо arrow была обычная функция, `this` определялся бы по правилам вызова (default binding → `undefined` в strict).
-
-## Сравнение: обычная vs arrow
-
-```js
-function Counter() {
-  this.count = 0;
-
-  // Обычная — this = globalThis (setInterval вызывает как fn())
-  setInterval(function () {
-    this.count++;
-  }, 1000);
-
-  // Arrow — this = экземпляр Counter (из лексического scope)
-  setInterval(() => {
-    this.count--;
-  }, 1000);
-}
-const c = new Counter();
-// Через 1 сек: c.count === -1 (не 0!)
-```
-
-## Что ещё отсутствует у arrow
-
-- `arguments` — используйте rest parameters (`...args`).
-- `super` — нет доступа к `super` родительского класса (кроме наследования через лексический scope).
-- `new.target` — arrow нельзя вызвать через `new`.
-
-## Когда использовать arrow
-
-- **Callbacks**: `arr.map(x => x * 2)` — лаконично и `this` не теряется.
-- **Обработчики в React**: `onClick={() => ...}` — `this` (если нужен) из компонента.
-- **Не подходит** для методов объекта, если нужен `this` = объект:
-
-```js
-const obj = {
-  name: 'X',
-  getName: () => this.name, // лексический this, не obj; в модуле this === undefined → TypeError
-};
-```
+Здесь `this` внутри `tickLater` равен `timer`, поэтому колбэк изменит `timer.seconds`. Стрелка, записанная непосредственно как свойство объекта, такого контекста не получит: литерал объекта собственной области для `this` не создаёт. У стрелки также нет собственного `arguments`, и её нельзя вызвать с `new`.

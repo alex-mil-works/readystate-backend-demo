@@ -4,11 +4,11 @@ phase: practice
 prompt: |
   Безопасный immutable update `user.profile.city` в state?
 options:
-  - id: a
-    text: "`state.user.profile.city = 'X'; return state`"
   - id: b
     text: 'Spread на каждом уровне до `city`'
     correct: true
+  - id: a
+    text: "`state.user.profile.city = 'X'; return state`"
   - id: c
     text: '`JSON.parse(JSON.stringify(state))` всегда лучший путь'
   - id: d

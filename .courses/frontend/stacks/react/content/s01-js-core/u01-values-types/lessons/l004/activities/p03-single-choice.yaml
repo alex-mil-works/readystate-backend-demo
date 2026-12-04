@@ -4,11 +4,11 @@ phase: practice
 prompt: |
   Как корректно проверить, что результат `Number(input)` — именно NaN?
 options:
-  - id: a
-    text: '`result === NaN`'
   - id: b
     text: '`Number.isNaN(result)`'
     correct: true
+  - id: a
+    text: '`result === NaN`'
   - id: c
     text: '`!result`'
   - id: d

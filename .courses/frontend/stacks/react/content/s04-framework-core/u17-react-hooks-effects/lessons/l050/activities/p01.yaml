@@ -3,11 +3,11 @@ kind: single_choice
 phase: practice
 prompt: Почему `if (ready) { const [n, setN] = useState(0); }` ломает компонент?
 options:
-  - id: a
-    text: useState нельзя писать в функции
   - id: b
     text: Число вызовов хуков меняется между рендерами, слоты путаются
     correct: true
+  - id: a
+    text: useState нельзя писать в функции
   - id: c
     text: ready всегда false в React
   - id: d

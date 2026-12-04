@@ -2,8 +2,7 @@ id: L095-net-url-to-server
 order: 95
 title: От URL до сервера
 titleEn: From URL to Server
-essence: Имя хоста ещё не адрес машины. DNS находит IP, TCP открывает
-  соединение, TLS проверяет, с кем говорите. Фрагмент URL на сервер не уходит.
+essence: "Для нового HTTPS-соединения нужны разрешение имени и защищённый транспорт. HTTP/2 использует TCP с TLS, HTTP/3 — QUIC. Фрагмент URL в запрос не входит."
 depth: mechanism
 required: true
 insights:

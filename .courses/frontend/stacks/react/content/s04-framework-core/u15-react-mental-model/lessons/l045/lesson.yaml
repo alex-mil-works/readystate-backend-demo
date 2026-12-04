@@ -1,9 +1,8 @@
 id: L045-react-props-flow
 order: 45
-title: Props, однонаправленный поток и composition
+title: "Пропсы, композиция и передача данных"
 titleEn: Props, One-Way Data Flow, and Composition
-essence: Props — вход от родителя. Данные текут вниз. Поведение собирают
-  композицией, а не наследованием компонентов.
+essence: "Родитель передаёт дочернему компоненту данные и обработчики через пропсы. Композиция позволяет родителю выбирать содержимое компонента."
 depth: application
 required: true
 insights:

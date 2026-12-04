@@ -4,11 +4,11 @@ phase: practice
 prompt: |
   Как надёжно проверить, что свойство `name` — **own** у объекта `user`?
 options:
-  - id: a
-    text: '`user.name !== undefined`'
   - id: b
     text: "`Object.hasOwn(user, 'name')`"
     correct: true
+  - id: a
+    text: '`user.name !== undefined`'
   - id: c
     text: "`'name' in user && typeof user.name === 'string'`"
   - id: d

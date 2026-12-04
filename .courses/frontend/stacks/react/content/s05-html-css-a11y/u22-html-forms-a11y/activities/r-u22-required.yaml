@@ -3,13 +3,13 @@ kind: single_choice
 phase: revision
 prompt: Пустой input required внутри form. Что сделает браузер на submit без JS?
 options:
+  - id: c
+    text: Остановит отправку
+    correct: true
   - id: a
     text: Отправит пустоту
   - id: b
     text: Удалит label
-  - id: c
-    text: Остановит отправку
-    correct: true
   - id: d
     text: Поставит tabindex 1
 explain: required останавливает отправку до вашего скрипта.

@@ -1,7 +1,7 @@
 id: i01
 kind: interview_phrasing
 phase: phrasing
-prompt: Что измеряют LCP, CLS и INP?
+prompt: "Объясните вслух, что именно измеряют LCP, CLS и INP и какой показатель проверить при задержке реакции на клик."
 rubric: |-
   Ожидаемые пункты:
   - LCP — когда готово главное содержимое

@@ -4,11 +4,11 @@ phase: practice
 prompt: |
   Когда `reduce` предпочтительнее цепочки `filter().map()`?
 options:
-  - id: a
-    text: Никогда — reduce всегда хуже читается
   - id: b
     text: Когда нужен один проход и промежуточные массивы лишние
     correct: true
+  - id: a
+    text: Никогда — reduce всегда хуже читается
   - id: c
     text: Только для сортировки
   - id: d

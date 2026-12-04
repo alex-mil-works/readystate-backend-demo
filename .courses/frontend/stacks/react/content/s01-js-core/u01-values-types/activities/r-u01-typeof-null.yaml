@@ -7,11 +7,11 @@ source: original
 prompt: |
   Что вернёт `typeof null`?
 options:
-  - id: a
-    text: '"null"'
   - id: b
     text: '"object"'
     correct: true
+  - id: a
+    text: '"null"'
   - id: c
     text: '"undefined"'
   - id: d

@@ -1,7 +1,7 @@
 id: i01
 kind: interview_phrasing
 phase: phrasing
-prompt: Объясните structural typing и когда срабатывает excess property check.
+prompt: "Объясните вслух, почему переменная может подойти по типу там, где литерал с теми же полями вызовет ошибку."
 rubric: |-
   Ожидаемые пункты:
   - сравниваются поля, не имена

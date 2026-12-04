@@ -1,9 +1,8 @@
 id: L051-react-effects-cleanup
 order: 51
-title: Effects, зависимости и cleanup
+title: "Эффекты, зависимости и очистка"
 titleEn: Effects, Dependencies, and Cleanup
-essence: Эффект синхронизирует компонент с внешней системой. Зависимости — это
-  то, что эффект читает. Cleanup снимает прошлую синхронизацию.
+essence: "Эффект синхронизирует компонент с внешней системой. При изменении зависимостей React сначала выполняет очистку для предыдущих значений."
 depth: mechanism
 required: true
 insights:

@@ -1,6 +1,6 @@
 id: U12
 stageId: S03
-title: Generics и переиспользуемые типы
+title: "Обобщённые функции и типы"
 titleEn: Generics and Reusable Types
 lessons:
   - lessons/l035

@@ -4,11 +4,11 @@ phase: revision
 prompt: |
   `NaN === NaN` и `Object.is(NaN, NaN)`?
 options:
-  - id: a
-    text: false, false
   - id: b
     text: false, true
     correct: true
+  - id: a
+    text: false, false
   - id: c
     text: true, true
   - id: d

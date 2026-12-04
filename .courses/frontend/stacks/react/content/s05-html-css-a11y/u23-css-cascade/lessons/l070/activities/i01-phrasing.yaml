@@ -1,7 +1,7 @@
 id: i01
 kind: interview_phrasing
 phase: phrasing
-prompt: Почему огромный z-index не гарантирует, что меню выше модалки?
+prompt: "Объясните вслух, почему большой `z-index` у меню не всегда поднимает его над диалогом."
 rubric: |-
   Ожидаемые пункты:
   - z-index внутри stacking context

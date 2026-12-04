@@ -1,6 +1,6 @@
 id: L034-ts-unions-narrowing
 order: 34
-title: Unions, intersections и narrowing
+title: "Объединения, пересечения и сужение типов"
 titleEn: Unions, Intersections, and Narrowing
 essence: Union — значение одного из типов. Intersection — все сразу. После
   `typeof` или проверки поля тип в ветке сужается.

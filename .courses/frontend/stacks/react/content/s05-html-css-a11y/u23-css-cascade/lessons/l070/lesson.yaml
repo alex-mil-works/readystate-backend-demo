@@ -1,6 +1,6 @@
 id: L070-css-display-stacking
 order: 70
-title: Display, контексты и stacking
+title: "Свойство display и контексты наложения"
 titleEn: Display, Formatting Contexts, and Stacking
 essence: display решает, как блок участвует в потоке. z-index работает только
   внутри своего контекста наложения, а не «поверх всей страницы» сам по себе.

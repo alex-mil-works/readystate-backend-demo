@@ -1,8 +1,7 @@
 id: i01
 kind: interview_phrasing
 phase: phrasing
-prompt: |
-  Объясните вслух: Map vs object, Set, Symbol и протокол итерации.
+prompt: "Объясните вслух, когда выбрать `Map` или `Set` и какой метод позволяет перебрать объект через `for...of`."
 rubric: |
   - Map: произвольные ключи, insertion order, .size
   - Set: уникальные значения, дедупликация

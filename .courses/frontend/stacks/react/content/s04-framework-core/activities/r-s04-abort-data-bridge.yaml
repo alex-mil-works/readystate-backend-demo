@@ -5,15 +5,15 @@ prompt: >-
   Пользователь ушёл с урока A на B. Запрос A ещё в полёте. Что связывает
   AbortController в fetch и cleanup эффекта загрузки?
 options:
-  - id: a
-    text: Abort нужен только при unmount, смена id его не касается
-  - id: b
-    text: React сам отменяет then при смене JSX
   - id: c
     text: >-
       Тот же signal/abort, что и у fetch: cleanup эффекта вызывает abort, чтобы
       поздний ответ A не затёр B и не попал в error B
     correct: true
+  - id: a
+    text: Abort нужен только при unmount, смена id его не касается
+  - id: b
+    text: React сам отменяет then при смене JSX
   - id: d
     text: Достаточно флага «смонтирован» — сеть можно не трогать
 explain: >-

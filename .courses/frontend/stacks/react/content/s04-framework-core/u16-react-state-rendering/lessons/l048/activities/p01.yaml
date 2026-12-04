@@ -4,11 +4,11 @@ phase: practice
 prompt: Список уроков сортируют, у каждой строки свой черновик в state. Какой
   key выбрать?
 options:
-  - id: a
-    text: Индекс в уже отсортированном массиве
   - id: b
     text: Стабильный id урока
     correct: true
+  - id: a
+    text: Индекс в уже отсортированном массиве
   - id: c
     text: Math.random() на каждом рендере
   - id: d

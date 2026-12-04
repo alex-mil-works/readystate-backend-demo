@@ -1,6 +1,6 @@
 id: L010-js-var-let-const-loops
 order: 10
-title: var, let, const и замыкания в циклах
+title: "var, let, const и замыкания в циклах"
 titleEn: var, let, const & Closures in Loops
 essence: >-
   Почему var в цикле создаёт классическую ловушку замыкания, и как let решает проблему. Выбор объявления в продуктовом коде.

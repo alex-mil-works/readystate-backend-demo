@@ -4,11 +4,11 @@ phase: practice
 prompt: |
   Что произойдёт при обращении к `let`-переменной до её объявления?
 options:
-  - id: a
-    text: Вернётся `undefined`, как у `var`
   - id: b
     text: ReferenceError — переменная в Temporal Dead Zone
     correct: true
+  - id: a
+    text: Вернётся `undefined`, как у `var`
   - id: c
     text: Вернётся `null`
   - id: d

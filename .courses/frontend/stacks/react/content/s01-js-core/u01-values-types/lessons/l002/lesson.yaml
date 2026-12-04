@@ -1,9 +1,8 @@
 id: L002-js-typeof-primitives
 order: 2
-title: '`typeof`, primitives, objects и `null`'
+title: "Какие типы различает typeof"
 titleEn: '`typeof`, Primitives, Objects & null'
-essence: >-
-  Карта семи typeof-результатов и исторический баг `typeof null`. Отличить primitive от object.
+essence: "Оператор typeof возвращает восемь разных строк. Для null результат — \"object\", а чтобы распознать массив, нужен Array.isArray."
 depth: mechanism
 required: true
 

@@ -1,6 +1,6 @@
 id: L112-render-meta-react
 order: 112
-title: Next, Astro и границы вокруг React
+title: "Next.js, Astro и режимы React Router"
 titleEn: Next, Astro, and the Boundary around React
 essence: Next и режим фреймворка у роутера — продукты поверх React. Astro
   уменьшает клиентский JS островами. Модель компонентов от выбора сборки не

@@ -1,9 +1,8 @@
 id: L044-react-elements-jsx
 order: 44
-title: React elements, JSX и components
+title: "JSX, элементы и компоненты React"
 titleEn: React Elements, JSX, and Components
-essence: JSX — это вызов, который описывает элемент. Компонент возвращает
-  описание UI, а не DOM-узел.
+essence: "JSX описывает дерево элементов. React вызывает компоненты во время рендера и обновляет DOM при фиксации результата."
 depth: mechanism
 required: true
 insights:

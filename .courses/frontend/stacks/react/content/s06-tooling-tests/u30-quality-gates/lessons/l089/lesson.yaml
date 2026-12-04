@@ -1,6 +1,6 @@
 id: L089-qa-eslint-prettier
 order: 89
-title: "ESLint и Prettier: разные работы"
+title: "Проверка кода и форматирование"
 titleEn: ESLint and Prettier Do Different Jobs
 essence: Линтер ловит опасные конструкции. Форматтер выравнивает вид. Оба не
   заменяют типы и тесты.

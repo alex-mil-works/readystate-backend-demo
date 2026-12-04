@@ -1,9 +1,8 @@
 id: L005-js-objects-ownership
 order: 5
-title: Объекты, доступ к свойствам и ownership
+title: "Собственные и унаследованные свойства"
 titleEn: Objects, Property Access & Ownership
-essence: >-
-  Own vs inherited, dot vs bracket, prototype lookup. Интервьюер проверяет, понимаете ли вы, откуда берётся свойство.
+essence: "Поиск свойства проходит по цепочке прототипов. Object.hasOwn проверяет, есть ли ключ у самого объекта."
 depth: mechanism
 required: true
 

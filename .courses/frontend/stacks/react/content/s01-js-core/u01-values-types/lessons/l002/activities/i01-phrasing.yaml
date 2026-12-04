@@ -1,12 +1,9 @@
 id: i01
 kind: interview_phrasing
 phase: phrasing
-prompt: |
-  Объясните вслух: почему `typeof null` возвращает `object`, и как вы обычно проверяете тип значения.
+prompt: "Объясните вслух, почему `typeof null` возвращает строку `\"object\"` и как отличить массив от другого объекта."
 rubric: |
   - упомянуть исторический type tag / bug, не «null — объект по смыслу»
   - перечислить ограничения typeof (array, null)
   - предложить `=== null`, `Array.isArray`, при необходимости `Object.prototype.toString`
-sampleAnswer: |
-  `typeof null === 'object'` — известный артеfact ранней реализации. На null проверяю строго `value === null`.
-  Для массивов — `Array.isArray`. typeof удобен для примитивов и function, но не различает виды object.
+sampleAnswer: "Для null оператор typeof возвращает строку \"object\". Такое поведение сохранилось ради совместимости. Поэтому null я проверяю через строгое равенство, а массив — через Array.isArray: и массив, и обычный объект дают одну и ту же строку \"object\"."

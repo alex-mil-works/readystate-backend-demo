@@ -1,7 +1,7 @@
 id: i01
 kind: interview_phrasing
 phase: phrasing
-prompt: Чем отличаются localStorage, IndexedDB и Cache API?
+prompt: "Объясните вслух, когда выбрать localStorage, IndexedDB или Cache API и что случится с локальными данными на другом устройстве."
 rubric: |-
   Ожидаемые пункты:
   - строки и главный поток против базы

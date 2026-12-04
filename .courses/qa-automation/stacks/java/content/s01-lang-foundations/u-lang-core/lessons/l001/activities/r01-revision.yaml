@@ -4,11 +4,11 @@ phase: revision
 prompt: |
   Что сравнивает `==` для reference-объектов в Java?
 options:
-  - id: a
-    text: Содержимое объектов
   - id: b
     text: Identity (ссылки)
     correct: true
+  - id: a
+    text: Содержимое объектов
   - id: c
     text: Только классы (тип без полей)
   - id: d

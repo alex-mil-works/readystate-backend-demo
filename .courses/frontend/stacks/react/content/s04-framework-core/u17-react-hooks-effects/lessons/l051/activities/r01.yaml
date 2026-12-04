@@ -3,11 +3,11 @@ kind: single_choice
 phase: revision
 prompt: Что должно быть в массиве зависимостей?
 options:
-  - id: a
-    text: Только props, state туда нельзя
   - id: b
     text: Все значения из рендера, которые эффект читает и которые могут меняться
     correct: true
+  - id: a
+    text: Только props, state туда нельзя
   - id: c
     text: Пустой массив, если внутри есть setState
   - id: d

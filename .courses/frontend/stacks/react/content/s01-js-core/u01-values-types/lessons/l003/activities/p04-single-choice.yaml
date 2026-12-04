@@ -4,11 +4,11 @@ phase: practice
 prompt: |
   Какой идиомой часто проверяют «`null` или `undefined`» одной операцией?
 options:
-  - id: a
-    text: '`value === null || value === undefined`'
   - id: b
     text: '`value == null`'
     correct: true
+  - id: a
+    text: '`value === null || value === undefined`'
   - id: c
     text: '`!value`'
   - id: d

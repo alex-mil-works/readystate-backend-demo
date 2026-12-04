@@ -6,11 +6,11 @@ code: |
   var greet = function() { return 'hi'; };
 question: Что произойдёт?
 choices:
-  - id: a
-    text: Выведет 'hi'
   - id: b
     text: 'TypeError: greet is not a function'
     correct: true
+  - id: a
+    text: Выведет 'hi'
   - id: c
     text: ReferenceError
   - id: d

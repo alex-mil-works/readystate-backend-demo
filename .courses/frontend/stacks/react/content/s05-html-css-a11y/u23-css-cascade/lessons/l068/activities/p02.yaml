@@ -1,8 +1,7 @@
 id: p02
 kind: single_choice
 phase: practice
-prompt: Правило `p { color }` стоит ниже, чем `.lead { color }`. Что победит у
-  `<p class="lead">`?
+prompt: "В одном слое обычное правило p { color: blue } стоит после .lead { color: green }. Какое объявление применится к <p class=\"lead\">?"
 options:
   - id: a
     text: "Класс: специфичность выше, чем у элемента"

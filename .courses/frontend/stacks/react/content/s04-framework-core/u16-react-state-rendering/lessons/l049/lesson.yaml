@@ -1,6 +1,6 @@
 id: L049-react-immutable-derived
 order: 49
-title: Immutable updates и derived state
+title: "Обновление объектов и вычисляемые значения"
 titleEn: Immutable Updates and Derived State
 essence: State меняют копией, не мутацией. То, что считается из других данных,
   не хранят вторым куском state.

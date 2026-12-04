@@ -3,13 +3,13 @@ kind: single_choice
 phase: practice
 prompt: Что стоит выносить в custom hook в первую очередь?
 options:
+  - id: c
+    text: Повторяющиеся state, подписку и cleanup
+    correct: true
   - id: a
     text: Каждую кнопку в проекте
   - id: b
     text: Константу заголовка
-  - id: c
-    text: Повторяющиеся state, подписку и cleanup
-    correct: true
   - id: d
     text: Разметку, в которой нет хуков
 explain: Разметку без состояния проще оставить компонентом. Хук окупается на поведении.

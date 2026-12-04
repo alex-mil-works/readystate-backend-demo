@@ -1,9 +1,8 @@
 id: L021-js-timers-microtasks-rendering
 order: 21
-title: Timers, queueMicrotask и rendering
+title: "Таймеры, микрозадачи и отрисовка"
 titleEn: Timers, queueMicrotask & Rendering
-essence: >-
-  Таймер — не часы. Ноль и «через кадр» — разные очереди, а отрисовка стоит между задачами, не внутри стека.
+essence: "Таймер планирует задачу после минимальной задержки. requestAnimationFrame вызывает обработчик перед очередной отрисовкой, когда браузер её планирует."
 depth: mechanism
 required: true
 

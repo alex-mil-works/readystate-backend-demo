@@ -16,5 +16,3 @@ type UserFlags = Flags<{ id: string; active: boolean }>;
 ```
 
 `Record<K, V>` — готовый mapped type: ключи `K`, значения `V`.
-
-Коротко: _mapped type — цикл по ключам на уровне типов_.

@@ -7,11 +7,11 @@ source: original
 prompt: |
   Что вернёт `const n = 0 ?? 10;`?
 options:
-  - id: a
-    text: '10'
   - id: b
     text: '0'
     correct: true
+  - id: a
+    text: '10'
   - id: c
     text: 'null'
   - id: d

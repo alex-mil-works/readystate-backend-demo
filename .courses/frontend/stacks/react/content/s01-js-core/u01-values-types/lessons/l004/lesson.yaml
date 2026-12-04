@@ -1,9 +1,8 @@
 id: L004-js-truthiness-nullish
 order: 4
-title: Truthiness, nullish values и NaN
+title: "Ложные значения, ?? и NaN"
 titleEn: Truthiness, Nullish Values & NaN
-essence: >-
-  `||` vs `??`, falsy-список и `NaN !== NaN`. Связка с дефолтами в React props.
+essence: "Оператор ?? подставляет значение только для null и undefined. Это позволяет сохранить ноль или пустую строку в пропсах компонента."
 depth: mechanism
 required: true
 

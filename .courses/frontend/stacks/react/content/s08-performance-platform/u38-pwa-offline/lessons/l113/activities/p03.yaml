@@ -2,11 +2,14 @@ id: p03
 kind: predict_output
 phase: practice
 code: |-
-  self.addEventListener('fetch', () => {
-    // отвечаем кэшем и не зовём сеть
+  self.addEventListener('fetch', event => {
+    if (event.request.mode === 'navigate') {
+      event.respondWith(caches.open('shell-v1').then(async cache =>
+        (await cache.match('/index.html')) ?? fetch(event.request)
+      ));
+    }
   });
-question: Сервер уже отдал исправление, вкладку контролирует этот worker. Что
-  увидит человек?
+question: "В shell-v1 есть прежний /index.html. Какой документ вернёт этот обработчик при новой навигации после обновления сервера?"
 choices:
   - id: a
     text: Старый кэш, пока стратегия сама не спросит сеть
@@ -17,4 +20,4 @@ choices:
     text: Ошибку TLS
   - id: d
     text: Пустой источник
-explain: Воркер стоит между страницей и сетью. Молчаливый кэш не выпускает фикс.
+explain: "При попадании в кэш правая часть ?? не выполняется. Нужна политика обновления оболочки, иначе обработчик продолжит отдавать старый документ."

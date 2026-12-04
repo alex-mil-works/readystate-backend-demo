@@ -15,7 +15,7 @@ options:
 explain: Assertion — не парсер.
 hints:
   - title: Граница
-    markdown: Честный User возвращает функция, которая проверила unknown.
+    markdown: Функция, принимающая unknown, проверяет нужные поля и только затем возвращает User.
 tags:
   - assertion
 reinforces:

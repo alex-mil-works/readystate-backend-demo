@@ -1,9 +1,8 @@
 id: L007-js-mutation-copies
 order: 7
-title: Mutation, shallow copies и reference identity
+title: "Мутация и поверхностная копия"
 titleEn: Mutation, Shallow Copies & Reference Identity
-essence: >-
-  Почему `{...obj}` не глубокая копия и как identity ломает React state. Immutable update вложенного объекта.
+essence: "Копия объекта через spread сохраняет ссылки на вложенные объекты. При обновлении состояния нужно скопировать объекты вдоль изменяемого пути."
 depth: application
 required: true
 

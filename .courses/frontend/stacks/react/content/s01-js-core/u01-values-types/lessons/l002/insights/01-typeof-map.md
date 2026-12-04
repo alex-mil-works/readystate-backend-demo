@@ -1,11 +1,11 @@
 ---
 id: i01
 kind: insight
-title: Семь результатов typeof
+title: Восемь результатов typeof
 minutes: 3
 ---
 
-# Семь результатов `typeof`
+# Восемь результатов `typeof`
 
 Оператор `typeof` возвращает **строку** — грубую метку типа значения:
 
@@ -18,12 +18,12 @@ minutes: 3
 | `'hi'`             | `"string"`    |
 | `10n`              | `"bigint"`    |
 | `Symbol()`         | `"symbol"`    |
-| `{}`, `[]`, `null` | `"object"`    |
+| `{}`, `[]` | `"object"`    |
 | `function(){}`     | `"function"`  |
 
-Исторический баг: **`typeof null === 'object'`** — артефакт первой реализации (null имел type tag как object). Это классическая ловушка — её часто проверяют отдельно.
+Исторический баг: **`typeof null === 'object'`** — артефакт первой реализации (null имел type tag как object). Поэтому проверяйте `null` отдельно.
 
-`typeof` **не** различает `Array`, `Date`, plain object — всё `"object"`. Для массивов используй `Array.isArray()`.
+`typeof` **не** различает `Array`, `Date`, plain object — всё `"object"`. Для массивов используйте `Array.isArray()`.
 
 ## Практический вывод
 

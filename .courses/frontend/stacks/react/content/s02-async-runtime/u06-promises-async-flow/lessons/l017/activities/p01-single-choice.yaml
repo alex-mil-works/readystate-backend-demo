@@ -4,11 +4,11 @@ phase: practice
 prompt: |
   Что происходит при втором `resolve` внутри того же executor?
 options:
-  - id: a
-    text: Промис переходит в fulfilled с новым значением
   - id: b
     text: Первый исход сохраняется, повторный settle игнорируется
     correct: true
+  - id: a
+    text: Промис переходит в fulfilled с новым значением
   - id: c
     text: Промис становится rejected
   - id: d

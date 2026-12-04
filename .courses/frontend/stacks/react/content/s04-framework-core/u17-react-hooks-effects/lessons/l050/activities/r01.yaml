@@ -3,15 +3,15 @@ kind: single_choice
 phase: revision
 prompt: Два поля формы независимы. Как их хранить?
 options:
+  - id: d
+    text: Два useState, если нет общего инварианта
+    correct: true
   - id: a
     text: Один useState и эффект, который копирует одно поле в другое
   - id: b
     text: Хук внутри map по каждому символу
   - id: c
     text: Только ref, иначе не рендерится
-  - id: d
-    text: Два useState, если нет общего инварианта
-    correct: true
 explain: Общий объект оправдан, когда поля обновляют вместе и валидируют как форму.
 hints:
   - title: Порядок

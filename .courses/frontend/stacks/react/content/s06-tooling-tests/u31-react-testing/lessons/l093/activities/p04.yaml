@@ -1,19 +1,15 @@
 id: p04
 kind: single_choice
 phase: practice
-prompt: >-
-  После клика «Сохранить» текст статуса появляется из промиса. Тест иногда
-  падает на getByText('Сохранено'). Почему и что заменить?
+prompt: После клика «Сохранить» текст статуса появляется из промиса. Тест иногда падает на getByText('Сохранено'). Почему и что заменить?
 options:
+  - id: b
+    text: "Дождаться появления статуса через await screen.findByText('Сохранено')."
+    correct: true
   - id: a
     text: getBy всегда ждёт сеть; оставить как есть
-  - id: b
-    text: >-
-      getBy синхронный — узла ещё нет; нужен findByText (или waitFor с ним)
-    correct: true
   - id: c
     text: Заменить на querySelector по классу статуса
   - id: d
     text: Убрать await у user.click — так стабильнее
-explain: Флак от гонки «клик → асинхронный UI». findBy ждёт появление; getBy —
-  нет.
+explain: "После клика обработчик может ещё ожидать ответ. await screen.findByText повторяет поиск до появления текста или истечения тайм-аута."

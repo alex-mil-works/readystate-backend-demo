@@ -1,7 +1,7 @@
 id: i01
 kind: interview_phrasing
 phase: phrasing
-prompt: Как вы пользуетесь Lighthouse и записью в DevTools?
+prompt: "Объясните вслух, как выбрать запись в DevTools по жалобе пользователя и сопоставить её с полевыми данными."
 rubric: |-
   Ожидаемые пункты:
   - запись сети и главного потока

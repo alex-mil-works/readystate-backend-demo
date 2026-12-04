@@ -1,6 +1,6 @@
 id: L042-ts-react-state-hooks
 order: 42
-title: State, refs, reducers и custom hooks
+title: "Типы состояния, ссылок и действий редьюсера"
 titleEn: State, Refs, Reducers, and Custom Hooks
 essence: "`useState` хранит снимок данных. `useRef` для DOM начинается с `null`.
   Редьюсер сужают union действия. Хук возвращает кортеж или объект с явными

@@ -1,7 +1,7 @@
 id: r-s03-u13-u14-bridge
 kind: single_choice
 phase: revision
-prompt: Ответ fetch кладут в `useState<User>` через `as User`. Какой шов пропущен?
+prompt: "Код записывает ответ API в useState<User> через as User. Какую проверку он пропустил?"
 options:
   - id: a
     text: Разбор `unknown` до записи в state
@@ -16,7 +16,7 @@ explain: Аннотация state не валидирует сеть. Парсе
   перед setState.
 hints:
   - title: U13 → U14
-    markdown: Честный `User | null` в useState начинается с null и получает User
+    markdown: Состояние типа `User | null` в useState начинается с null и получает User
       только после parse.
 tags:
   - typescript

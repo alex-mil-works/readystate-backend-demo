@@ -1,6 +1,6 @@
 id: L017-js-promise-states
 order: 17
-title: Состояния Promise, resolution и chaining
+title: "Состояния промиса и цепочки then"
 titleEn: Promise States, Resolution & Chaining
 essence: >-
   Promise фиксирует один исход и возвращает новый промис на каждом then — исходный объект не переписывается.

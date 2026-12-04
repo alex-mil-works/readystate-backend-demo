@@ -9,13 +9,13 @@ code: |-
   }
 question: С какого значения стартовал счётчик 0. Сколько станет после `addTwice`?
 choices:
+  - id: c
+    text: "2"
+    correct: true
   - id: a
     text: "1"
   - id: b
     text: "0"
-  - id: c
-    text: "2"
-    correct: true
   - id: d
     text: undefined
 explain: Каждый updater видит уже увеличенное предыдущее значение.
