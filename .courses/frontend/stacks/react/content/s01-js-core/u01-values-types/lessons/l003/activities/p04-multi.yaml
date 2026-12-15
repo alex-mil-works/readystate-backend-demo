@@ -1,0 +1,18 @@
+id: p04
+kind: multi_select
+phase: practice
+prompt: |
+  Отметьте все выражения, результат которых равен `true`.
+options:
+  - id: object-nan
+    text: "`Object.is(NaN, NaN)`"
+    correct: true
+  - id: strict-zero
+    text: "`+0 === -0`"
+    correct: true
+  - id: strict-nan
+    text: "`NaN === NaN`"
+  - id: object-zero
+    text: "`Object.is(+0, -0)`"
+explain: |
+  `===` считает два нуля равными и не считает `NaN` равным себе. `Object.is` делает наоборот: `NaN` совпадает с `NaN`, а `+0` и `-0` различаются.

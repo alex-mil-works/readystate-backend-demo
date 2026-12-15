@@ -1,16 +1,16 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Импорт работает локально, хотя пакета нет в dependencies. Чем это пахнет
-  на npm?
+prompt: Какие признаки указывают на использование pnpm?
 options:
   - id: a
-    text: "Фантомной зависимостью: пакет поднялся из чужого дерева"
+    text: "`pnpm-lock.yaml`"
     correct: true
   - id: b
-    text: Так SemVer и задуман
+    text: '`"packageManager": "pnpm@10.0.0"`'
+    correct: true
   - id: c
-    text: pnpm всегда так делает и это правильно
+    text: Один `package.json` без других признаков
   - id: d
-    text: Это peerDependency по определению
-explain: На строгой установке импорт сломается. Пакет нужно объявить.
+    text: Наличие папки `node_modules` само по себе
+explain: Манифест и каталог установки встречаются у разных менеджеров.

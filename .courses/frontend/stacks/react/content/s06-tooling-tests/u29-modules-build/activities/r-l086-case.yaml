@@ -1,0 +1,11 @@
+id: r-l086-case
+kind: fix_code
+phase: revision
+prompt: Какая функция React позволяет лениво загрузить компонент с экспортом по умолчанию через `import()`?
+starter: ""
+accepted:
+  - lazy
+explain: Она принимает функцию загрузки. Состояние ожидания можно показать через Suspense.
+reinforces:
+  - L086-mod-esm-splitting
+source: original

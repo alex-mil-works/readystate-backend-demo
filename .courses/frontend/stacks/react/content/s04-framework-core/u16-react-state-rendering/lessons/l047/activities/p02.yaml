@@ -1,21 +1,16 @@
 id: p02
-kind: predict_output
+kind: multi_select
 phase: practice
-code: |-
-  function onClick() {
-    setN((prev) => prev + 1);
-    setN((prev) => prev + 1);
-  }
-question: Чему будет равен счётчик после клика, если до него был 0?
-choices:
-  - id: b
-    text: "2: каждый updater видит результат предыдущего"
-    correct: true
+prompt: В обработчике `n === 4`. После `setN(9)` какие чтения дадут 4?
+options:
   - id: a
-    text: "1"
+    text: "`console.log(n)` в том же вызове"
+    correct: true
+  - id: b
+    text: Чтение `n` в таймере, созданном этим обработчиком
+    correct: true
   - id: c
-    text: "0"
+    text: Чтение `n` в новом рендере с применённой заменой
   - id: d
-    text: Зависит от `console.log` внутри рендера
-explain: Функциональное обновление ставится в очередь и получает уже обновлённое
-  значение.
+    text: Аргумент следующего `setN(prev => prev + 1)` в той же очереди
+explain: Захваченная переменная остаётся 4. Очередь уже содержит замену на 9.

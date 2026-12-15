@@ -1,15 +1,16 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Зачем `lang="ru"` на корне документа?
+prompt: Что работает до загрузки клиентского JS при доступном сервере?
 options:
   - id: a
-    text: Скринридер выбирает произношение, переводчик и поиск видят язык
+    text: Ссылка с `href`
     correct: true
   - id: b
-    text: Так подключается CSS
+    text: Форма с `action` и кнопкой отправки
+    correct: true
   - id: c
-    text: Без lang запрещены заголовки
+    text: "`div` только с обработчиком клика"
   - id: d
-    text: Это замена title
-explain: Язык — свойство документа, не оформления.
+    text: Кнопка `type="button"` без обработчика
+explain: Браузер знает, как перейти по адресу и отправить форму.

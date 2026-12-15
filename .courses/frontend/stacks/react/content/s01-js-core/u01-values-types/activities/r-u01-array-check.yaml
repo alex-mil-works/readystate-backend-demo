@@ -1,0 +1,12 @@
+id: r-u01-array-check
+kind: fix_code
+phase: revision
+reinforces:
+  - L002-js-typeof-primitives
+source: original
+prompt: Вставьте полное имя стандартного метода проверки массива в `___(value)`. Укажите имя объекта и метода без скобок.
+starter: ""
+accepted:
+  - Array.isArray
+explain: |
+  И массив, и обычный объект дают `typeof` `"object"`. `Array.isArray(value)` истинен только для массива.

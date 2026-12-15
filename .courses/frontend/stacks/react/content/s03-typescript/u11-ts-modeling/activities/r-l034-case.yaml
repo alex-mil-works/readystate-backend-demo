@@ -1,0 +1,11 @@
+id: r-l034-case
+kind: fix_code
+phase: revision
+prompt: Какой оператор создаёт пересечение типов `Base ___ WithId`?
+starter: ""
+accepted:
+  - "&"
+explain: Нужно удовлетворить обоим наборам требований.
+reinforces:
+  - L034-ts-unions-narrowing
+source: original

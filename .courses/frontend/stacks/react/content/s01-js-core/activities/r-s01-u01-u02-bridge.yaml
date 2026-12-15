@@ -1,24 +1,27 @@
 id: r-s01-u01-u02-bridge
-kind: single_choice
+kind: multi_select
 phase: revision
-tags: [const, references, mutation]
-reinforces: ['L001-js-values-model', 'L007-js-mutation-copies']
-source: original
-prompt: |
-  `const state = { count: 0 }; state.count++` — ошибка?
+prompt: "Пусть `const state = { count: 0 }; state.count++`. Какие утверждения верны?"
 options:
   - id: a
-    text: Нет — `const` не запрещает мутацию по ссылке; для React нужен immutable update
+    text: Значение поля станет 1
     correct: true
   - id: b
-    text: Да — `const` делает объект frozen
+    text: Ссылка в переменной останется прежней
+    correct: true
   - id: c
-    text: Да — только `let` для полей
+    text: "`const` заморозит объект"
   - id: d
-    text: Зависит от `use strict`
-explain: |
-  Связка U01 (`const` = binding) и U02 (mutation + React): инкремент поля мутирует объект; setState требует новой reference.
+    text: React автоматически получит новый объект
+explain: Константа запрещает переназначить переменную. Для состояния React такая мутация портит предыдущий снимок.
 hints:
-  - title: U01 → U02
-    markdown: |
-      `const` фиксирует ссылку; immutability для UI — отдельное правило (новый объект/spread).
+  - title: Подсказка
+    markdown: Различайте переменную и поле объекта.
+tags:
+  - const
+  - references
+  - mutation
+reinforces:
+  - L001-js-values-model
+  - L007-js-mutation-copies
+source: original

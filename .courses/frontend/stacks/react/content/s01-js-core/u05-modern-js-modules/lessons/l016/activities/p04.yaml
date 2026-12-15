@@ -1,0 +1,8 @@
+id: p04
+kind: fix_code
+phase: practice
+prompt: В `export class Cart {}` класс экспортирован по имени. Вставьте имя в `import { ___ as Basket } from './cart.js'`.
+starter: ""
+accepted:
+  - Cart
+explain: До `as` стоит имя экспорта, после — локальное имя.

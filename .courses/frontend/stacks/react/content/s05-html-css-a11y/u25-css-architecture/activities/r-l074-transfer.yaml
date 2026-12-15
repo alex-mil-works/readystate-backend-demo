@@ -1,0 +1,11 @@
+id: r-l074-transfer
+kind: fix_code
+phase: revision
+prompt: Класс `.cart__item` в БЭМ принадлежит какому блоку?
+starter: ""
+accepted:
+  - cart
+explain: Имя блока стоит до разделителя элемента.
+reinforces:
+  - L074-css-bem-modules
+source: original

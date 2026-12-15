@@ -1,0 +1,20 @@
+id: r-u01-cart-mutate
+kind: multi_select
+phase: revision
+reinforces:
+  - L001-js-values-model
+source: original
+prompt: "Пусть `const cart = { items: [{ qty: 1 }] }; let draft = cart`. Какие операции изменят исходную корзину? Варианты независимы."
+options:
+  - id: qty
+    text: "`draft.items[0].qty = 3`"
+    correct: true
+  - id: push
+    text: "`draft.items.push({ sku: 'bun', qty: 1 })`"
+    correct: true
+  - id: copy
+    text: "`const next = { ...cart, items: cart.items.map((item) => ({ ...item })) }`"
+  - id: rebind
+    text: "`draft = { items: [] }`"
+explain: |
+  Запись поля и `push` идут в общий объект. Новая структура из spread и присваивание `draft = ...` исходную корзину не меняют.

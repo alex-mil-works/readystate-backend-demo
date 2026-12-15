@@ -1,0 +1,9 @@
+id: r01
+kind: fix_code
+phase: revision
+prompt: После `for (var i = 0; i < 2; i++) rows[i].onclick = () => save(i)` нажали первую кнопку. Какое число получит save?
+starter: ""
+accepted:
+  - "2"
+explain: |
+  После двух итераций условие `i < 2` ложно при `i === 2`. Все обработчики читают эту одну переменную.

@@ -1,0 +1,11 @@
+id: r-l075-case
+kind: fix_code
+phase: revision
+prompt: Какой префикс перед двоеточием в Tailwind обозначает наведение мыши?
+starter: ""
+accepted:
+  - hover
+explain: Вариант задаёт условие применения утилиты.
+reinforces:
+  - L075-css-tailwind
+source: original

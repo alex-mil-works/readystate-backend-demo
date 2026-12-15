@@ -1,15 +1,19 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Что такое ветка в Git?
+prompt: Какие команды сами по себе оставляют рабочие файлы без изменений?
 options:
   - id: a
-    text: Указатель на коммит, который двигается с новыми снимками
+    text: "`git status`"
     correct: true
   - id: b
-    text: Отдельная копия всей папки проекта на диске
+    text: "`git diff --staged`"
+    correct: true
   - id: c
-    text: Только список изменённых строк
+    text: "`git log`"
+    correct: true
   - id: d
-    text: Удалённый сервер
-explain: Указатель лёгкий. Объекты коммитов общие для репозитория.
+    text: "`git switch` на ветку с другими версиями файлов"
+  - id: e
+    text: "`git merge` с изменениями в отслеживаемых файлах"
+explain: Просмотр различий и истории не переключает рабочую копию.

@@ -1,0 +1,11 @@
+id: r-l021-transfer
+kind: fix_code
+phase: revision
+prompt: Чем отменяют повторяющийся таймер `setInterval`? Имя парной функции.
+starter: ""
+accepted:
+  - clearInterval
+explain: Передайте идентификатор, полученный при регистрации.
+reinforces:
+  - L021-js-timers-microtasks-rendering
+source: original

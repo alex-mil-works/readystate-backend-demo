@@ -1,15 +1,16 @@
 id: p03
-kind: single_choice
+kind: ordering
 phase: practice
-prompt: Чем flex отличается от задачи «сетка из строк и колонок сразу»?
-options:
+prompt: "Расставьте токены сокращения `flex: 2 1 0%` в порядке их значений."
+items:
   - id: a
-    text: Flex ведёт одну ось, вторая только выравнивает
-    correct: true
+    text: Коэффициент роста
   - id: b
-    text: Flex всегда двумерный
+    text: Коэффициент сжатия
   - id: c
-    text: Flex не умеет gap
-  - id: d
-    text: Flex заменяет таблицу данных
-explain: Двумерную раскладку проще отдать grid.
+    text: Начальный размер
+answerIds:
+  - a
+  - b
+  - c
+explain: Сначала идут два коэффициента, затем basis.

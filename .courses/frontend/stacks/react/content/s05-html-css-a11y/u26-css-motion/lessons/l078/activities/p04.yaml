@@ -1,0 +1,16 @@
+id: p04
+kind: ordering
+phase: practice
+prompt: Упорядочьте основные этапы полного обновления кадра после расчёта стилей.
+items:
+  - id: a
+    text: Расчёт геометрии (layout)
+  - id: b
+    text: Отрисовка (paint)
+  - id: c
+    text: Композиция (composite)
+answerIds:
+  - a
+  - b
+  - c
+explain: Если изменились только свойства композиции, браузер может пропустить часть этапов.

@@ -1,0 +1,18 @@
+id: p04
+kind: select_order
+phase: practice
+prompt: Соберите объявление обобщённой функции для первого видимого элемента с готовым типом `Props<T>`. Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`function First<T>`"
+  - id: b
+    text: "`({ items, renderItem }: Props<T>) {`"
+  - id: c
+    text: "`return items.length ? renderItem(items[0]!) : null }`"
+  - id: d
+    text: "`return renderItem(items) }`"
+answerIds:
+  - a
+  - b
+  - c
+explain: В функцию отрисовки передаётся элемент непустого плотного массива.

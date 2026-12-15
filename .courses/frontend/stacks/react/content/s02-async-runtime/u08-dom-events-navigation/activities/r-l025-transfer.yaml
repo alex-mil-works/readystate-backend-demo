@@ -1,0 +1,11 @@
+id: r-l025-transfer
+kind: fix_code
+phase: revision
+prompt: Как называется событие окна при переходе назад между двумя записями `pushState` одного документа?
+starter: ""
+accepted:
+  - popstate
+explain: Приложение может восстановить состояние по текущему адресу.
+reinforces:
+  - L025-js-history-navigation
+source: original

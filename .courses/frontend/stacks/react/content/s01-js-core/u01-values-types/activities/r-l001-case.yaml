@@ -1,0 +1,11 @@
+id: r-l001-case
+kind: fix_code
+phase: revision
+prompt: "Было `let a = { n: 3 }; const b = a; a = { n: 8 }`. Чему равно `b.n`?"
+starter: ""
+accepted:
+  - "3"
+explain: Присваивание меняет значение переменной `a`. Свойство прежнего объекта никто не менял.
+reinforces:
+  - L001-js-values-model
+source: original

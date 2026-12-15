@@ -1,0 +1,11 @@
+id: r-l087-case
+kind: fix_code
+phase: revision
+prompt: Как по умолчанию называется каталог результата `vite build`?
+starter: ""
+accepted:
+  - dist
+explain: Имя можно изменить через build.outDir.
+reinforces:
+  - L087-mod-vite
+source: original

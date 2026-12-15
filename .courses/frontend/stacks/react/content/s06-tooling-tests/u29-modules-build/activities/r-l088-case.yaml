@@ -1,0 +1,13 @@
+id: r-l088-case
+kind: fix_code
+phase: revision
+prompt: Как называется удаление неиспользуемых экспортов? Два английских слова.
+starter: ""
+accepted:
+  - tree shaking
+  - tree-shaking
+  - Tree shaking
+explain: Статическая структура ES-модулей помогает анализировать использование.
+reinforces:
+  - L088-mod-bundlers
+source: original

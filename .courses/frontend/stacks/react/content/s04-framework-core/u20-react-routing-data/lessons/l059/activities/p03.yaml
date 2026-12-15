@@ -1,15 +1,8 @@
 id: p03
-kind: single_choice
+kind: fix_code
 phase: practice
-prompt: Черновик поля «заметка» на один сеанс. Куда его класть?
-options:
-  - id: a
-    text: В локальный state формы, не в URL
-    correct: true
-  - id: b
-    text: Обязательно в search params на каждый символ
-  - id: c
-    text: В key маршрута
-  - id: d
-    text: Только в document.cookie
-explain: Не всё состояние — адрес. В URL попадает то, чем делятся и что восстанавливают.
+prompt: Заполните метод `params.___('page', '2')`, заменяющий все прежние значения ключа одним.
+starter: ""
+accepted:
+  - set
+explain: "`append` добавил бы ещё одно значение."

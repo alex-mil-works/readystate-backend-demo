@@ -1,0 +1,17 @@
+id: p01
+kind: multi_select
+phase: practice
+prompt: 'Пусть `const cart = { items: [{ sku: "tea", qty: 1 }] }`. Какие операции изменят эту корзину? Каждый вариант выполняется отдельно.'
+options:
+  - id: qty
+    text: "`const draft = cart; draft.items[0].qty = 2`"
+    correct: true
+  - id: push
+    text: "`const draft = cart; draft.items.push({ sku: 'bun', qty: 1 })`"
+    correct: true
+  - id: note
+    text: "`const next = { ...cart }; next.note = 'gift'`"
+  - id: clone
+    text: "`const next = { ...cart, items: cart.items.map((item) => ({ ...item })) }; next.items[0].qty = 9`"
+explain: |
+  `draft` и `cart` — одна ссылка, поэтому запись `qty` и `push` меняют исходную корзину. `next.note` пишет в новый объект. `map` с копией позиции меняет уже другой товар, не исходный.

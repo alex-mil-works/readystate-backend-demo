@@ -1,15 +1,16 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Коммит уже в main, и его забрали другие. Как убрать эффект этой правки?
+prompt: Что верно о `git revert` обычного коммита при успешном завершении по умолчанию?
 options:
   - id: a
-    text: "revert: новый коммит отменяет изменения"
+    text: Появляется новый коммит
     correct: true
   - id: b
-    text: reset --hard и force-push main
+    text: Исходный коммит остаётся в истории
+    correct: true
   - id: c
-    text: удалить reflog на сервере одной кнопкой
+    text: Ссылка ветки просто сдвигается назад
   - id: d
-    text: стереть файл .git у всех
-explain: Revert не требует переписывать уже скачанную историю.
+    text: Удаляются копии коммита у коллег
+explain: Обратные изменения публикуются поверх существующей истории.

@@ -1,0 +1,11 @@
+id: r-l074-case
+kind: fix_code
+phase: revision
+prompt: В `styles.price` как называется локальный класс из CSS без точки?
+starter: ""
+accepted:
+  - price
+explain: Импорт даёт соответствие между локальным и итоговым именем.
+reinforces:
+  - L074-css-bem-modules
+source: original

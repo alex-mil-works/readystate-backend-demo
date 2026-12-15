@@ -1,19 +1,11 @@
 id: r01
-kind: single_choice
+kind: fix_code
 phase: revision
-prompt: Почему голый `history.pushState` без роутера не меняет React-экран?
-options:
-  - id: a
-    text: Адрес сменился, но React не подписан и не перечитал дерево
-    correct: true
-  - id: b
-    text: pushState стирает state хуков
-  - id: c
-    text: Браузер запрещает pushState в React
-  - id: d
-    text: Нужен ещё location.reload
-explain: Роутер слушает history и уже тогда рендерит маршрут.
+prompt: Сколько событий `popstate` автоматически вызовет один успешный `history.pushState` без перехода назад или вперёд?
+starter: ""
+accepted:
+  - "0"
+explain: Приложение должно согласовать новый адрес с экраном. Маршрутизатор обычно делает это при собственной навигации.
 hints:
-  - title: Один источник
-    markdown: Не храните копию pathname в useState «для удобства», если её надо
-      вручную синхронизировать.
+  - title: Маршрутизация и состояние в URL
+    markdown: Добавление записи и переход по истории — разные операции.

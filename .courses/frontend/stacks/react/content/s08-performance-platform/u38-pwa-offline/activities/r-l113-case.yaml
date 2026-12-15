@@ -1,0 +1,11 @@
+id: r-l113-case
+kind: fix_code
+phase: revision
+prompt: Какой метод события `fetch` позволяет передать подготовленный ответ?
+starter: ""
+accepted:
+  - respondWith
+explain: Можно передать и промис ответа.
+reinforces:
+  - L113-pwa-service-worker
+source: original

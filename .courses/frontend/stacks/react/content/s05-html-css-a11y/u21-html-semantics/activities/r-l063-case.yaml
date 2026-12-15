@@ -1,0 +1,11 @@
+id: r-l063-case
+kind: fix_code
+phase: revision
+prompt: Заполните `<th scope="___">Цена</th>` для заголовка столбца.
+starter: ""
+accepted:
+  - col
+explain: Так задаётся связь с ячейками столбца.
+reinforces:
+  - L063-html-links-media
+source: original

@@ -1,0 +1,11 @@
+id: r-l082-transfer
+kind: fix_code
+phase: revision
+prompt: Какой режим `git reset` перемещает HEAD, сохраняя индекс и рабочие файлы? Введите длинный флаг.
+starter: ""
+accepted:
+  - --soft
+explain: Изменения остаются подготовленными относительно нового HEAD.
+reinforces:
+  - L082-git-reflog-restore
+source: original

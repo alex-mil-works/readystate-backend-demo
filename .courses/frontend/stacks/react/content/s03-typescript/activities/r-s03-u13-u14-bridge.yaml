@@ -1,23 +1,22 @@
 id: r-s03-u13-u14-bridge
-kind: single_choice
+kind: ordering
 phase: revision
-prompt: "Код записывает ответ API в useState<User> через as User. Какую проверку он пропустил?"
-options:
+prompt: Упорядочьте получение профиля для состояния типа `User | null`. Валидатор выбрасывает ошибку при несовпадении схемы.
+items:
   - id: a
-    text: Разбор `unknown` до записи в state
-    correct: true
+    text: Получить сырое значение как unknown
   - id: b
-    text: Нужен только `React.FC`
+    text: Проверить поля через parseUser
   - id: c
-    text: Достаточно generic на компоненте списка
-  - id: d
-    text: State и так проверит JSON при рендере
-explain: Аннотация state не валидирует сеть. Парсер из прошлого юнита стоит
-  перед setState.
+    text: Передать проверенный профиль в setUser
+answerIds:
+  - a
+  - b
+  - c
+explain: Параметр типа у useState не проверяет ответы API во время выполнения.
 hints:
-  - title: U13 → U14
-    markdown: Состояние типа `User | null` в useState начинается с null и получает User
-      только после parse.
+  - title: Подсказка
+    markdown: Внешние данные требуют проверки до использования.
 tags:
   - typescript
 reinforces:

@@ -1,0 +1,11 @@
+id: r-l024-case
+kind: fix_code
+phase: revision
+prompt: Какой метод события отменяет стандартный переход по ссылке при обычном клике в непассивном обработчике?
+starter: ""
+accepted:
+  - preventDefault
+explain: Отменяется действие браузера для отменяемого события.
+reinforces:
+  - L024-js-events-delegation
+source: original

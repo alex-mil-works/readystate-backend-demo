@@ -1,0 +1,11 @@
+id: r-l039-case
+kind: fix_code
+phase: revision
+prompt: Как называется тип остатка в полностью разобранном объединении?
+starter: ""
+accepted:
+  - never
+explain: После исключения всех вариантов не остаётся значений.
+reinforces:
+  - L039-ts-discriminated-satisfies
+source: original

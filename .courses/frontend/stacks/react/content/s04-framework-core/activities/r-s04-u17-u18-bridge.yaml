@@ -1,23 +1,26 @@
 id: r-s04-u17-u18-bridge
-kind: single_choice
+kind: select_order
 phase: revision
-prompt: "Обработчик отправки формы устанавливает флаг, а эффект по флагу вызывает fetch. Как упростить отправку?"
-options:
+prompt: Соберите обработчик отправки управляемой формы без навигации и без эффекта по флагу. Выберите 3 элемента и расставьте их по порядку.
+items:
   - id: a
-    text: "Событие уже есть: запрос должен стартовать в onSubmit"
-    correct: true
+    text: "`function handleSubmit(e) {`"
   - id: b
-    text: Controlled input нельзя отправить без эффекта
+    text: "`e.preventDefault()`"
   - id: c
-    text: preventDefault заменяет обработчик
+    text: "`save(query) }`"
   - id: d
-    text: Ref формы сам сериализует поля в state
-explain: Флаг легко оставить true и отправить форму снова. Клик или submit
-  происходят один раз.
+    text: "`setSubmitted(true) }`"
+  - id: e
+    text: "`useEffect(() => save(query), [])`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Отправку запускает событие формы. Эффект при монтировании мог бы отправить запрос без действия человека.
 hints:
-  - title: U17 → U18
-    markdown: Эффект синхронизирует внешний мир. Отправка формы — событие
-      controlled-полей.
+  - title: Подсказка
+    markdown: Запрос вызван конкретным действием пользователя.
 tags:
   - react
 reinforces:

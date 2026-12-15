@@ -8,9 +8,11 @@ required: true
 insights:
   - insights/01-match.md
   - insights/02-index-key.md
+  - insights/03-case.md
 activities:
   - activities/p01.yaml
   - activities/p02.yaml
   - activities/p03.yaml
+  - activities/p04.yaml
   - activities/r01.yaml
   - activities/i01-phrasing.yaml

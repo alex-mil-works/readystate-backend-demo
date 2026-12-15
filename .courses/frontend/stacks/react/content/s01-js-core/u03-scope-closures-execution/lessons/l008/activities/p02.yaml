@@ -1,0 +1,19 @@
+id: p02
+kind: multi_select
+phase: practice
+prompt: Какие выражения до строки `let total = 0` в том же блоке выбросят ошибку, если выполнить каждое отдельно?
+options:
+  - id: a
+    text: "`typeof total`"
+    correct: true
+  - id: b
+    text: "`total = 1`"
+    correct: true
+  - id: c
+    text: "`total + 1`"
+    correct: true
+  - id: d
+    text: "`() => total`"
+  - id: e
+    text: "`typeof missingName`, если такого имени нигде нет"
+explain: Создание функции откладывает чтение. Для необъявленного имени у `typeof` есть особое правило, для TDZ его нет.

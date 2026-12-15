@@ -1,0 +1,11 @@
+id: r-l092-transfer
+kind: fix_code
+phase: revision
+prompt: Срок равен 500 мс. Какое ближайшее целое время в миллисекундах ещё меньше срока?
+starter: ""
+accepted:
+  - "499"
+explain: Это последняя точка до границы для целых миллисекунд.
+reinforces:
+  - L092-test-unit-vitest
+source: original

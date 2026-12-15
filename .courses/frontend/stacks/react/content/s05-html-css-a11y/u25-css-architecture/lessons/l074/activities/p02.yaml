@@ -1,15 +1,20 @@
 id: p02
-kind: single_choice
+kind: select_order
 phase: practice
-prompt: Два файла называют класс title. Что сделает CSS Module?
-options:
+prompt: Соберите JSX заголовка с импортированным объектом классов. Выберите 3 элемента и расставьте их по порядку.
+items:
   - id: a
-    text: Выдаст разные конечные классы, стили не смешаются
-    correct: true
+    text: "`import styles from './Card.module.css'`"
   - id: b
-    text: Склеит их в один глобальный title
+    text: "`const cls = styles.title`"
   - id: c
-    text: Удалит оба
+    text: "`const title = <h2 className={cls}>Заказ</h2>`"
   - id: d
-    text: Превратит title в id
-explain: Локальное имя — хеш файла. Глобальный класс так не изолирован.
+    text: "`const cls = 'styles.title'`"
+  - id: e
+    text: '`const title = <h2 className="cls" />`'
+answerIds:
+  - a
+  - b
+  - c
+explain: В фигурных скобках JSX читает значение переменной.

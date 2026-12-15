@@ -1,15 +1,19 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Нужна кнопка «Сохранить». Что выбрать?
+prompt: Что требуется для самодельной кнопки на `div` помимо роли?
 options:
   - id: a
-    text: button без ARIA
+    text: Доступ с клавиатуры через фокус
     correct: true
   - id: b
-    text: div role=button и надежда, что клик достаточен
+    text: Активация по Enter и пробелу
+    correct: true
   - id: c
-    text: span role=link без href
+    text: Доступное имя
+    correct: true
   - id: d
-    text: aria-hidden на всей форме
-explain: Нативная кнопка уже имеет роль и клавиатуру.
+    text: Положительный `tabindex` обязательно
+  - id: e
+    text: '`aria-hidden="true"` на кнопке'
+explain: Роль не создаёт обработчики. Нативная кнопка уже поддерживает клавиатуру.

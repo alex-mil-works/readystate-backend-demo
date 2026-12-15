@@ -1,0 +1,11 @@
+id: r-l115-case
+kind: fix_code
+phase: revision
+prompt: Какой метод `navigator.storage` даёт оценку квоты и занятого места?
+starter: ""
+accepted:
+  - estimate
+explain: Значения приблизительны и могут измениться.
+reinforces:
+  - L115-pwa-storage
+source: original

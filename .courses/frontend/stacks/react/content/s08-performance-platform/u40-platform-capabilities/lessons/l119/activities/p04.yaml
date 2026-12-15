@@ -1,0 +1,20 @@
+id: p04
+kind: select_order
+phase: practice
+prompt: Соберите регистрацию и явную вставку нового экземпляра определённого элемента. Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`customElements.define('order-card', OrderCard)`"
+  - id: b
+    text: "`const card = document.createElement('order-card')`"
+  - id: c
+    text: "`document.body.append(card)`"
+  - id: d
+    text: "`customElements.define('ordercard', OrderCard)`"
+  - id: e
+    text: "`document.body.append(OrderCard)`"
+answerIds:
+  - a
+  - b
+  - c
+explain: В этом сценарии конструктор зарегистрирован до создания узла. Имя пользовательского элемента содержит дефис.

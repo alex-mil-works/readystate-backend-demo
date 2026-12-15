@@ -1,0 +1,11 @@
+id: r-l107-transfer
+kind: fix_code
+phase: revision
+prompt: Какой перцентиль обычно используют для оценки Core Web Vitals по группе визитов? Число.
+starter: ""
+accepted:
+  - "75"
+explain: Границу оценивают отдельно для разных классов устройств.
+reinforces:
+  - L107-perf-cwv
+source: original

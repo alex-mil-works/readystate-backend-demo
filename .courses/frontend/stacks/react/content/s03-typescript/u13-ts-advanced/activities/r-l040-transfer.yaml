@@ -1,0 +1,11 @@
+id: r-l040-transfer
+kind: fix_code
+phase: revision
+prompt: Что вернёт `Number.isFinite('12')` в JavaScript?
+starter: ""
+accepted:
+  - "false"
+explain: Строка не преобразуется.
+reinforces:
+  - L040-ts-runtime-validation
+source: original

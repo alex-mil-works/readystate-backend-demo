@@ -1,0 +1,19 @@
+id: r-l098-transfer
+kind: multi_select
+phase: revision
+prompt: Какие URL имеют один источник с `https://shop.example`?
+options:
+  - id: a
+    text: "`https://shop.example/cart`"
+    correct: true
+  - id: b
+    text: "`https://shop.example:443/?x=1`"
+    correct: true
+  - id: c
+    text: "`http://shop.example`"
+  - id: d
+    text: "`https://api.shop.example`"
+explain: Стандартный порт HTTPS совпадает с явно указанным 443. Схема и хост должны совпасть.
+reinforces:
+  - L098-sec-origin-cors
+source: original

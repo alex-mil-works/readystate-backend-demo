@@ -1,0 +1,11 @@
+id: r-l008-case
+kind: fix_code
+phase: revision
+prompt: Как называется исключение при чтении `price` до `const price = 1` в том же блоке? Введите имя класса.
+starter: ""
+accepted:
+  - ReferenceError
+explain: Переменная уже в области видимости, но ещё не инициализирована.
+reinforces:
+  - L008-js-lexical-scope-tdz
+source: original

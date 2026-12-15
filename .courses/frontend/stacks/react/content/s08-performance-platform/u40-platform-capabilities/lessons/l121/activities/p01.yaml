@@ -1,15 +1,19 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Где оказывается закрытый ключ passkey?
+prompt: Что должен проверить сервер при входе с passkey?
 options:
   - id: a
-    text: У платформы, не в localStorage сайта
+    text: Соответствие одноразовому challenge
     correct: true
   - id: b
-    text: В полезной нагрузке JWT на клиенте
+    text: Подпись зарегистрированным открытым ключом
+    correct: true
   - id: c
-    text: В репозитории фронтенда
+    text: Допустимые origin и RP ID
+    correct: true
   - id: d
-    text: В Cache API
-explain: Сайт хранит открытый ключ и проверяет подпись на сервере.
+    text: Только наличие API в браузере
+  - id: e
+    text: Только текст кнопки входа
+explain: Клиентский диалог предоставляет данные для проверки. Сессию создают после проверки.

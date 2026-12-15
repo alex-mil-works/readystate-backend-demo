@@ -1,15 +1,16 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Что из URL не отправляется на сервер?
+prompt: Какие части обычного HTTPS-адреса попадают в путь запроса с параметрами?
 options:
   - id: a
-    text: "Фрагмент после #"
+    text: "`/orders`"
     correct: true
   - id: b
-    text: Путь
+    text: "`?page=2`"
+    correct: true
   - id: c
-    text: Query
+    text: "`#total`"
   - id: d
-    text: Имя хоста
-explain: Якорь нужен браузеру для прокрутки и клиентского роутера. Сервер его не видит.
+    text: Название вкладки
+explain: Фрагмент остаётся в браузере. Параметры уходят вместе с путём.

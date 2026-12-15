@@ -1,0 +1,12 @@
+id: p04
+kind: fix_code
+phase: practice
+prompt: Замените только имя объекта во второй строке, чтобы увеличить количество у копии и сохранить прежний заказ.
+code: |-
+  const next = { ...order };
+  order.qty += 1;
+  return next;
+starter: order
+accepted:
+  - next
+explain: Копия создана до записи. Поле количества — число, поэтому запись в `next.qty` не затронет `order.qty`.

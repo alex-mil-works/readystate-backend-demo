@@ -1,15 +1,20 @@
 id: p02
-kind: single_choice
+kind: select_order
 phase: practice
-prompt: Что даёт CSP, если одна строка всё же попала в разметку как HTML?
-options:
+prompt: Соберите вывод обычного комментария в новый абзац до его добавления на страницу. Выберите 3 элемента и расставьте их по порядку.
+items:
   - id: a
-    text: Может запретить исполнение встроенного скрипта, но дыру надо закрыть
-    correct: true
+    text: "`const p = document.createElement('p')`"
   - id: b
-    text: Автоматически экранирует все строки приложения
+    text: "`p.textContent = comment`"
   - id: c
-    text: Заменяет HTTPS
+    text: "`list.append(p)`"
   - id: d
-    text: Делает чужой источник своим
-explain: Политика — вторая линия. Первая — не строить DOM из данных.
+    text: "`p.innerHTML = comment`"
+  - id: e
+    text: "`list.innerHTML += comment`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Передаём строку как текст и добавляем готовый узел.

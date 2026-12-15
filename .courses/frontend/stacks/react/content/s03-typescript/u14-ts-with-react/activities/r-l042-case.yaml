@@ -1,0 +1,11 @@
+id: r-l042-case
+kind: fix_code
+phase: revision
+prompt: Какое поле ссылки хранит текущее значение?
+starter: ""
+accepted:
+  - current
+explain: Сам объект ссылки остаётся стабильным.
+reinforces:
+  - L042-ts-react-state-hooks
+source: original

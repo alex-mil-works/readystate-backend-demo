@@ -1,0 +1,22 @@
+id: r-l108-transfer
+kind: multi_select
+phase: revision
+prompt: Что делает серию лабораторных замеров сопоставимой?
+options:
+  - id: a
+    text: Одинаковые ограничения процессора и сети
+    correct: true
+  - id: b
+    text: Одинаковое состояние кэша
+    correct: true
+  - id: c
+    text: Несколько повторов
+    correct: true
+  - id: d
+    text: Отбор единственного самого быстрого прогона
+  - id: e
+    text: Смена страницы между измерениями
+explain: Даже при стабильных условиях прогоны могут различаться.
+reinforces:
+  - L108-perf-devtools
+source: original

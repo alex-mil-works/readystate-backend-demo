@@ -6,7 +6,7 @@ import {
   type LessonContent,
   LessonManifestSchema,
 } from '../../src/content/schemas/lesson.js';
-import { parseActivityYaml, parseManifestYaml } from './parse-yaml.js';
+import { assertUniqueActivityIds, parseActivityYaml, parseManifestYaml } from './parse-yaml.js';
 import { toRepoRelative } from './paths.js';
 
 /** Load one lesson folder: lesson.yaml + insight markdown + activity yaml. */
@@ -37,6 +37,8 @@ export async function loadLesson(
       return parseActivityYaml(source, toRepoRelative(filePath));
     }),
   );
+
+  assertUniqueActivityIds(activities, toRepoRelative(manifestPath));
 
   return {
     id: manifest.id,

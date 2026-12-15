@@ -1,0 +1,23 @@
+id: p04
+kind: select_order
+phase: practice
+prompt: Соберите цепочку, которая после ошибки загрузки покажет запасные данные и затем снимет индикатор. Выберите 4 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`load()`"
+  - id: b
+    text: "`.catch(() => cachedProfile)`"
+  - id: c
+    text: "`.then(showProfile)`"
+  - id: d
+    text: "`.finally(stopSpinner)`"
+  - id: e
+    text: "`.catch(() => { throw error })`"
+  - id: f
+    text: "`.finally(showProfile)`"
+answerIds:
+  - a
+  - b
+  - c
+  - d
+explain: Запасные данные нужно вернуть до отрисовки. Обработчик `finally` не получает результат.

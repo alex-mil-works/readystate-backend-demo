@@ -1,16 +1,16 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Поле с `value={query}` не даёт печатать. Чего не хватает?
+prompt: Какие пары корректны для редактируемых полей?
 options:
   - id: a
-    text: onChange, который записывает новое value в state
+    text: "`value={text}` и чтение `e.target.value` у текста"
     correct: true
   - id: b
-    text: defaultValue рядом с value
+    text: "`checked={ok}` и чтение `e.target.checked` у флажка"
+    correct: true
   - id: c
-    text: key={query}
+    text: "`value={text}` без обработчика и без режима чтения"
   - id: d
-    text: useEffect, который читает DOM
-explain: React каждый рендер ставит старый query. Без записи в state новое
-  значение отбрасывается.
+    text: "`checked={ok}` и запись строки `e.target.value` в логическое состояние"
+explain: Состояние должно отражать ввод в соответствующем типе.

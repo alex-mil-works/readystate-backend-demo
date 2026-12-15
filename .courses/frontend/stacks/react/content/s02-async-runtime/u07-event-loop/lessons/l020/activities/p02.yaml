@@ -1,0 +1,16 @@
+id: p02
+kind: multi_select
+phase: practice
+prompt: Что в браузере поставит именно микрозадачу?
+options:
+  - id: a
+    text: "`queueMicrotask(fn)`"
+    correct: true
+  - id: b
+    text: "`Promise.resolve().then(fn)`"
+    correct: true
+  - id: c
+    text: "`setTimeout(fn, 0)`"
+  - id: d
+    text: "`requestAnimationFrame(fn)`"
+explain: Таймер ставит задачу, кадр имеет отдельный этап вызова обработчиков.

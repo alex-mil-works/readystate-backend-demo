@@ -1,24 +1,31 @@
 id: r-s01-u04-u05-bridge
-kind: single_choice
+kind: select_order
 phase: revision
-tags: [this, class, modules]
-reinforces: ['L012-js-this-binding', 'L016-js-classes-modules']
-source: original
-prompt: |
-  Метод класса и функция, объявленная в ES-модуле, по-разному получают `this`. Что верно?
-options:
+prompt: Соберите передачу обычного метода класса с сохранением получателя для последующего вызова без аргументов. Выберите 3 элемента и расставьте их по порядку.
+items:
   - id: a
-    text: Метод класса берёт `this` из вызова (`obj.method()`); код модуля всегда в strict mode, голый вызов даёт `undefined`
-    correct: true
+    text: "`const api = new Api()`"
   - id: b
-    text: Оба всегда получают `globalThis`
+    text: "`const send = api.send.bind(api)`"
   - id: c
-    text: '`class` отключает strict mode внутри методов'
+    text: "`queue.add(send)`"
   - id: d
-    text: ESM и class берут `this` так же, как динамический `require` в CommonJS
-explain: |
-  U04: `this` зависит от способа вызова. U05: методы `class` получают `this` в момент вызова; тело ES-модуля всегда в strict mode, поэтому голый вызов даёт `undefined`.
+    text: "`const send = api.send`"
+  - id: e
+    text: "`queue.add(send())`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Привязанная функция сохраняет получателя. В очередь передают функцию, а не результат её вызова.
 hints:
-  - title: U04 → U05
-    markdown: |
-      `user.greet()` ставит `this = user`. Тот же метод, вынутый в переменную, в strict/ESM теряет объект. Модуль не «чинит» `this` сам по себе.
+  - title: Подсказка
+    markdown: При извлечении обычного метода связь с экземпляром теряется.
+tags:
+  - this
+  - class
+  - modules
+reinforces:
+  - L012-js-this-binding
+  - L016-js-classes-modules
+source: original

@@ -1,0 +1,11 @@
+id: r-l120-transfer
+kind: fix_code
+phase: revision
+prompt: Какое значение `Notification.permission` означает явный отказ? Без кавычек.
+starter: ""
+accepted:
+  - denied
+explain: Продолжайте работу без уведомлений.
+reinforces:
+  - L120-device-permissions
+source: original

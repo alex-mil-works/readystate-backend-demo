@@ -1,0 +1,11 @@
+id: r-l096-transfer
+kind: fix_code
+phase: revision
+prompt: Какой статус обозначает Created при создании ресурса?
+starter: ""
+accepted:
+  - "201"
+explain: В ответе также может быть адрес нового ресурса.
+reinforces:
+  - L096-net-http
+source: original

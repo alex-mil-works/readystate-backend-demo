@@ -1,0 +1,11 @@
+id: r-l079-transfer
+kind: fix_code
+phase: revision
+prompt: "Какое событие завершения CSS-анимации можно не получить при `animation: none`? Имя в нижнем регистре."
+starter: ""
+accepted:
+  - animationend
+explain: При отсутствии запущенной анимации нечему завершаться.
+reinforces:
+  - L079-css-reduced-motion
+source: original

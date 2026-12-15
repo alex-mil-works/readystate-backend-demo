@@ -1,0 +1,11 @@
+id: r-l045-case
+kind: fix_code
+phase: revision
+prompt: Что получит `size` в `function Icon({ size = 16 })` от `<Icon size={0} />`?
+starter: ""
+accepted:
+  - "0"
+explain: Ноль передан явно. Значение по умолчанию сработает при `undefined`.
+reinforces:
+  - L045-react-props-flow
+source: original

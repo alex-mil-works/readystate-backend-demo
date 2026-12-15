@@ -1,0 +1,11 @@
+id: r-l063-transfer
+kind: fix_code
+phase: revision
+prompt: Какое имя атрибута превращает `a` в ссылку на заданный адрес?
+starter: ""
+accepted:
+  - href
+explain: Адрес остаётся доступен без обработчика JavaScript.
+reinforces:
+  - L063-html-links-media
+source: original

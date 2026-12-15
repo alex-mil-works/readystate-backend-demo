@@ -1,0 +1,19 @@
+id: r-l099-transfer
+kind: multi_select
+phase: revision
+prompt: Какие решения уменьшают риск при поддержке форматированных отзывов?
+options:
+  - id: a
+    text: Ограничить допустимую разметку
+    correct: true
+  - id: b
+    text: Использовать поддерживаемую библиотеку очистки HTML
+    correct: true
+  - id: c
+    text: Доверять любой строке из базы
+  - id: d
+    text: Считать HTTPS достаточным для безопасного HTML
+explain: Защищённый транспорт не меняет содержимое. Данные требуют обработки в контексте вывода.
+reinforces:
+  - L099-sec-xss-csp
+source: original

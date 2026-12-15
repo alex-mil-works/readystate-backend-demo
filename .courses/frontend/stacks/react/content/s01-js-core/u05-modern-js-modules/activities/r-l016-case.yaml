@@ -1,0 +1,11 @@
+id: r-l016-case
+kind: fix_code
+phase: revision
+prompt: Сколько экземпляров создадут два вызова `createCart()`, если функция всегда выполняет `return new Cart()`?
+starter: ""
+accepted:
+  - "2"
+explain: Экспорт фабрики оставляет момент создания за вызывающим кодом.
+reinforces:
+  - L016-js-classes-modules
+source: original

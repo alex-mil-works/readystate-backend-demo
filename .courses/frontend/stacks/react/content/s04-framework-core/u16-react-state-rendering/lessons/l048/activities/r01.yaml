@@ -1,19 +1,11 @@
 id: r01
-kind: single_choice
+kind: fix_code
 phase: revision
-prompt: Компонент на этом месте сменили с `Input` на `Text`. Что с его state?
-options:
-  - id: d
-    text: "State сбрасывается: это другая личность в дереве"
-    correct: true
-  - id: a
-    text: State переедет в Text
-  - id: b
-    text: State останется, если совпали props
-  - id: c
-    text: Key родителя это запрещает
-explain: Тип в этой позиции — часть идентичности.
+prompt: На месте `<Editor key="a" />` теперь `<Preview key="a" />`. Сколько локальных состояний Editor React перенесёт в Preview автоматически?
+starter: ""
+accepted:
+  - "0"
+explain: Даже с тем же ключом другой тип компонента означает новый экземпляр поддерева.
 hints:
-  - title: Соседи
-    markdown: Key уникален среди детей одного родителя. Глобально по всему
-      приложению он не обязан быть единственным.
+  - title: Как ключи влияют на сохранение состояния
+    markdown: Проверьте и ключ, и тип дочернего элемента.

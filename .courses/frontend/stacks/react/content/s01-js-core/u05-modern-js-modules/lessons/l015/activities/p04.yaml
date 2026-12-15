@@ -1,0 +1,8 @@
+id: p04
+kind: fix_code
+phase: practice
+prompt: "Чему равен `new Set([{ id: 1 }, { id: 1 }]).size`?"
+starter: ""
+accepted:
+  - "2"
+explain: Два литерала создают разные объекты.

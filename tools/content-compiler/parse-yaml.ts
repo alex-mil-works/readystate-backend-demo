@@ -12,6 +12,17 @@ export function parseActivityYaml(source: string, sourcePath: string): Activity 
   return parseOrThrow(ActivitySchema, doc, sourcePath);
 }
 
+/** Activity IDs become player keys within one lesson or one pool. */
+export function assertUniqueActivityIds(activities: readonly Activity[], sourcePath: string): void {
+  const seen = new Set<string>();
+  for (const activity of activities) {
+    if (seen.has(activity.id)) {
+      throw new Error(`${sourcePath}: duplicate activity id "${activity.id}"`);
+    }
+    seen.add(activity.id);
+  }
+}
+
 /** Parse and validate a lesson/unit (or other) YAML manifest. */
 export function parseManifestYaml<TSchema extends BaseSchema<unknown, unknown, BaseIssue<unknown>>>(
   source: string,

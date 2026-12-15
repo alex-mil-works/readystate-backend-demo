@@ -1,0 +1,19 @@
+id: r-l031-case
+kind: ordering
+phase: revision
+prompt: Упорядочьте строки функции, переводящей неизвестное значение в строку верхнего регистра или выбрасывающей ошибку.
+items:
+  - id: a
+    text: "`function upper(x: unknown) {`"
+  - id: b
+    text: "`if (typeof x !== 'string') throw Error()`"
+  - id: c
+    text: "`return x.toUpperCase() }`"
+answerIds:
+  - a
+  - b
+  - c
+explain: После выхода из ошибочной ветки строковые методы безопасны.
+reinforces:
+  - L031-ts-any-unknown-never
+source: original

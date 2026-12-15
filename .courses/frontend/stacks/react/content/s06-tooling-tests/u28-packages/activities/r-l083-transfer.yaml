@@ -1,0 +1,11 @@
+id: r-l083-transfer
+kind: fix_code
+phase: revision
+prompt: Какое поле объявляет совместимую версию React, которую должен предоставить потребитель библиотеки?
+starter: ""
+accepted:
+  - peerDependencies
+explain: Так библиотека явно описывает совместимость с окружением.
+reinforces:
+  - L083-pkg-manifest-semver
+source: original

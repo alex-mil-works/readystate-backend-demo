@@ -1,0 +1,11 @@
+id: r-l039-transfer
+kind: fix_code
+phase: revision
+prompt: "Общий признак записан как `{ kind: 'ok' }` или `{ kind: 'error' }`. Введите имя поля-дискриминанта."
+starter: ""
+accepted:
+  - kind
+explain: Один ключ содержит разные литералы.
+reinforces:
+  - L039-ts-discriminated-satisfies
+source: original

@@ -1,0 +1,8 @@
+id: p05
+kind: fix_code
+phase: practice
+prompt: Какой оператор проверяет присутствие `Cart.prototype` в цепочке прототипов обычного экземпляра `cart ___ Cart`?
+starter: ""
+accepted:
+  - instanceof
+explain: Для обычного класса без переопределений проверяется цепочка прототипов.

@@ -1,0 +1,11 @@
+id: r-l093-case
+kind: fix_code
+phase: revision
+prompt: Что вернёт `screen.queryByText('Ошибка')` при отсутствии совпадений?
+starter: ""
+accepted:
+  - "null"
+explain: Синхронный запрос подходит для уже наступившего отсутствия.
+reinforces:
+  - L093-test-testing-library
+source: original

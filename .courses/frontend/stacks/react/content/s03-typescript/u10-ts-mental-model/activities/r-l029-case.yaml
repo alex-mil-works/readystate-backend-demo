@@ -1,0 +1,11 @@
+id: r-l029-case
+kind: fix_code
+phase: revision
+prompt: Какой примитивный тип TS заставляет сузить произвольное входное значение до доступа к полям?
+starter: ""
+accepted:
+  - unknown
+explain: В отличие от `any`, он требует проверки.
+reinforces:
+  - L029-ts-compile-boundary
+source: original

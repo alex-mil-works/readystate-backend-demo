@@ -1,0 +1,11 @@
+id: r-u03-row-index
+kind: fix_code
+phase: revision
+reinforces: ['L010-js-var-let-const-loops']
+source: original
+prompt: |
+  Какое слово в заголовке `for` даёт каждой итерации свой индекс? Введите его.
+starter: ""
+accepted: ["let"]
+explain: |
+  `let` создаёт переменную на итерацию. `var` оставляет одну переменную на всю функцию.

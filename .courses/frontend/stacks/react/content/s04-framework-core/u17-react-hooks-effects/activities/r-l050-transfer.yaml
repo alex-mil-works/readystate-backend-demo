@@ -1,0 +1,11 @@
+id: r-l050-transfer
+kind: fix_code
+phase: revision
+prompt: Заполните пропуск в `setN(prev => ___ + 1)` для обновления по предыдущему значению. Введите имя параметра.
+starter: ""
+accepted:
+  - prev
+explain: Внешняя переменная может хранить более старый снимок.
+reinforces:
+  - L050-react-state-hooks
+source: original

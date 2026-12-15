@@ -1,0 +1,22 @@
+id: p04
+kind: ordering
+phase: practice
+prompt: "Выполните мысленно `const cart = { qty: 1 }; let view = cart; view = { qty: view.qty }; view.qty++`. Расставьте изменения по порядку."
+code: |
+  const cart = { qty: 1 };
+  let view = cart;
+  view = { qty: view.qty };
+  view.qty = 2;
+items:
+  - id: same
+    text: "`view` и `cart` ссылаются на один объект"
+  - id: next
+    text: "`view` получает новый объект"
+  - id: write
+    text: поле `qty` нового объекта становится 2
+answerIds:
+  - same
+  - next
+  - write
+explain: |
+  Сначала обе переменные держат исходную корзину. Присваивание `{ qty: view.qty }` отвязывает `view`. Последняя запись меняет уже новый объект, поэтому у `cart` остаётся 1.

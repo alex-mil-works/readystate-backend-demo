@@ -1,0 +1,22 @@
+id: r-u03-draft-log
+kind: ordering
+phase: revision
+reinforces:
+  - L009-js-closures
+source: original
+prompt: У черновиков A и B независимые счётчики с нуля. Каждый вызов увеличивает свой счётчик на 1 и пишет имя с числом. Расставьте строки журнала для `b(); a(); a(); b()`.
+items:
+  - id: a
+    text: "`B1`"
+  - id: b
+    text: "`A1`"
+  - id: c
+    text: "`A2`"
+  - id: d
+    text: "`B2`"
+answerIds:
+  - a
+  - b
+  - c
+  - d
+explain: У каждого черновика своя переменная. Вызовы A не меняют следующее значение B.

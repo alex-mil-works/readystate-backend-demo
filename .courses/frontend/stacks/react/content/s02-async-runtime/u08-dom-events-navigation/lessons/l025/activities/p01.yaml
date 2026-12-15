@@ -1,0 +1,16 @@
+id: p01
+kind: multi_select
+phase: practice
+prompt: Что происходит при успешном `history.pushState({}, '', '?page=2')`?
+options:
+  - id: a
+    text: Меняется адрес
+    correct: true
+  - id: b
+    text: Появляется новая запись истории
+    correct: true
+  - id: c
+    text: Сразу вызывается `popstate`
+  - id: d
+    text: Браузер загружает новый документ
+explain: Вызов меняет историю текущего документа. Интерфейс обновляет само приложение.

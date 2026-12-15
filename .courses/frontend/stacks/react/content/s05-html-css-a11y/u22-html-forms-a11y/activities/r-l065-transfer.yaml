@@ -1,0 +1,11 @@
+id: r-l065-transfer
+kind: fix_code
+phase: revision
+prompt: Сколько записей добавит в FormData один неотмеченный checkbox с именем?
+starter: ""
+accepted:
+  - "0"
+explain: Отсутствие ключа нужно учесть при чтении.
+reinforces:
+  - L065-html-native-forms
+source: original

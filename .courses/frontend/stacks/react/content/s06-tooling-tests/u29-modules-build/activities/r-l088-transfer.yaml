@@ -1,0 +1,19 @@
+id: r-l088-transfer
+kind: multi_select
+phase: revision
+prompt: Какие операции отличаются от минификации имён переменных?
+options:
+  - id: a
+    text: Разбиение по маршрутам
+    correct: true
+  - id: b
+    text: Исключение недостижимых модулей
+    correct: true
+  - id: c
+    text: Замена длинного локального имени на одну букву
+  - id: d
+    text: Сокращение имён параметров функции
+explain: Разбиение меняет состав файлов, исключение кода меняет граф.
+reinforces:
+  - L088-mod-bundlers
+source: original

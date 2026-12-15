@@ -1,0 +1,11 @@
+id: r-l018-case
+kind: fix_code
+phase: revision
+prompt: Чему равно `await Promise.reject(3).catch(n => n + 1)`?
+starter: ""
+accepted:
+  - "4"
+explain: Обработчик восстанавливает цепочку числом.
+reinforces:
+  - L018-js-async-await-errors
+source: original

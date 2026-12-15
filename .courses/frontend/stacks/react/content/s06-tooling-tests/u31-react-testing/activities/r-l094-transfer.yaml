@@ -1,0 +1,11 @@
+id: r-l094-transfer
+kind: fix_code
+phase: revision
+prompt: Вставьте проверку Playwright для точного количества строк в `await expect(rows).___(3)`.
+starter: ""
+accepted:
+  - toHaveCount
+explain: Локатор может соответствовать нескольким строкам.
+reinforces:
+  - L094-test-e2e-playwright
+source: original

@@ -1,0 +1,11 @@
+id: r-l036-transfer
+kind: fix_code
+phase: revision
+prompt: Вставьте один символ в `type Value<T, K extends keyof T> = T[___]`.
+starter: ""
+accepted:
+  - K
+explain: Внутри скобок нужен тип ключа.
+reinforces:
+  - L036-ts-keyof-mapped
+source: original

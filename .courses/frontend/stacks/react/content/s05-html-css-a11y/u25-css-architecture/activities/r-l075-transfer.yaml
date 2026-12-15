@@ -1,0 +1,11 @@
+id: r-l075-transfer
+kind: fix_code
+phase: revision
+prompt: "Как называется стандартная утилита Tailwind для `display: none`?"
+starter: ""
+accepted:
+  - hidden
+explain: "`invisible` сохранила бы место в раскладке."
+reinforces:
+  - L075-css-tailwind
+source: original

@@ -1,0 +1,11 @@
+id: r-l081-case
+kind: fix_code
+phase: revision
+prompt: Какой подкомандой Git посмотреть список неслитых путей и состояние операции?
+starter: ""
+accepted:
+  - status
+explain: Она показывает конфликтующие и подготовленные файлы.
+reinforces:
+  - L081-git-pr-conflicts
+source: original

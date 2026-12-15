@@ -1,15 +1,8 @@
 id: p03
-kind: single_choice
+kind: fix_code
 phase: practice
-prompt: Когда императивный вызов уместен?
-options:
-  - id: a
-    text: Поставить фокус или подключить библиотеку, которая ждёт реальный узел
-    correct: true
-  - id: b
-    text: Любое изменение текста
-  - id: c
-    text: Хранить список уроков
-  - id: d
-    text: Вместо props между своими компонентами
-explain: Граница с DOM и чужим виджетом — не модель ваших данных.
+prompt: Заполните метод `inputRef.current?.___()` для перевода фокуса.
+starter: ""
+accepted:
+  - focus
+explain: Вызов возможен, когда узел уже подключён.

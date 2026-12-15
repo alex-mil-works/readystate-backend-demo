@@ -1,0 +1,11 @@
+id: r-l076-case
+kind: fix_code
+phase: revision
+prompt: С каких двух символов начинается имя обычной пользовательской CSS-переменной?
+starter: ""
+accepted:
+  - --
+explain: Их сохраняют и при объявлении, и при чтении.
+reinforces:
+  - L076-css-tooling-boundaries
+source: original

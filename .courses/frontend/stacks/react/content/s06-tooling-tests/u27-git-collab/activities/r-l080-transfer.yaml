@@ -1,0 +1,11 @@
+id: r-l080-transfer
+kind: fix_code
+phase: revision
+prompt: Как называется команда Git для переноса собственных коммитов на новое основание? Одно слово.
+starter: ""
+accepted:
+  - rebase
+explain: При воспроизведении коммитов с другими родителями меняется история.
+reinforces:
+  - L080-git-commits-branches
+source: original

@@ -1,0 +1,11 @@
+id: r-l112-case
+kind: fix_code
+phase: revision
+prompt: Как называется обработчик мутаций маршрута React Router в Data Mode для отправок форм, отличных от GET?
+starter: ""
+accepted:
+  - action
+explain: После изменения данных маршрутизатор может повторно запросить актуальные данные.
+reinforces:
+  - L112-render-meta-react
+source: original

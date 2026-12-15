@@ -1,0 +1,8 @@
+id: p03
+kind: fix_code
+phase: practice
+prompt: В `{ const read = () => tax; let tax = 7; log(read()); }` какое число попадёт в журнал?
+starter: ""
+accepted:
+  - "7"
+explain: Значение читается при вызове после инициализации.

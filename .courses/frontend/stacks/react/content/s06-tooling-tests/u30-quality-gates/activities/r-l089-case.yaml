@@ -1,0 +1,11 @@
+id: r-l089-case
+kind: fix_code
+phase: revision
+prompt: Какой флаг `tsc` проверяет типы без генерации выходных файлов?
+starter: ""
+accepted:
+  - --noEmit
+explain: Полезен при отдельной сборке через Vite.
+reinforces:
+  - L089-qa-eslint-prettier
+source: original

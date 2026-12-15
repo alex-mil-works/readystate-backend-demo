@@ -1,0 +1,11 @@
+id: r-l073-case
+kind: fix_code
+phase: revision
+prompt: Какую единицу вставить в `100___` для динамической высоты viewport?
+starter: ""
+accepted:
+  - dvh
+explain: Она учитывает меняющуюся видимую высоту окна.
+reinforces:
+  - L073-css-responsive
+source: original

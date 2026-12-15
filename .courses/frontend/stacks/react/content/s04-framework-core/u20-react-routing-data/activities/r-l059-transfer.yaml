@@ -1,0 +1,11 @@
+id: r-l059-transfer
+kind: fix_code
+phase: revision
+prompt: Какой метод `URLSearchParams` удалит фильтр по имени?
+starter: ""
+accepted:
+  - delete
+explain: Остальные ключи останутся в параметрах.
+reinforces:
+  - L059-react-routing-url
+source: original

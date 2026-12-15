@@ -1,0 +1,11 @@
+id: r-l079-case
+kind: fix_code
+phase: revision
+prompt: Какое значение `prefers-reduced-motion` означает отсутствие заявленного предпочтения?
+starter: ""
+accepted:
+  - no-preference
+explain: Отсутствие запроса не делает любой эффект комфортным.
+reinforces:
+  - L079-css-reduced-motion
+source: original

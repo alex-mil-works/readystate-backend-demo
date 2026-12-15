@@ -1,0 +1,21 @@
+id: p04
+kind: select_order
+phase: practice
+prompt: Соберите проверку неизвестного ответа до чтения строкового ID. Выберите 4 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`const x: unknown = await res.json()`"
+  - id: b
+    text: "`if (!x || typeof x !== 'object' || !('id' in x)) throw Error()`"
+  - id: c
+    text: "`if (typeof x.id !== 'string') throw Error()`"
+  - id: d
+    text: "`return x.id`"
+  - id: e
+    text: "`return String(x)`"
+answerIds:
+  - a
+  - b
+  - c
+  - d
+explain: Прежде чем проверять поле, исключаем пустое значение и примитивы.

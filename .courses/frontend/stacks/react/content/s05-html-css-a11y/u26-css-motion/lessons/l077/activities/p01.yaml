@@ -1,15 +1,16 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Панель плавно проявляется. Что указать в transition?
+prompt: Что задаёт длительность ровно 200 мс?
 options:
   - id: a
-    text: opacity и transform, не all
+    text: "`transition-duration: .2s`"
     correct: true
   - id: b
-    text: all 2s на body
+    text: "`transition: opacity 200ms`"
+    correct: true
   - id: c
-    text: только display
+    text: "`transition-delay: 200ms`"
   - id: d
-    text: z-index без длительности
-explain: display не интерполируется. all зацепит лишние свойства.
+    text: "`transition-duration: 2s`"
+explain: Задержка сдвигает начало. Длительность измеряет сам переход.

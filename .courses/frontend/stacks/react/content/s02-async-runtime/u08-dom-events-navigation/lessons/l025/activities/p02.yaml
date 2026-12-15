@@ -1,0 +1,20 @@
+id: p02
+kind: select_order
+phase: practice
+prompt: Соберите замену параметра `page` с сохранением остальных параметров и без новой записи. Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`const url = new URL(location.href)`"
+  - id: b
+    text: "`url.searchParams.set('page', '2')`"
+  - id: c
+    text: "`history.replaceState(history.state, '', url)`"
+  - id: d
+    text: "`history.pushState({}, '', url)`"
+  - id: e
+    text: "`url.search = ''`"
+answerIds:
+  - a
+  - b
+  - c
+explain: URL создают из текущего адреса. Замена записи не увеличивает историю.

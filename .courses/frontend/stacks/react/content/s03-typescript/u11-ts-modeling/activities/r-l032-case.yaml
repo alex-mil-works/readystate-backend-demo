@@ -1,0 +1,11 @@
+id: r-l032-case
+kind: fix_code
+phase: revision
+prompt: Какое значение даёт чтение отсутствующего поля обычного пустого объекта, если поля нет и в прототипе?
+starter: ""
+accepted:
+  - undefined
+explain: Отсутствие поля не создаёт `null`.
+reinforces:
+  - L032-ts-object-types
+source: original

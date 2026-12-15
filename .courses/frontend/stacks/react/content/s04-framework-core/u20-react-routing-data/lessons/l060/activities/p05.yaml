@@ -1,0 +1,8 @@
+id: p05
+kind: fix_code
+phase: practice
+prompt: Вставьте метод в очистку `return () => controller.___()` для отмены `fetch`.
+starter: ""
+accepted:
+  - abort
+explain: В запрос должен быть передан сигнал именно этого контроллера.

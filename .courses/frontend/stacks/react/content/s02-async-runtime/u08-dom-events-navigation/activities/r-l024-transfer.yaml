@@ -1,0 +1,11 @@
+id: r-l024-transfer
+kind: fix_code
+phase: revision
+prompt: Какой метод останавливает дальнейшее распространение, сохраняя остальные обработчики на текущем узле в этой фазе?
+starter: ""
+accepted:
+  - stopPropagation
+explain: "`stopImmediatePropagation` затронул бы и следующие обработчики на узле."
+reinforces:
+  - L024-js-events-delegation
+source: original

@@ -1,0 +1,20 @@
+id: p04
+kind: select_order
+phase: practice
+prompt: Соберите хук с независимым локальным текстом для каждого вызова. Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`function useDraft() {`"
+  - id: b
+    text: "`const [text, setText] = useState('')`"
+  - id: c
+    text: "`return { text, setText } }`"
+  - id: d
+    text: "`if (enabled) useState('')`"
+  - id: e
+    text: "`return useDraft() }`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Хук вызывает `useState` без условия и отдаёт значение вместе с функцией обновления.

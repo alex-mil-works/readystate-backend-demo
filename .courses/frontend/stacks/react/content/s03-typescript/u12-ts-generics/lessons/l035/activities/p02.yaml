@@ -1,15 +1,19 @@
 id: p02
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: "Зачем `T extends { id: string }`, а не `T = any`?"
+prompt: "Какие значения подходят ограничению `T extends { length: number }`?"
 options:
   - id: a
-    text: Внутри можно читать `id`, а снаружи не примут объект без `id`
+    text: "`'tea'`"
     correct: true
   - id: b
-    text: "`extends` включает runtime-проверку поля"
+    text: "`[1, 2]`"
+    correct: true
   - id: c
-    text: Так `T` всегда становится `string`
+    text: "`{ length: 0 }`"
+    correct: true
   - id: d
-    text: Без `any` generic не компилируется
-explain: Constraint — компиляторное ограничение, не парсер.
+    text: "`new Set([1])`"
+  - id: e
+    text: "`42`"
+explain: Ограничение требует только числовое поле `length`. У Set есть `size`.

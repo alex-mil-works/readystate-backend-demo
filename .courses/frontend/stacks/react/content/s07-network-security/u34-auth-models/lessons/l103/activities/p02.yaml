@@ -1,15 +1,9 @@
 id: p02
-kind: single_choice
+kind: fix_code
 phase: practice
-prompt: Почему секрет OAuth-клиента нельзя положить во фронтенд?
-options:
-  - id: a
-    text: Бандл читается, секрет перестаёт быть секретом
-    correct: true
-  - id: b
-    text: Его всё равно проверяет только CSS
-  - id: c
-    text: Публичный клиент обязан показывать секрет пользователю
-  - id: d
-    text: Иначе не работает DNS
-explain: Браузерный клиент публичный. Секрет остаётся на сервере, если он вообще есть.
+prompt: Как сокращается протокол идентификации OpenID Connect?
+starter: ""
+accepted:
+  - OIDC
+  - oidc
+explain: Он добавляет слой идентификации поверх OAuth 2.0.

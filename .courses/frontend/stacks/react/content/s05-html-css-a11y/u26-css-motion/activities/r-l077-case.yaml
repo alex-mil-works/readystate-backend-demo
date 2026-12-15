@@ -1,0 +1,11 @@
+id: r-l077-case
+kind: fix_code
+phase: revision
+prompt: Какой CSS-параметр задаёт имя анимации из `@keyframes`? Введите полное имя свойства.
+starter: ""
+accepted:
+  - animation-name
+explain: Свойство связывает правило и набор ключевых кадров.
+reinforces:
+  - L077-css-transitions
+source: original

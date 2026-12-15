@@ -1,0 +1,20 @@
+id: p03
+kind: select_order
+phase: practice
+prompt: Соберите создание новой строки с текстом пользователя без разбора HTML. Элемент вставляют уже заполненным. Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`const li = document.createElement('li')`"
+  - id: b
+    text: "`li.textContent = label`"
+  - id: c
+    text: "`list.append(li)`"
+  - id: d
+    text: "`li.innerHTML = label`"
+  - id: e
+    text: "`list.remove()`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Текстовое свойство сохраняет разметку пользователя как обычные символы.

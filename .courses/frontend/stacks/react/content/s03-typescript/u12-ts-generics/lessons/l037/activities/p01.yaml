@@ -1,16 +1,16 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Нужны только `id` и `name` из `User`. Что выбрать?
+prompt: Для `User` с обязательными `id` и `name` какие типы допускают пустой объект?
 options:
   - id: a
-    text: "`Pick<User, 'id' | 'name'>`"
+    text: "`Partial<User>`"
     correct: true
   - id: b
-    text: "`Partial<User>`"
+    text: "`Partial<Pick<User, 'name'>>`"
+    correct: true
   - id: c
-    text: "`Omit<User, 'id' | 'name'>`"
+    text: "`Readonly<User>`"
   - id: d
-    text: "`ReturnType<User>`"
-explain: "`Pick` оставляет перечисленные ключи. `Partial` делает все поля
-  необязательными."
+    text: "`Omit<User, 'id'>`"
+explain: Запрет записи не делает поле необязательным. При исключении ID остаётся имя.

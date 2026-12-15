@@ -1,16 +1,19 @@
 id: p02
-kind: single_choice
+kind: ordering
 phase: practice
-prompt: Библиотека компонентов требует React, но не должна тащить свою копию.
-  Какое поле?
-options:
+prompt: Расположите версии по возрастанию согласно SemVer.
+items:
   - id: a
-    text: peerDependencies
-    correct: true
+    text: 1.2.0-beta.1
   - id: b
-    text: scripts
+    text: 1.2.0
   - id: c
-    text: только description
+    text: 1.2.1
   - id: d
-    text: git reflog
-explain: Хозяин приложения ставит одну React. Иначе в бандле две копии и ломаются хуки.
+    text: 1.10.0
+answerIds:
+  - a
+  - b
+  - c
+  - d
+explain: Предварительная версия ниже релиза. Числовые компоненты сравниваются как числа.

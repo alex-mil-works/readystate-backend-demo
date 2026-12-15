@@ -1,16 +1,16 @@
 id: p03
-kind: single_choice
+kind: ordering
 phase: practice
-prompt: Почему в теле компонента не ищут узел через `document.getElementById`?
-options:
+prompt: Упорядочьте первое успешное отображение `<Invoice />`.
+items:
   - id: a
-    text: Рендер должен вернуть описание, а не командовать текущим DOM
-    correct: true
+    text: Запрошен рендер корня
   - id: b
-    text: getElementById запрещён спецификацией HTML
+    text: React вызывает компонент для вычисления JSX
   - id: c
-    text: Так нельзя прочитать props
-  - id: d
-    text: JSX не умеет возвращать элемент
-explain: Императивный поиск узла во время рендера расходится с деревом, которое
-  React ещё только считает.
+    text: React добавляет узлы в DOM при фиксации результата
+answerIds:
+  - a
+  - b
+  - c
+explain: Рендер вычисляет описание. Изменения документа происходят на этапе commit.

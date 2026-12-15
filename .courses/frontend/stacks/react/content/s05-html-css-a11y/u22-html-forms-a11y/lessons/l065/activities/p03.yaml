@@ -1,15 +1,8 @@
 id: p03
-kind: single_choice
+kind: fix_code
 phase: practice
-prompt: Три радиокнопки «роль». Как связать их в один вопрос?
-options:
-  - id: a
-    text: Общий name и fieldset с legend
-    correct: true
-  - id: b
-    text: Три разных name
-  - id: c
-    text: Три div с одним классом
-  - id: d
-    text: Один checkbox
-explain: Общее имя даёт одно значение. Legend называет группу.
+prompt: Какой атрибут делает заполнение текстового поля обязательным?
+starter: ""
+accepted:
+  - required
+explain: Пустое значение вызовет ошибку нативной проверки.

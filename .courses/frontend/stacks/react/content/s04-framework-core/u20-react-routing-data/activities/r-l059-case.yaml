@@ -1,0 +1,11 @@
+id: r-l059-case
+kind: fix_code
+phase: revision
+prompt: Что даст `new URLSearchParams('?page=0').get('page')`? Введите символ без кавычек.
+starter: ""
+accepted:
+  - "0"
+explain: Получена строка. Допустимость страницы определяет приложение.
+reinforces:
+  - L059-react-routing-url
+source: original

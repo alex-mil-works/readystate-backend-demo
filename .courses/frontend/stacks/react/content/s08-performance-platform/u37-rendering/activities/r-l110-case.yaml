@@ -1,0 +1,12 @@
+id: r-l110-case
+kind: fix_code
+phase: revision
+prompt: Какая аббревиатура обозначает создание HTML на сервере при запросе? Три латинские буквы.
+starter: ""
+accepted:
+  - SSR
+  - ssr
+explain: Первичную разметку готовит сервер.
+reinforces:
+  - L110-render-csr-ssr
+source: original

@@ -1,0 +1,11 @@
+id: r-l119-case
+kind: fix_code
+phase: revision
+prompt: Какой тег внутри Shadow DOM принимает проецируемое содержимое? Без скобок.
+starter: ""
+accepted:
+  - slot
+explain: Именованный слот сопоставляется с атрибутом slot у дочернего элемента.
+reinforces:
+  - L119-web-components
+source: original

@@ -1,0 +1,11 @@
+id: r-l060-transfer
+kind: fix_code
+phase: revision
+prompt: Каково значение `controller.signal.aborted` сразу после `controller.abort()`?
+starter: ""
+accepted:
+  - "true"
+explain: Флаг сработавшего сигнала можно проверить перед записью результата.
+reinforces:
+  - L060-react-data-loading
+source: original

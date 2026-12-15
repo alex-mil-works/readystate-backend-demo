@@ -1,0 +1,11 @@
+id: r-l014-case
+kind: fix_code
+phase: revision
+prompt: "`const { name: title = 'Гость' } = { name: null }`. Каково значение `title`?"
+starter: ""
+accepted:
+  - "null"
+explain: Переименование не меняет правила подстановки.
+reinforces:
+  - L014-js-destructuring-spread
+source: original

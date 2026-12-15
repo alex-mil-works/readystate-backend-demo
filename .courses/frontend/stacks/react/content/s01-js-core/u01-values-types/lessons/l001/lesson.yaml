@@ -2,17 +2,20 @@ id: L001-js-values-model
 order: 1
 title: "Значения и динамическая типизация"
 titleEn: JavaScript's Value Model & Dynamic Typing
-essence: "Как ведут себя присваивание и изменение значений в JavaScript. Для объекта присваивание копирует ссылку."
+essence: "Присваивание числа копирует значение. Присваивание объекта копирует ссылку, поэтому черновик может изменить исходную корзину."
 depth: mechanism
 required: true
 
 insights:
   - insights/01-values-not-variables.md
   - insights/02-primitives-vs-objects.md
+  - insights/03-shared-cart.md
 
 activities:
-  - activities/p01-single-choice.yaml
-  - activities/p02-single-choice.yaml
-  - activities/p03-predict-output.yaml
-  - activities/r01-revision.yaml
+  - activities/p01-multi.yaml
+  - activities/p02-predict.yaml
+  - activities/p03-count.yaml
+  - activities/p04-order.yaml
+  - activities/p05-alias.yaml
+  - activities/r01-shared.yaml
   - activities/i01-phrasing.yaml

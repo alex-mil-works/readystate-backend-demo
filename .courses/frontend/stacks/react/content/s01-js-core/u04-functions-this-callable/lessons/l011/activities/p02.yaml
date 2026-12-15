@@ -1,0 +1,8 @@
+id: p02
+kind: fix_code
+phase: practice
+prompt: В `row => { ___ row.total }` вставьте ключевое слово для возврата суммы.
+starter: ""
+accepted:
+  - return
+explain: Выражение внутри блока само по себе не становится результатом.

@@ -1,0 +1,19 @@
+id: p02
+kind: multi_select
+phase: practice
+prompt: Что верно про `localStorage`?
+options:
+  - id: a
+    text: Значения сохраняются как строки
+    correct: true
+  - id: b
+    text: Запись может завершиться ошибкой квоты
+    correct: true
+  - id: c
+    text: Операции синхронны
+    correct: true
+  - id: d
+    text: Объект File восстанавливается из строки автоматически
+  - id: e
+    text: Данные всегда доступны на другом устройстве
+explain: Для объектов нужна сериализация. Хранилище локально, запись может не удаться.

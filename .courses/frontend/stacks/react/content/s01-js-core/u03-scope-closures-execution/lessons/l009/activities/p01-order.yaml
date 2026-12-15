@@ -1,0 +1,28 @@
+id: p01
+kind: ordering
+phase: practice
+prompt: Черновики A и B имеют независимые переменные `saved`. Восстановите порядок действий при вызовах `a.type(1); b.type(2); a.flush(); b.flush()`. Метод `type` записывает число, `flush` добавляет в журнал имя и число.
+code: |
+  const log = [];
+  const a = makeDraft('A');
+  const b = makeDraft('B');
+  a.type(1);
+  b.type(2);
+  a.flush();
+  b.flush();
+items:
+  - id: type-a
+    text: A записывает 1 в свою переменную
+  - id: type-b
+    text: B записывает 2 в свою переменную
+  - id: flush-a
+    text: A читает свою переменную и пишет `A1`
+  - id: flush-b
+    text: B читает свою переменную и пишет `B2`
+answerIds:
+  - type-a
+  - type-b
+  - flush-a
+  - flush-b
+explain: |
+  `flush` читает переменную того вызова `makeDraft`, в котором создан обработчик. A не видит двойку B, поэтому первой строкой журнала будет `A1`, затем `B2`.

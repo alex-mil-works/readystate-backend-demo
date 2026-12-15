@@ -1,0 +1,16 @@
+id: p02
+kind: multi_select
+phase: practice
+prompt: После отклонения какие обработчики `catch` сохранят цепочку отклонённой?
+options:
+  - id: a
+    text: "`e => { throw e }`"
+    correct: true
+  - id: b
+    text: "`e => Promise.reject(e)`"
+    correct: true
+  - id: c
+    text: "`e => e`"
+  - id: d
+    text: "`() => null`"
+explain: Обычное возвращаемое значение, даже объект ошибки, означает успешное продолжение.

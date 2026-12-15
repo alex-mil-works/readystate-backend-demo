@@ -1,0 +1,11 @@
+id: r-l084-transfer
+kind: fix_code
+phase: revision
+prompt: Какой менеджер создаёт `package-lock.json`?
+starter: ""
+accepted:
+  - npm
+explain: Он использует этот файл и в режиме ci.
+reinforces:
+  - L084-pkg-installers
+source: original

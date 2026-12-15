@@ -1,0 +1,11 @@
+id: r-l104-transfer
+kind: fix_code
+phase: revision
+prompt: Какой метод `WebSocket` штатно закрывает соединение?
+starter: ""
+accepted:
+  - close
+explain: Вызывайте его при завершении работы с соединением.
+reinforces:
+  - L104-rt-ws-sse
+source: original

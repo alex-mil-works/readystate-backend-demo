@@ -1,0 +1,20 @@
+id: p04
+kind: select_order
+phase: practice
+prompt: Соберите объявление кода состояния с числовой аннотацией из фрагментов. Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`let statusCode`"
+  - id: b
+    text: "`: number`"
+  - id: c
+    text: "`= 200`"
+  - id: d
+    text: "`: '200'`"
+  - id: e
+    text: "`as any`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Аннотация стоит после имени, перед инициализатором.

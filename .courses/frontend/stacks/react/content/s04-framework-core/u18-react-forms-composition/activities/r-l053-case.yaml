@@ -1,0 +1,11 @@
+id: r-l053-case
+kind: fix_code
+phase: revision
+prompt: Какое значение `type` у кнопки внутри формы позволяет открыть подсказку без отправки?
+starter: ""
+accepted:
+  - button
+explain: Кнопка без явно заданного типа обычно отправляет форму.
+reinforces:
+  - L053-react-controlled-inputs
+source: original

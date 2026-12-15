@@ -1,0 +1,11 @@
+id: r-l102-transfer
+kind: fix_code
+phase: revision
+prompt: Пять запросов одной сессии одновременно ждут одно общее обновление. Сколько запросов обновления отправлено?
+starter: ""
+accepted:
+  - "1"
+explain: Все потребители ждут результат одной операции.
+reinforces:
+  - L102-auth-jwt
+source: original

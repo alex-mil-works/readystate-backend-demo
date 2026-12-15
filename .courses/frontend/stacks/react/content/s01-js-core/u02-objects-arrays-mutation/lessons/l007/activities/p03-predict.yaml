@@ -1,0 +1,21 @@
+id: p03
+kind: predict_output
+phase: practice
+code: |
+  const order = { qty: 1, items: [{ sku: 'tea', qty: 1 }] };
+  const next = { ...order, qty: 2 };
+  next.items[0].qty = 4;
+  console.log(order.qty, order.items[0].qty);
+question: Что напечатает `console.log`?
+choices:
+  - id: one-four
+    text: "`1 4`"
+    correct: true
+  - id: two-four
+    text: "`2 4`"
+  - id: one-one
+    text: "`1 1`"
+  - id: two-one
+    text: "`2 1`"
+explain: |
+  `qty` записан в новый объект, поэтому у старого заказа остаётся 1. Массив `items` общий, и запись в первую позицию видна через `order`.

@@ -1,0 +1,11 @@
+id: r-l093-transfer
+kind: fix_code
+phase: revision
+prompt: Какой помощник Testing Library предназначен именно для ожидания удаления существующего элемента?
+starter: ""
+accepted:
+  - waitForElementToBeRemoved
+explain: Перед началом ожидания элемент должен присутствовать.
+reinforces:
+  - L093-test-testing-library
+source: original

@@ -1,0 +1,11 @@
+id: r-l086-transfer
+kind: fix_code
+phase: revision
+prompt: Какой компонент React показывает fallback на время ожидания ленивого компонента?
+starter: ""
+accepted:
+  - Suspense
+explain: Для ошибки загрузки нужна отдельная обработка.
+reinforces:
+  - L086-mod-esm-splitting
+source: original

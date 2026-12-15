@@ -1,0 +1,21 @@
+id: r-l041-case
+kind: select_order
+phase: revision
+prompt: Соберите обработчик изменения флажка с передачей логического значения. Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`function toggle(e: React.ChangeEvent<HTMLInputElement>) {`"
+  - id: b
+    text: "`const enabled = e.currentTarget.checked`"
+  - id: c
+    text: "`onToggle(enabled) }`"
+  - id: d
+    text: "`const enabled = e.currentTarget.value`"
+answerIds:
+  - a
+  - b
+  - c
+explain: "`checked` хранит состояние, `value` — строковое значение."
+reinforces:
+  - L041-ts-react-props
+source: original

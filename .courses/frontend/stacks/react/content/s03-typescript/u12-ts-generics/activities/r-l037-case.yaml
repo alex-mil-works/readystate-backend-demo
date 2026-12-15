@@ -1,0 +1,11 @@
+id: r-l037-case
+kind: fix_code
+phase: revision
+prompt: Какой встроенный тип делает все поля первого уровня обязательными?
+starter: ""
+accepted:
+  - Required
+explain: Он убирает модификатор необязательности.
+reinforces:
+  - L037-ts-utility-types
+source: original

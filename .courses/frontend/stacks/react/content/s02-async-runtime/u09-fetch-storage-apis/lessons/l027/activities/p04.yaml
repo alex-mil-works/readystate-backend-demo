@@ -1,0 +1,8 @@
+id: p04
+kind: fix_code
+phase: practice
+prompt: Вставьте метод в `URL.___(previewUrl)` для освобождения адреса.
+starter: ""
+accepted:
+  - revokeObjectURL
+explain: Адрес выдаёт `createObjectURL`, освобождает `revokeObjectURL`.

@@ -1,0 +1,20 @@
+id: p04
+kind: select_order
+phase: practice
+prompt: Соберите значение `grid-template-columns` с фиксированным меню слева и гибким содержимым справа с нулевым минимумом. Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`240px`"
+  - id: b
+    text: "`minmax(0,`"
+  - id: c
+    text: "`1fr)`"
+  - id: d
+    text: "`minmax(auto,`"
+  - id: e
+    text: "`100vw`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Нулевой минимум позволяет сжать вторую колонку.

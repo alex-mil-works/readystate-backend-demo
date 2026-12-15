@@ -1,0 +1,19 @@
+id: p01
+kind: multi_select
+phase: practice
+prompt: Для каких объектов `filters` деструктуризация `const { page = 1 } = filters` даст число 1?
+options:
+  - id: a
+    text: "`{}`"
+    correct: true
+  - id: b
+    text: "`{ page: undefined }`"
+    correct: true
+  - id: c
+    text: "`{ page: 1 }`"
+    correct: true
+  - id: d
+    text: "`{ page: null }`"
+  - id: e
+    text: "`{ page: 0 }`"
+explain: Умолчание срабатывает при `undefined`. Ноль и `null` останутся прежними.

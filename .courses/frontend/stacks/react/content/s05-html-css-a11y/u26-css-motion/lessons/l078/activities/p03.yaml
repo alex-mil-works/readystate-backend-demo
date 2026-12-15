@@ -1,15 +1,8 @@
 id: p03
-kind: single_choice
+kind: fix_code
 phase: practice
-prompt: "Куда не ставить will-change: transform на всякий случай?"
-options:
-  - id: a
-    text: На сотни статичных карточек
-    correct: true
-  - id: b
-    text: Никуда, это всегда бесплатно
-  - id: c
-    text: Только на html lang
-  - id: d
-    text: На alt
-explain: Слой имеет цену памяти. Подсказку дают элементу, который правда анимируется.
+prompt: Метод `element.___()` возвращает прямоугольник относительно viewport. Введите его полное имя.
+starter: ""
+accepted:
+  - getBoundingClientRect
+explain: Получаем координаты и размеры с учётом преобразований.

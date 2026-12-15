@@ -1,0 +1,8 @@
+id: p04
+kind: fix_code
+phase: practice
+prompt: Что получит следующий `then` после `.then(() => { 42 })`?
+starter: ""
+accepted:
+  - undefined
+explain: В блоке нет `return`.

@@ -1,0 +1,11 @@
+id: r-l023-case
+kind: fix_code
+phase: revision
+prompt: Какое значение возвращает `document.querySelector('.missing')` при отсутствии совпадений?
+starter: ""
+accepted:
+  - "null"
+explain: Одиночный поиск возвращает элемент или `null`.
+reinforces:
+  - L023-js-dom-model
+source: original

@@ -1,19 +1,21 @@
-id: L003-js-equality-coercion
+id: L003-js-equality-and-defaults
 order: 3
-title: "Сравнение значений и приведение типов"
-titleEn: Equality, Coercion & Sameness
-essence: "Строгое и нестрогое равенство по-разному сравнивают значения разных типов. Object.is отдельно различает знаки нуля и считает два NaN одинаковыми."
-depth: application
+title: "Сравнение, условия и значения по умолчанию"
+titleEn: Equality, Conditions & Defaults
+essence: "Форма теряет ноль, если подставлять запасное значение через ||. ==, === и Object.is расходятся на NaN и знаке нуля."
+depth: mechanism
 required: true
 
 insights:
   - insights/01-strict-vs-loose.md
   - insights/02-object-is.md
+  - insights/03-default-limit.md
 
 activities:
-  - activities/p01-predict-output.yaml
-  - activities/p02-single-choice.yaml
-  - activities/p03-predict-output.yaml
-  - activities/p04-single-choice.yaml
-  - activities/r01-revision.yaml
+  - activities/p01-operator.yaml
+  - activities/p02-counterexample.yaml
+  - activities/p03-predict.yaml
+  - activities/p04-multi.yaml
+  - activities/p05-react.yaml
+  - activities/r01-limit.yaml
   - activities/i01-phrasing.yaml

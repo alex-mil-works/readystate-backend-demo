@@ -1,15 +1,16 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Чем fetch отличается от pull?
+prompt: Что делает обычный `git fetch origin` с настроенной веткой main?
 options:
   - id: a
-    text: fetch только приносит объекты, pull ещё сливает их в текущую ветку
+    text: Загружает недостающие объекты
     correct: true
   - id: b
-    text: это синонимы
+    text: Обновляет локальное представление `origin/main` при новых коммитах
+    correct: true
   - id: c
-    text: fetch сразу пушит ваши коммиты
+    text: Автоматически сливает main в текущую ветку
   - id: d
-    text: pull не трогает сеть
-explain: После fetch можно посмотреть origin/main и решить, merge или rebase.
+    text: Публикует локальные коммиты
+explain: Получение изменений отделено от слияния и отправки.

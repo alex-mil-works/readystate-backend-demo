@@ -1,15 +1,16 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Что проверять юнитом в первую очередь?
+prompt: Когда карточка доступна по условию `now >= dueAt` при `dueAt = 1000`?
 options:
   - id: a
-    text: "Чистую функцию: вход и выход без DOM"
+    text: "1000"
     correct: true
   - id: b
-    text: Весь клик по живому сайту
+    text: "1001"
+    correct: true
   - id: c
-    text: Цвет кнопки в браузере
+    text: "999"
   - id: d
-    text: Что локфайл совпал с реестром сегодня
-explain: Клик по сайту — уже другой слой, медленнее.
+    text: "0"
+explain: Точное равенство входит в допустимый диапазон.

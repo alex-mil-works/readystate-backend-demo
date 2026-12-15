@@ -1,0 +1,11 @@
+id: r-l081-transfer
+kind: fix_code
+phase: revision
+prompt: В конфликте при rebase после `git add` продолжите `git rebase ___`.
+starter: ""
+accepted:
+  - --continue
+explain: Продолжать нужно именно начатую операцию.
+reinforces:
+  - L081-git-pr-conflicts
+source: original

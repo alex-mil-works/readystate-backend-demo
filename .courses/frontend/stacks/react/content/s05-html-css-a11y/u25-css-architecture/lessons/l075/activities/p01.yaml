@@ -1,15 +1,16 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Что утилита вроде p-4 гарантирует лучше, чем разовый style?
+prompt: Какие записи содержат полные имена классов для статического поиска?
 options:
   - id: a
-    text: Отступ из общей шкалы, а не случайное число
+    text: "`active ? 'bg-blue-600' : 'bg-gray-600'`"
     correct: true
   - id: b
-    text: Роль кнопки для скринридера
+    text: "`{ ok: 'text-green-700' }`"
+    correct: true
   - id: c
-    text: Отмену каскада
+    text: "`'bg-' + tone`"
   - id: d
-    text: Семантический landmark
-explain: Шкала — про согласованность. Доступное имя утилита не даёт.
+    text: "`'text-' + color + '-700'`"
+explain: Сканеру видны непрерывные имена, произвольное выполнение JavaScript от него не требуется.

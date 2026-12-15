@@ -1,15 +1,19 @@
 id: p02
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: "В одном слое обычное правило p { color: blue } стоит после .lead { color: green }. Какое объявление применится к <p class=\"lead\">?"
+prompt: Какие селекторы специфичнее `.item` внутри одного слоя?
 options:
   - id: a
-    text: "Класс: специфичность выше, чем у элемента"
+    text: "`#item`"
     correct: true
   - id: b
-    text: Элемент, потому что он ниже
+    text: "`.card .item`"
+    correct: true
   - id: c
-    text: Всегда !important
+    text: "`button.item`"
+    correct: true
   - id: d
-    text: Никакое, нужен id
-explain: Класс перевешивает селектор тега. Порядок смотрят после специфичности.
+    text: "`:where(.card) .item`"
+  - id: e
+    text: "`button`"
+explain: Аргументы `:where` не добавляют веса. Селектор типа сам по себе слабее класса.

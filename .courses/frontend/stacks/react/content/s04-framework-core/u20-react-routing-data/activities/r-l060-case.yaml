@@ -1,0 +1,11 @@
+id: r-l060-case
+kind: fix_code
+phase: revision
+prompt: Запросы одного товара получили номера 7, 8 и 9. Ответы пришли в порядке 9, 7, 8. Какой номер остаётся при политике «последний запущенный побеждает»?
+starter: ""
+accepted:
+  - "9"
+explain: Номер запуска позволяет различить запросы с одинаковым URL.
+reinforces:
+  - L060-react-data-loading
+source: original

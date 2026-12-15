@@ -1,0 +1,8 @@
+id: p04
+kind: fix_code
+phase: practice
+prompt: Какой метод `react-dom/client` подключает React к существующему серверному HTML?
+starter: ""
+accepted:
+  - hydrateRoot
+explain: "`createRoot` применяют для нового клиентского корня."

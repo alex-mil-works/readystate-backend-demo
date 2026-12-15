@@ -1,16 +1,16 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Зачем сессионной cookie флаг HttpOnly?
+prompt: Что верно о cookie с `HttpOnly; Secure`?
 options:
   - id: a
-    text: Скрипт страницы не прочитает её, даже если выполнится в том же источнике
+    text: Не читается через `document.cookie`
     correct: true
   - id: b
-    text: Тогда её можно не отправлять на сервер
+    text: На обычном публичном сайте отправляется только по защищённому соединению
+    correct: true
   - id: c
-    text: Она заменяет HTTPS
+    text: Никогда не участвует в запросах fetch
   - id: d
-    text: Она запрещает POST
-explain: Кража сессии скриптом становится труднее. Сам запрос браузер всё равно
-  приложит.
+    text: Заменяет проверку прав на сервере
+explain: Флаги ограничивают чтение и транспорт. Браузер всё ещё может приложить cookie к запросу.

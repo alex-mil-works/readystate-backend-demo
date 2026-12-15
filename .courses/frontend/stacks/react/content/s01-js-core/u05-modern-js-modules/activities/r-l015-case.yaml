@@ -1,0 +1,11 @@
+id: r-l015-case
+kind: fix_code
+phase: revision
+prompt: "`const m = new Map([[1, 'a']]); m.set(1, 'b')`. Введите результат `m.get(1)` без кавычек."
+starter: ""
+accepted:
+  - b
+explain: Повторная запись по существующему ключу заменяет значение.
+reinforces:
+  - L015-js-map-set-symbol
+source: original

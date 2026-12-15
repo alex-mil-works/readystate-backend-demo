@@ -1,20 +1,26 @@
 id: r-s01-array-spread
-kind: single_choice
+kind: multi_select
 phase: revision
-tags: [arrays, spread]
-reinforces: ['L006-js-arrays-iteration', 'L007-js-mutation-copies']
-source: original
-prompt: |
-  `[...arr, x]` vs `arr.push(x)` в контексте React state?
+prompt: Какие варианты добавят товар `x` в конец нового массива, оставив исходный `items` без изменений? Товар — обычный объект.
 options:
   - id: a
-    text: Spread создаёт новый массив; push мутирует in-place
+    text: "`[...items, x]`"
     correct: true
   - id: b
-    text: Эквивалентны для React
+    text: "`items.concat(x)`"
+    correct: true
   - id: c
-    text: push быстрее и React это понимает
+    text: "`items.push(x)`"
   - id: d
-    text: Spread работает только с объектами
-explain: |
-  Immutable list update — новая reference массива.
+    text: "`[items, x]`"
+explain: "`push` меняет исходный массив и возвращает длину. Без разворачивания получится вложенный массив."
+hints:
+  - title: Подсказка
+    markdown: Сравните возвращаемое значение с состоянием исходного массива.
+tags:
+  - arrays
+  - spread
+reinforces:
+  - L006-js-arrays-iteration
+  - L007-js-mutation-copies
+source: original

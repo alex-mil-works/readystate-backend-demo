@@ -1,0 +1,8 @@
+id: p04
+kind: fix_code
+phase: practice
+prompt: Какой пропс читает компонент `Frame` для отображения `<Frame><List /></Frame>`?
+starter: ""
+accepted:
+  - children
+explain: Список создан снаружи, а место отображения задаёт оболочка.

@@ -1,15 +1,16 @@
 id: p02
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Что означает `keyof User`, если у User есть `id` и `name`?
+prompt: "Какие ключи входят в `keyof { id: number; paid?: boolean }`?"
 options:
   - id: a
-    text: "Union имён: `'id' | 'name'`"
+    text: "`'id'`"
     correct: true
   - id: b
-    text: Сам объект User
+    text: "`'paid'`"
+    correct: true
   - id: c
-    text: "`string`"
+    text: "`'number'`"
   - id: d
-    text: Массив значений полей
-explain: "`keyof` даёт ключи, не значения."
+    text: "`'boolean'`"
+explain: Необязательный ключ тоже входит в объединение имён.

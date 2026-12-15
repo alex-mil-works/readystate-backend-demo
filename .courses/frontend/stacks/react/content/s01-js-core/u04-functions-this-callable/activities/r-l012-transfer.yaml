@@ -1,0 +1,11 @@
+id: r-l012-transfer
+kind: fix_code
+phase: revision
+prompt: В строгом режиме `function read() { return this }` вызывают как `read()`. Что она вернёт?
+starter: ""
+accepted:
+  - undefined
+explain: У простого вызова нет получателя, подстановки глобального объекта в строгом режиме нет.
+reinforces:
+  - L012-js-this-binding
+source: original

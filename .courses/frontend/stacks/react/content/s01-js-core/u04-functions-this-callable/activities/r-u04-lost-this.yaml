@@ -1,0 +1,15 @@
+id: r-u04-lost-this
+kind: single_choice
+phase: revision
+reinforces: ['L012-js-this-binding']
+source: original
+prompt: |
+  Метод `orderService.save` передали в кнопку как `onClick={orderService.save}`. Внутри `this` стал `undefined`. Почему?
+options:
+  - id: call
+    text: "Функцию вызвали без объекта слева. У обычной функции `this` зависит от вызова"
+    correct: true
+  - id: class
+    text: "`this` всегда указывает на объект, в котором метод был объявлен, даже после передачи отдельно"
+explain: |
+  Объявление метода не закрепляет `this`. Когда кнопка вызывает функцию саму по себе, объект `orderService` в вызове не участвует.

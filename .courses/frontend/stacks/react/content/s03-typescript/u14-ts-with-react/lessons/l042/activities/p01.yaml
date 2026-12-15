@@ -1,15 +1,16 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Пользователь грузится с сервера. Какой аргумент у `useState` честнее?
+prompt: Какие вызовы допустимы для `const [n,setN] = useState(0)` при строгой проверке?
 options:
   - id: a
-    text: "`useState<User | null>(null)`"
+    text: "`setN(2)`"
     correct: true
   - id: b
-    text: "`useState<User>(null as User)`"
+    text: "`setN(prev => prev + 1)`"
+    correct: true
   - id: c
-    text: "`useState<any>(null)`"
+    text: "`setN('2')`"
   - id: d
-    text: "`useState<never>(null)`"
-explain: До ответа пользователя нет. Assertion притворяется, что объект уже есть.
+    text: "`setN(null)`"
+explain: Число и функция из числа в число соответствуют контракту.

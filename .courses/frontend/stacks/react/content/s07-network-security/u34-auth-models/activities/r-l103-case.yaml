@@ -1,0 +1,11 @@
+id: r-l103-case
+kind: fix_code
+phase: revision
+prompt: Какой параметр PKCE передают при обмене кода? Укажите имя с подчёркиванием.
+starter: ""
+accepted:
+  - code_verifier
+explain: В начальный запрос отправляют производный code_challenge.
+reinforces:
+  - L103-auth-oauth
+source: original

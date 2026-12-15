@@ -1,0 +1,11 @@
+id: r-l080-case
+kind: fix_code
+phase: revision
+prompt: Какой однобуквенный флаг выбирает части изменений в `git add`? Вместе с дефисом.
+starter: ""
+accepted:
+  - -p
+explain: Режим patch позволяет разделить правки одного файла.
+reinforces:
+  - L080-git-commits-branches
+source: original

@@ -2,25 +2,23 @@ id: r-u01-object-is-nan
 kind: single_choice
 phase: revision
 tags: [equality, Object.is, NaN]
-reinforces: ['L003-js-equality-coercion']
+reinforces: ['L003-js-equality-and-defaults']
 source: original
 prompt: |
-  Когда `Object.is(a, b)` может отличаться от `a === b`?
+  В каких двух случаях `Object.is(a, b)` и `a === b` дадут разные результаты?
 options:
   - id: b
-    text: Для NaN и для различения +0 / -0
+    text: Для двух `NaN` и для нулей с разными знаками
     correct: true
   - id: a
-    text: Никогда — это синонимы
+    text: Для двух `NaN` и для чисел разных типов, например `1` и `1n`
   - id: c
-    text: Только при сравнении строк разной длины
+    text: Для нулей с разными знаками и для пары `null` и `undefined`
   - id: d
-    text: Только для сравнения массивов
+    text: Для двух отдельных пустых массивов и для двух отдельных пустых объектов
 explain: |
-  `Object.is` согласован с SameValue: NaN равен NaN; +0 и -0 различаются.
+  `Object.is(NaN, NaN)` даёт `true`, а `NaN === NaN` — `false`. Для `+0` и `-0` результаты обратные. Оба способа различают значения разных типов и сравнивают объекты по ссылке.
 hints:
   - title: Object.is
     markdown: |
-      `Object.is(NaN, NaN) === true`, а `NaN === NaN` — `false`.
-      `Object.is(+0, -0) === false`, а `+0 === -0` — `true`.
-      В React / Map / Set чаще SameValueZero (`+0` и `-0` равны).
+      В React при сравнении зависимостей эффекта используется `Object.is`. Для ключей `Map` и значений `Set` действует SameValueZero. Эти правила различаются в том, как учитывают знак нуля.

@@ -1,0 +1,11 @@
+id: r-l044-case
+kind: fix_code
+phase: revision
+prompt: Какой атрибут JSX задаёт класс у обычного `div` по соглашению React?
+starter: ""
+accepted:
+  - className
+explain: Это имя соответствует DOM-свойству.
+reinforces:
+  - L044-react-elements-jsx
+source: original

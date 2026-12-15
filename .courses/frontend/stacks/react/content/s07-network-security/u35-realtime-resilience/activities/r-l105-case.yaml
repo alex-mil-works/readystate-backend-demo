@@ -1,0 +1,12 @@
+id: r-l105-case
+kind: fix_code
+phase: revision
+prompt: Какой заголовок ответа подсказывает время следующей попытки после 429?
+starter: ""
+accepted:
+  - Retry-After
+  - retry-after
+explain: Он допускает число секунд или дату.
+reinforces:
+  - L105-rt-retry-cancel
+source: original

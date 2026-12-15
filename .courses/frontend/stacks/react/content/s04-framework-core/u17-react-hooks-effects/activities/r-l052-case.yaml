@@ -1,0 +1,11 @@
+id: r-l052-case
+kind: fix_code
+phase: revision
+prompt: Три карточки вызывают один хук, содержащий один `useState`. Сколько независимых состояний будет у трёх смонтированных экземпляров?
+starter: ""
+accepted:
+  - "3"
+explain: Переиспользуется код, а каждое место вызова имеет собственное состояние.
+reinforces:
+  - L052-react-custom-hooks
+source: original

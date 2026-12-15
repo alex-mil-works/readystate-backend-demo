@@ -1,15 +1,18 @@
 id: p03
-kind: single_choice
+kind: select_order
 phase: practice
-prompt: Ответ API привели к `User` через `as`. Что это гарантирует?
-options:
+prompt: "Соберите безопасный путь от ответа до вызова `open(id: string)`. Выберите 3 элемента и расставьте их по порядку."
+items:
   - id: a
-    text: Ничего в runtime — это утверждение для компилятора
-    correct: true
+    text: "`const id: unknown = await res.json()`"
   - id: b
-    text: Поля `User` точно есть в JSON
+    text: "`if (typeof id !== 'string') throw Error()`"
   - id: c
-    text: Лишние поля сервер отбросит
+    text: "`open(id)`"
   - id: d
-    text: "`as` равен `JSON.parse` с валидацией"
-explain: Assertion не читает данные. Проверка формы — отдельный код.
+    text: "`open(id as string)`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Перед вызовом тип сужен проверкой.

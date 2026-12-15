@@ -1,16 +1,19 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Куда положить тип children, если компонент его принимает?
+prompt: Что есть у `event.currentTarget` для `ChangeEvent<HTMLInputElement>`?
 options:
   - id: a
-    text: "В явный props: `children?: React.ReactNode`"
+    text: "`value`"
     correct: true
   - id: b
-    text: "Никуда: `React.FC` всегда добавляет children сам, это и есть контракт"
+    text: "`checked`"
+    correct: true
   - id: c
-    text: Только `React.ReactElement` без null
+    text: "`valueAsNumber`"
+    correct: true
   - id: d
-    text: "`children: any`"
-explain: Явный props не обещает children тем, кто его не рендерит. `ReactNode`
-  покрывает строку и `null`.
+    text: "`selectedOptions`"
+  - id: e
+    text: "`getValue()`"
+explain: Свойства задаются типом элемента. Список выбранных опций относится к `select`.

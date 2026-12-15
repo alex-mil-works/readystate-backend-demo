@@ -1,0 +1,8 @@
+id: p04
+kind: fix_code
+phase: practice
+prompt: Сколько эффектов нужно для обычного сложения `price + delivery` в JSX?
+starter: ""
+accepted:
+  - "0"
+explain: Результат полностью определяется входными данными.

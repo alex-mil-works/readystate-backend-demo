@@ -1,29 +1,29 @@
 id: r-s04-abort-data-bridge
-kind: single_choice
+kind: select_order
 phase: revision
-prompt: >-
-  Пользователь ушёл с урока A на B. Запрос A ещё в полёте. Что связывает
-  AbortController в fetch и cleanup эффекта загрузки?
-options:
-  - id: c
-    text: >-
-      Тот же signal/abort, что и у fetch: cleanup эффекта вызывает abort, чтобы
-      поздний ответ A не затёр B и не попал в error B
-    correct: true
+prompt: Соберите начало эффекта для каждого `id`, если load обрабатывает отмену и принимает сигнал. Выберите 4 элемента и расставьте их по порядку.
+items:
   - id: a
-    text: Abort нужен только при unmount, смена id его не касается
+    text: "`useEffect(() => {`"
   - id: b
-    text: React сам отменяет then при смене JSX
+    text: "`const c = new AbortController()`"
+  - id: c
+    text: "`load(id, c.signal)`"
   - id: d
-    text: Достаточно флага «смонтирован» — сеть можно не трогать
-explain: >-
-  AbortController из JS (fetch) и cleanup эффекта — одна отмена: оборвать прошлый
-  запрос при смене id/unmount, а AbortError не маскировать под ошибку нового экрана.
+    text: "`return () => c.abort() }, [id])`"
+  - id: e
+    text: "`return c.abort() }, [])`"
+  - id: f
+    text: "`load(id)` без сигнала"
+answerIds:
+  - a
+  - b
+  - c
+  - d
+explain: Каждый запуск получает свой контроллер, предыдущий запрос отменяется при смене ID.
 hints:
-  - title: L026 → L060
-    markdown: >-
-      L026: abort + имя ошибки. L060: эффект зависит от id, в cleanup — abort;
-      catch игнорирует aborted signal.
+  - title: Подсказка
+    markdown: Очистка должна быть функцией и закрывать ресурс своего запуска.
 tags:
   - react
   - fetch

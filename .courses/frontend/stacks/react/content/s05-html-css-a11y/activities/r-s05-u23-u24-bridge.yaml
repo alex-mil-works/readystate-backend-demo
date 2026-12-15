@@ -1,23 +1,22 @@
 id: r-s05-u23-u24-bridge
-kind: single_choice
+kind: ordering
 phase: revision
-prompt: "Инпут с flex: 1 не сжимается в узкой карточке и раздвигает её вместе с
-  padding. Что смотреть?"
-options:
+prompt: Расположите диагностику переполнения flex-строки. В измерениях видно, что ширина с padding больше ожидаемой и действует автоматический минимум.
+items:
   - id: a
-    text: min-width у flex-элемента и box-sizing ширины карточки
-    correct: true
+    text: Посмотреть фактическую ширину и min-width
   - id: b
-    text: только z-index инпута
+    text: "Применить border-box и снять автоматический минимум через min-width: 0"
   - id: c
-    text: lang документа
-  - id: d
-    text: отключить зум
-explain: Минимум контента и модель коробки вместе решают, влезает ли поле.
+    text: Повторно проверить узкий экран и длинный текст
+answerIds:
+  - a
+  - b
+  - c
+explain: Две причины независимы. Внутренние отступы влияют на ширину блока, минимум ограничивает сжатие.
 hints:
-  - title: U23 → U24
-    markdown: "border-box держит padding внутри width. min-width: 0 позволяет
-      flex-ребёнку стать уже текста."
+  - title: Подсказка
+    markdown: Проверяйте одновременно модель размеров и ограничения flex-элемента.
 tags:
   - html
   - css

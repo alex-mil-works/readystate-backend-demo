@@ -1,0 +1,11 @@
+id: r-l047-case
+kind: fix_code
+phase: revision
+prompt: Пользователь написал «чай», нажал отправку, затем изменил текст на «кофе». Что выведет `setTimeout(() => log(text), 1000)` из обработчика отправки? Без кавычек.
+starter: ""
+accepted:
+  - чай
+explain: Таймер сохранил переменную рендера на момент клика.
+reinforces:
+  - L047-react-state-snapshot
+source: original

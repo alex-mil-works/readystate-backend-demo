@@ -2,18 +2,18 @@ id: p02
 kind: predict_output
 phase: practice
 code: |-
-  const paints = useRef(0);
-  paints.current += 1;
-  return <p>{paints.current}</p>;
-question: Почему число на экране может отставать от записей в ref?
+  const clicks = useRef(0);
+  const [shown] = useState(0);
+  return <button onClick={() => { clicks.current += 1; }}>{shown}</button>;
+question: Вначале на кнопке 0. Её нажали один раз, других обновлений нет. Что увидит пользователь?
 choices:
   - id: a
-    text: Запись в ref не планирует рендер, абзац обновится только по другой причине
+    text: На кнопке останется 0, хотя clicks.current уже равен 1.
     correct: true
   - id: b
-    text: ref всегда равен props
+    text: На кнопке сразу появится 1 из-за записи в ref.
   - id: c
-    text: current пересоздаётся каждый рендер и сбрасывается в 0
+    text: Появится 1, поскольку React связывает все числовые значения.
   - id: d
-    text: p нельзя описывать числом
-explain: Счётчик рендеров в ref имеет смысл для отладки, не как источник текста.
+    text: Возникнет ошибка, так как current нельзя изменять в обработчике.
+explain: Присваивание в обработчике не планирует рендер. Здесь отображается именно состояние shown, которое никто не обновлял. Для видимого счётчика вызывайте сеттер состояния.

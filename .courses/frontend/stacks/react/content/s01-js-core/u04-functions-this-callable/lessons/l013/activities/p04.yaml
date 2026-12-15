@@ -1,0 +1,20 @@
+id: p04
+kind: select_order
+phase: practice
+prompt: Соберите подписку и последующую отписку для `api.save` с одним и тем же получателем. Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`const save = api.save.bind(api)`"
+  - id: b
+    text: "`bus.on('save', save)`"
+  - id: c
+    text: "`bus.off('save', save)`"
+  - id: d
+    text: "`bus.off('save', api.save.bind(api))`"
+  - id: e
+    text: "`const save = api.save()`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Для отписки нужна та же функция, которая была зарегистрирована.

@@ -1,0 +1,24 @@
+id: p01
+kind: select_order
+phase: practice
+prompt: Соберите три строки функции, которая возвращает копию `order` с увеличенным на единицу количеством `qty`. Не меняйте исходный заказ.
+items:
+  - id: copy
+    text: "`const next = { ...order }`"
+  - id: qty
+    text: "`next.qty = order.qty + 1`"
+  - id: ret
+    text: "`return next`"
+  - id: mutate
+    text: "`order.qty += 1`"
+  - id: push
+    text: "`order.items.push({ sku: 'bun' })`"
+  - id: same
+    text: "`return order`"
+  - id: share
+    text: "`next.items = order.items`"
+answerIds:
+  - copy
+  - qty
+  - ret
+explain: Сначала создаём копию, меняем количество у неё и возвращаем её. Поле `items` уже скопировано по ссылке. Повторное присваивание излишне, а `push` изменит общий массив.

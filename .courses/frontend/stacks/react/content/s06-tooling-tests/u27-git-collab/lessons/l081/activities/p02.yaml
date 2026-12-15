@@ -1,15 +1,16 @@
 id: p02
-kind: single_choice
+kind: ordering
 phase: practice
-prompt: Зачем pull request, если можно запушить сразу в main?
-options:
+prompt: Конфликт возник при обычном merge. Расставьте действия.
+items:
   - id: a
-    text: Просмотр diff и проверки до того, как снимок станет общим
-    correct: true
+    text: Согласовать правки и убрать маркеры в Form.tsx
   - id: b
-    text: PR заменяет сообщение коммита
+    text: "`git add Form.tsx`"
   - id: c
-    text: Без PR Git не хранит ветки
-  - id: d
-    text: PR нужен только для конфликтов
-explain: Вливание в общую ветку — решение, не побочный эффект push.
+    text: "`git merge --continue` после разрешения всех конфликтов"
+answerIds:
+  - a
+  - b
+  - c
+explain: Сначала готовят решение, затем отмечают файл решённым и завершают слияние.

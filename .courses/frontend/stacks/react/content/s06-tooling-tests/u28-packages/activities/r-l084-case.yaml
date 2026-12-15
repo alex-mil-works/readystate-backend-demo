@@ -1,0 +1,11 @@
+id: r-l084-case
+kind: fix_code
+phase: revision
+prompt: Как называется стандартный локфайл Yarn с расширением?
+starter: ""
+accepted:
+  - yarn.lock
+explain: У разных менеджеров разные форматы фиксации графа.
+reinforces:
+  - L084-pkg-installers
+source: original

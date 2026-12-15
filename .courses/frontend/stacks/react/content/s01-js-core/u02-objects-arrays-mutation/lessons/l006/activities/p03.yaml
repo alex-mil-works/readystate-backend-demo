@@ -1,0 +1,8 @@
+id: p03
+kind: fix_code
+phase: practice
+prompt: Чему равен результат `[4, 9].reduce((sum, price) => sum + price, 2)`, если 2 — доставка?
+starter: ""
+accepted:
+  - "15"
+explain: К стартовым 2 по очереди прибавятся 4 и 9.

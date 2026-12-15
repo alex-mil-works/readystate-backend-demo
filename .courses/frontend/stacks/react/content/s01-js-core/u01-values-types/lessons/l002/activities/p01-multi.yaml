@@ -1,0 +1,18 @@
+id: p01
+kind: multi_select
+phase: practice
+prompt: |
+  Поле количества пришло с сервера. Отметьте все значения, для которых `typeof value === "object"`.
+options:
+  - id: empty
+    text: "`null`"
+    correct: true
+  - id: list
+    text: "`['tea', 'bun']`"
+    correct: true
+  - id: qty
+    text: "`0`"
+  - id: missing
+    text: "`undefined`"
+explain: |
+  И `null`, и массив дают строку `"object"`. Ноль — `"number"`, отсутствующее значение — `"undefined"`. Поэтому этой одной проверки мало.

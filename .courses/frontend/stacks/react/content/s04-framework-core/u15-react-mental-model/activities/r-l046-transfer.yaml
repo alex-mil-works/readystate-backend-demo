@@ -1,0 +1,11 @@
+id: r-l046-transfer
+kind: fix_code
+phase: revision
+prompt: Какой логический JSX-пропс у `button` отключает нажатие на время отправки?
+starter: ""
+accepted:
+  - disabled
+explain: Управление этим свойством из состояния исключает ручную синхронизацию DOM.
+reinforces:
+  - L046-react-declarative-ui
+source: original

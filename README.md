@@ -35,7 +35,7 @@ Without unlock, `GET /v1/courses/...` returns the **first playable stage** only 
 | `.courses/` | Source of truth (YAML/MD) — **committed** |
 | `artifacts/` | Compiled JSON — gitignored; regenerate with `yarn content:compile` |
 
-In `single_choice.options` and `predict_output.choices`, put the correct answer first and mark it with `correct: true`. Give each option a unique ID and keep that ID with its text when reordering. The player shuffles options for display, so questions and explanations should refer to answers by their content.
+In `single_choice.options` and `predict_output.choices`, put the correct answer first and mark it with `correct: true`. In `multi_select`, put every correct option in one leading block (at least two) and add at least one distractor. `ordering.answerIds` is a permutation of the item ids. `select_order.answerIds` is a strict subset. `fix_code.accepted` lists allowed strings; the player does not execute them. Give each option a unique ID and keep that ID with its text when reordering. The player shuffles options for display, so questions and explanations should refer to answers by their content.
 
 ```bash
 yarn content:compile
@@ -47,9 +47,9 @@ Compile when YAML changes — **not** on every `yarn dev` (dev assumes you compi
 
 ### React Frontend (current)
 
-- Required map authored: S01–S08 (8 stages, 39 units, 118 lessons). Optional U39 / U41 not written.
+- Required map authored across S01–S08. U01 combines equality and defaults in `L003-js-equality-and-defaults`. Optional U39 / U41 are outside the current map.
 - Pools: unit / stage / course activities; review eligibility = every `reinforces` lesson completed.
-- Recent content work: U16–U17 option honesty + Speak cards; orphan `reinforces` on S05 pool items; deepen L058 / L060 / L093; JS↔React bridges (L009↔L051, L026↔L060).
+- React lessons include practical examples, constructed answers, one inline Recall and a final Speak. The React compiler tests check lesson length, choice mix, individual pool coverage and cross-lesson references.
 - Compile counts drift with authoring — see `yarn content:compile` output (do not hard-code in docs).
 
 ### Other stacks
@@ -73,5 +73,5 @@ Compile when YAML changes — **not** on every `yarn dev` (dev assumes you compi
 | 2026-10 | Content API + compiler; React S02–S08 required map in `.courses/` |
 | 2026-10 | Demo first-stage slice + `ACCESS_CODE` unlock; Vercel CI deploy |
 | 2026-11 | Content honesty: U16–U17 Speak/options; L058/L060/L093 deepen; bridges; S05 `reinforces` |
-| 2026-12 | Correct-first choice authoring + compiler checks; React/QA option reorder               |
+| 2026-12 | Correct-first choices + compiler checks; React wording polish (titles/Speak/insights)   |
 | Next | Further roll-out only from practice; Flask/Express after FE STATUS gate |

@@ -1,0 +1,19 @@
+id: r-l078-transfer
+kind: multi_select
+phase: revision
+prompt: Что часто позволяет анимировать элемент без изменения геометрии потока?
+options:
+  - id: a
+    text: "`opacity`"
+    correct: true
+  - id: b
+    text: "`transform`"
+    correct: true
+  - id: c
+    text: "`width`"
+  - id: d
+    text: "`padding`"
+explain: Свойства размеров меняют раскладку. Отдельный слой при этом не гарантирован.
+reinforces:
+  - L078-css-paint-cost
+source: original

@@ -1,0 +1,21 @@
+id: r-l033-case
+kind: select_order
+phase: revision
+prompt: Соберите тип функции, принимающей ID и возвращающей строку. Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`type Label =`"
+  - id: b
+    text: "`(id: number)`"
+  - id: c
+    text: "`=> string`"
+  - id: d
+    text: "`: string`"
+answerIds:
+  - a
+  - b
+  - c
+explain: В типе функции перед результатом стоит стрелка.
+reinforces:
+  - L033-ts-function-types
+source: original

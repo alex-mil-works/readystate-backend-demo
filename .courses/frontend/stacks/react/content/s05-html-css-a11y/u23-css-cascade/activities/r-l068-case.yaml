@@ -1,0 +1,11 @@
+id: r-l068-case
+kind: fix_code
+phase: revision
+prompt: Сколько единиц специфичности даёт `:where(#app)`? Введите одно число.
+starter: ""
+accepted:
+  - "0"
+explain: У самого псевдокласса и его параметров вес нулевой.
+reinforces:
+  - L068-css-cascade-specificity
+source: original

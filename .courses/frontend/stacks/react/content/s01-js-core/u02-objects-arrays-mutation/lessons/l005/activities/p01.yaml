@@ -1,0 +1,19 @@
+id: p01
+kind: multi_select
+phase: practice
+prompt: "У `const p = Object.create({ lang: 'ru' })` есть собственное поле `p.age = 0`. Какие проверки истинны?"
+options:
+  - id: a
+    text: "`'lang' in p`"
+    correct: true
+  - id: b
+    text: "`Object.hasOwn(p, 'age')`"
+    correct: true
+  - id: c
+    text: "`p.lang === 'ru'`"
+    correct: true
+  - id: d
+    text: "`Object.hasOwn(p, 'lang')`"
+  - id: e
+    text: "`Boolean(p.age)`"
+explain: Оператор `in` учитывает прототип, а проверка значения на истинность теряет ноль.

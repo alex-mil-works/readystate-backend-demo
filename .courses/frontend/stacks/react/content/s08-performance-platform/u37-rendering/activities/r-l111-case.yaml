@@ -1,0 +1,11 @@
+id: r-l111-case
+kind: fix_code
+phase: revision
+prompt: Статическая статья подготовлена при сборке. Сколько раз надо заново генерировать её HTML для 10 запросов без изменений и регенерации?
+starter: ""
+accepted:
+  - "0"
+explain: Запросы могут получать уже готовый файл.
+reinforces:
+  - L111-render-ssg-islands
+source: original

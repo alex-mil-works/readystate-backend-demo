@@ -5,20 +5,20 @@ tags: [set, deduplication]
 reinforces: ['L015-js-map-set-symbol']
 source: original
 prompt: |
-  Как дедуплицировать массив одной строкой?
+  Как получить массив уникальных идентификаторов из `const arr = [7, 2, 7, 4]`, сохранив порядок первого появления?
 options:
   - id: a
     text: '`[...new Set(arr)]`'
     correct: true
   - id: b
-    text: '`arr.filter(unique)`'
+    text: '`arr.filter((id, i) => arr.lastIndexOf(id) === i)`'
   - id: c
     text: '`Array.from(arr)`'
   - id: d
     text: '`new Map(arr)`'
 explain: |
-  `new Set(arr)` удаляет дубли, spread `[...]` преобразует обратно в массив.
+  `Set` сохраняет первое вхождение каждого числа. Оператор разворачивания (spread) собирает значения в массив `[7, 2, 4]`. Фильтр по последнему вхождению дал бы другой порядок — `[2, 7, 4]`.
 hints:
   - title: Set
     markdown: |
-      Set хранит только уникальные значения. Сравнение по SameValueZero (как `===`, но NaN === NaN).
+      `Set` хранит уникальные значения в порядке добавления. По правилу SameValueZero два `NaN` считаются одним значением, как и нули с разными знаками.

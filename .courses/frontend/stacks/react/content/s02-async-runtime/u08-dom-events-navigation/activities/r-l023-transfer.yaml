@@ -1,0 +1,11 @@
+id: r-l023-transfer
+kind: fix_code
+phase: revision
+prompt: Какая длина у `document.querySelectorAll('.missing')` без совпадений?
+starter: ""
+accepted:
+  - "0"
+explain: Метод возвращает пустой список узлов.
+reinforces:
+  - L023-js-dom-model
+source: original

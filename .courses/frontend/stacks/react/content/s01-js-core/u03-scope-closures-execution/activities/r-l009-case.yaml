@@ -1,0 +1,11 @@
+id: r-l009-case
+kind: fix_code
+phase: revision
+prompt: "`function make() { let n = 3; return () => n += 2 }`. Чему равен второй результат одной и той же возвращённой функции?"
+starter: ""
+accepted:
+  - "7"
+explain: Оба вызова меняют одну переменную. После первого там 5, после второго 7.
+reinforces:
+  - L009-js-closures
+source: original

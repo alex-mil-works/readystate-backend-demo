@@ -1,0 +1,11 @@
+id: r-l085-case
+kind: fix_code
+phase: revision
+prompt: Какой флаг pnpm запрещает обновлять локфайл при установке? Длинная форма.
+starter: ""
+accepted:
+  - --frozen-lockfile
+explain: При необходимости пересчёта установка остановится.
+reinforces:
+  - L085-pkg-lock-supply
+source: original

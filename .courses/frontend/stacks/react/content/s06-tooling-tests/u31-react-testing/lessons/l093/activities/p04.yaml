@@ -1,15 +1,8 @@
 id: p04
-kind: single_choice
+kind: fix_code
 phase: practice
-prompt: После клика «Сохранить» текст статуса появляется из промиса. Тест иногда падает на getByText('Сохранено'). Почему и что заменить?
-options:
-  - id: b
-    text: "Дождаться появления статуса через await screen.findByText('Сохранено')."
-    correct: true
-  - id: a
-    text: getBy всегда ждёт сеть; оставить как есть
-  - id: c
-    text: Заменить на querySelector по классу статуса
-  - id: d
-    text: Убрать await у user.click — так стабильнее
-explain: "После клика обработчик может ещё ожидать ответ. await screen.findByText повторяет поиск до появления текста или истечения тайм-аута."
+prompt: Какое имя метода `screen` ищет одну роль без ожидания и возвращает null при отсутствии?
+starter: ""
+accepted:
+  - queryByRole
+explain: При нескольких совпадениях одиночный запрос всё равно завершится ошибкой.

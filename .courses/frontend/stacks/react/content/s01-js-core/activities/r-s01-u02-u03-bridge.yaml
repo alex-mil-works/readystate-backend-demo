@@ -1,25 +1,27 @@
 id: r-s01-u02-u03-bridge
-kind: single_choice
+kind: ordering
 phase: revision
-tags: [mutation, closures, scope]
-reinforces: ['L007-js-mutation-copies', 'L009-js-closures']
-source: original
-prompt: |
-  Замыкание захватывает объект из внешнего scope. Внешняя функция мутирует этот объект. Что увидит замыкание?
-options:
+prompt: "Расставьте результаты вызовов `read()`. Сначала `const cart = { qty: 1 }; const read = () => cart.qty`. Читаем сразу, после `cart.qty += 3` и после `cart.qty *= 2`."
+items:
   - id: a
-    text: Изменённый объект — замыкание хранит ссылку на binding, а binding ссылается на тот же объект
-    correct: true
+    text: "1"
   - id: b
-    text: Исходный объект — замыкание копирует значение
+    text: "4"
   - id: c
-    text: undefined — объект выходит из scope
-  - id: d
-    text: Зависит от того, `const` или `let`
-explain: |
-  Функция читает переменную из внешней области. Если она по-прежнему указывает на тот же объект, чтение его поля даст обновлённое значение.
+    text: "8"
+answerIds:
+  - a
+  - b
+  - c
+explain: Функция каждый раз обращается к текущему полю того же объекта.
 hints:
-  - title: U02 → U03
-    markdown: |
-      U02: две переменные могут ссылаться на один объект. Изменение его свойства видно через обе.
-      U03: замыкание захватывает ссылку на binding, а не копию значения. Объединяя: замыкание + мутация = один и тот же объект.
+  - title: Подсказка
+    markdown: В замыкании доступна сама корзина.
+tags:
+  - mutation
+  - closures
+  - scope
+reinforces:
+  - L007-js-mutation-copies
+  - L009-js-closures
+source: original

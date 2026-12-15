@@ -1,0 +1,16 @@
+id: p04
+kind: ordering
+phase: practice
+prompt: Расположите события при показе условного поля и фокусировке в эффекте.
+items:
+  - id: a
+    text: Обработчик вызывает `setEditing(true)`
+  - id: b
+    text: React добавляет input в DOM и присоединяет ссылку
+  - id: c
+    text: Эффект вызывает `focus()`
+answerIds:
+  - a
+  - b
+  - c
+explain: Новый узел доступен после фиксации обновления.

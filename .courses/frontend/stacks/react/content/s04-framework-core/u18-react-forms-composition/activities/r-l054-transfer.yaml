@@ -1,0 +1,11 @@
+id: r-l054-transfer
+kind: fix_code
+phase: revision
+prompt: После удаления DOM-узла какое значение React запишет в его объектную ссылку?
+starter: ""
+accepted:
+  - "null"
+explain: Проверяйте доступность узла перед вызовом методов.
+reinforces:
+  - L054-react-refs-dom
+source: original

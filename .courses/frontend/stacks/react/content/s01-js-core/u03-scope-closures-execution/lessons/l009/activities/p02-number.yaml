@@ -1,0 +1,19 @@
+id: p02
+kind: fix_code
+phase: practice
+prompt: |
+  Какое число останется в переменной черновика A после двух вызовов `type`? Введите его.
+code: |-
+  function makeDraft() {
+    let saved = 0;
+    return { type(n) { saved = n; }, read() { return saved; } };
+  }
+  const a = makeDraft();
+  a.type(1);
+  a.type(4);
+  a.read();
+starter: ""
+accepted:
+  - "4"
+explain: |
+  Оба вызова пишут в одну переменную `saved` черновика A. Второй вызов заменяет 1 на 4.

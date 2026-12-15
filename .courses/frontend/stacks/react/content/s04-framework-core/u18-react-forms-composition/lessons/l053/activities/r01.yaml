@@ -1,19 +1,22 @@
 id: r01
-kind: single_choice
+kind: multi_select
 phase: revision
-prompt: Почему сохранение вешают на submit формы, а не только на click кнопки?
+prompt: Какие действия могут вызвать `submit` валидной формы с обычным текстовым полем и доступной кнопкой отправки?
 options:
   - id: a
-    text: Enter и семантика формы сходятся в одном обработчике
+    text: Нажатие Enter в текстовом поле
     correct: true
   - id: b
-    text: click не всплывает
+    text: Активация кнопки отправки
+    correct: true
   - id: c
-    text: submit сам пишет в state полей
+    text: Вызов `form.requestSubmit()`
+    correct: true
   - id: d
-    text: Без submit value не обновится
-explain: Кнопка type=submit запускает тот же onSubmit.
+    text: Прямой вызов `form.submit()`
+  - id: e
+    text: Клик по кнопке `type="button"` без обработчика
+explain: Обработка на форме охватывает несколько способов отправки. Прямой вызов метода submit обходит событие и встроенную валидацию.
 hints:
-  - title: Один источник
-    markdown: Не держите текст и в DOM, и в state. Либо value+onChange, либо
-      defaultValue без второй копии.
+  - title: События форм и управляемые поля
+    markdown: Различайте явную отправку формы и прямой вызов метода submit.

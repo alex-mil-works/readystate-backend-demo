@@ -1,0 +1,11 @@
+id: r-l011-transfer
+kind: fix_code
+phase: revision
+prompt: Какое значение возвращает `function save() { return; }` при вызове?
+starter: ""
+accepted:
+  - undefined
+explain: Выход без выражения даёт `undefined`.
+reinforces:
+  - L011-js-function-forms
+source: original

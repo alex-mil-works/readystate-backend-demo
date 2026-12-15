@@ -1,0 +1,19 @@
+id: p04
+kind: ordering
+phase: practice
+prompt: Упорядочьте области блока от центра к внешнему краю.
+items:
+  - id: a
+    text: content
+  - id: b
+    text: padding
+  - id: c
+    text: border
+  - id: d
+    text: margin
+answerIds:
+  - a
+  - b
+  - c
+  - d
+explain: Внутренний отступ находится между содержимым и рамкой.

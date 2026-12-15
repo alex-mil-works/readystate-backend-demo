@@ -1,0 +1,11 @@
+id: r-l033-transfer
+kind: fix_code
+phase: revision
+prompt: Каким знаком после имени отмечают необязательный параметр?
+starter: ""
+accepted:
+  - "?"
+explain: При строгой проверке внутри функции нужно учитывать `undefined`.
+reinforces:
+  - L033-ts-function-types
+source: original

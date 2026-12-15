@@ -1,0 +1,12 @@
+id: r-l078-case
+kind: fix_code
+phase: revision
+prompt: Как называется этап вычисления размеров и позиций между style и paint? Одно английское слово.
+starter: ""
+accepted:
+  - layout
+  - Layout
+explain: Геометрия нужна для последующей отрисовки.
+reinforces:
+  - L078-css-paint-cost
+source: original

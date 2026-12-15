@@ -1,0 +1,11 @@
+id: r-l042-transfer
+kind: fix_code
+phase: revision
+prompt: Какой тип состояния указать в `useState<___>([])` для массива строк? Используйте запись с квадратными скобками.
+starter: ""
+accepted:
+  - string[]
+explain: Тип элементов задаётся явно для пустого массива.
+reinforces:
+  - L042-ts-react-state-hooks
+source: original

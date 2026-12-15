@@ -1,0 +1,19 @@
+id: r-l101-transfer
+kind: multi_select
+phase: revision
+prompt: Какие меры подходят для защиты изменяющих запросов в приложении с cookie-сессиями?
+options:
+  - id: a
+    text: Проверка CSRF-токена на сервере
+    correct: true
+  - id: b
+    text: Проверка допустимого источника запроса на сервере
+    correct: true
+  - id: c
+    text: Только скрытие кнопки в JSX
+  - id: d
+    text: Только атрибут HttpOnly
+explain: Нужна защита самой операции. HttpOnly ограничивает чтение cookie из JS.
+reinforces:
+  - L101-auth-cookie-csrf
+source: original

@@ -1,0 +1,11 @@
+id: r-l038-transfer
+kind: fix_code
+phase: revision
+prompt: "Какой тип выводится для `id` у `const row = { id: 2, extra: true }`?"
+starter: ""
+accepted:
+  - number
+explain: Дополнительное поле не меняет тип ID.
+reinforces:
+  - L038-ts-structural-excess
+source: original

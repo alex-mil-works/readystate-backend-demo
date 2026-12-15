@@ -1,0 +1,20 @@
+id: p04
+kind: select_order
+phase: practice
+prompt: Соберите тест границы на Vitest. `isDue` принимает объект с полями времени. Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`const input = { now: 100, dueAt: 100 }`"
+  - id: b
+    text: "`const result = isDue(input)`"
+  - id: c
+    text: "`expect(result).toBe(true)`"
+  - id: d
+    text: "`expect(result).toBe(false)`"
+  - id: e
+    text: "`await sleep(100)`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Данные задаются явно, ожидание реального времени не требуется.

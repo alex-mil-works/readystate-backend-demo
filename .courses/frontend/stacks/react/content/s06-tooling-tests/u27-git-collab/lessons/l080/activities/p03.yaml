@@ -1,15 +1,23 @@
 id: p03
-kind: single_choice
+kind: select_order
 phase: practice
-prompt: Ветку уже смотрят двое коллег. Что безопаснее для подтягивания свежего main?
-options:
+prompt: Нужна новая ветка и коммит только исправленной формы. В начале рабочая копия чиста. Выберите 4 элемента и расставьте их по порядку.
+items:
   - id: a
-    text: merge, если не хотите переписывать уже опубликованные хеши
-    correct: true
+    text: "`git switch -c fix-form`"
   - id: b
-    text: rebase и force-push без предупреждения
+    text: Исправить форму
   - id: c
-    text: удалить .git
+    text: "`git add Form.tsx`"
   - id: d
-    text: коммит в чужой reflog
-explain: Rebase опубликованной ветки ломает тем, кто на неё опирался.
+    text: '`git commit -m "Fix form reset"`'
+  - id: e
+    text: "`git add .` до правки"
+  - id: f
+    text: "`git merge main` вместо коммита"
+answerIds:
+  - a
+  - b
+  - c
+  - d
+explain: В индекс попадает версия после правки. Коммит фиксирует подготовленный снимок.

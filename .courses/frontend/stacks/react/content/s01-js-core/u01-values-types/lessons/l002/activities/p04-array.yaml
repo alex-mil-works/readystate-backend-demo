@@ -1,0 +1,13 @@
+id: p04
+kind: single_choice
+phase: practice
+prompt: |
+  В поле пришёл массив артикулов. Почему проверка `typeof value === "object"` его не отклонит?
+options:
+  - id: object
+    text: "Массив тоже даёт строку `object`. Нужен `Array.isArray`"
+    correct: true
+  - id: array-type
+    text: "`typeof` массива равен `array`, поэтому условие просто не про этот случай"
+explain: |
+  У массива `typeof` равен `"object"`. Отличить его от обычного объекта можно через `Array.isArray`.

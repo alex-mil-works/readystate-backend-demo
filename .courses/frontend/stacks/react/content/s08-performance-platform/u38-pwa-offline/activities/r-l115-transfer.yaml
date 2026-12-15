@@ -1,0 +1,11 @@
+id: r-l115-transfer
+kind: fix_code
+phase: revision
+prompt: Сколько записей должно остаться после отмены одной транзакции, добавлявшей две записи в изначально пустую базу?
+starter: ""
+accepted:
+  - "0"
+explain: При отмене транзакции её изменения откатываются вместе.
+reinforces:
+  - L115-pwa-storage
+source: original

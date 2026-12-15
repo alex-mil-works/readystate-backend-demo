@@ -1,15 +1,8 @@
 id: p03
-kind: single_choice
+kind: fix_code
 phase: practice
-prompt: "Почему `onPress: Function` в props хуже `(id: string) => void`?"
-options:
-  - id: a
-    text: Вызывающий код не проверит аргумент
-    correct: true
-  - id: b
-    text: "`Function` уже включает id"
-  - id: c
-    text: Стрелочная форма не компилируется в TSX
-  - id: d
-    text: React принимает только `Function`
-explain: Узкий колбэк — часть публичного API компонента.
+prompt: Вставьте имя DOM-типа в `React.ChangeEvent<___>` для `textarea`.
+starter: ""
+accepted:
+  - HTMLTextAreaElement
+explain: Параметр описывает элемент, на котором зарегистрирован обработчик.

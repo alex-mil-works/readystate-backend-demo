@@ -1,0 +1,20 @@
+id: p02
+kind: select_order
+phase: practice
+prompt: Соберите список последних полученных заказов по ID в порядке первого появления ключа. Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`const byId = new Map()`"
+  - id: b
+    text: "`for (const row of rows) byId.set(row.id, row)`"
+  - id: c
+    text: "`return [...byId.values()]`"
+  - id: d
+    text: "`return [...byId.keys()]`"
+  - id: e
+    text: "`const byId = new Set(rows)`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Нужны объекты из значений. Набор объектов сравнивал бы ссылки.

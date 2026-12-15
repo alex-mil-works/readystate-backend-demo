@@ -1,15 +1,19 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Как отличить первую загрузку от ошибки, если оба раза данных ещё нет?
+prompt: Что должен защитить признак актуальности при смене A на B?
 options:
-  - id: b
-    text: Отдельным status, а не одним null
-    correct: true
   - id: a
-    text: По длине JSX
+    text: Запись данных A
+    correct: true
+  - id: b
+    text: Вывод ошибки A
+    correct: true
   - id: c
-    text: По key маршрута
+    text: Сброс общего флага загрузки из A
+    correct: true
   - id: d
-    text: "Никак: null всегда значит ошибку"
-explain: Один пустой слот склеивает три разных смысла.
+    text: Чтение константы адреса A
+  - id: e
+    text: Создание локальной переменной без записи в интерфейс
+explain: Любая запись от старого запроса способна исказить состояние B.

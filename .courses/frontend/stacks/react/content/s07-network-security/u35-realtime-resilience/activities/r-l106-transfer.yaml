@@ -1,0 +1,22 @@
+id: r-l106-transfer
+kind: multi_select
+phase: revision
+prompt: Что помогает при серверном сбое сохранения?
+options:
+  - id: a
+    text: Понятно сообщить, что сохранение не подтверждено
+    correct: true
+  - id: b
+    text: Оставить введённые данные
+    correct: true
+  - id: c
+    text: Предоставить ID обращения для поддержки
+    correct: true
+  - id: d
+    text: Очистить форму независимо от результата
+  - id: e
+    text: Показать внутренние секреты конфигурации
+explain: Сохранение контекста помогает восстановиться, а ID связывает ошибку с диагностикой.
+reinforces:
+  - L106-rt-error-recovery
+source: original

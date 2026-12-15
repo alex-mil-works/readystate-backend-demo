@@ -1,0 +1,11 @@
+id: r-l070-case
+kind: fix_code
+phase: revision
+prompt: Какое значение opacity делает кнопку полностью прозрачной, сохраняя её место? Число.
+starter: ""
+accepted:
+  - "0"
+explain: При этом кнопка может оставаться доступной для клика и фокуса.
+reinforces:
+  - L070-css-display-stacking
+source: original

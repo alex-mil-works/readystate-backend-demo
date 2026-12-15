@@ -1,0 +1,22 @@
+id: r-l121-transfer
+kind: multi_select
+phase: revision
+prompt: Что предусмотреть при оплате через браузерный API?
+options:
+  - id: a
+    text: Альтернативную форму при отсутствии поддержки
+    correct: true
+  - id: b
+    text: Проверку итогового статуса на сервере
+    correct: true
+  - id: c
+    text: Обработку отмены пользователем
+    correct: true
+  - id: d
+    text: Считать показ диалога завершённым платежом
+  - id: e
+    text: Доверять цене только из клиентского поля
+explain: Браузер помогает собрать данные. Итоговую сумму и статус подтверждает платёжный процесс на сервере.
+reinforces:
+  - L121-credentials-payments
+source: original

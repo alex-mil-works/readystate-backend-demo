@@ -1,15 +1,20 @@
 id: p03
-kind: single_choice
+kind: select_order
 phase: practice
-prompt: Нужен тип `Ok | Fail`. Чем его описать?
-options:
+prompt: Соберите объявление интерфейса с обязательным `id` и необязательной строкой `name` после него. Выберите 3 элемента и расставьте их по порядку.
+items:
   - id: a
-    text: "`type Status = Ok | Fail`"
-    correct: true
+    text: "`interface User {`"
   - id: b
-    text: Только `interface Status extends Ok, Fail`
+    text: "`id: number;`"
   - id: c
-    text: Два `interface` с одним именем
+    text: "`name?: string }`"
   - id: d
-    text: "`enum` без значений"
-explain: Union — это `type`. Слияние interface здесь не замена.
+    text: "`name: string }`"
+  - id: e
+    text: "`type User {`"
+answerIds:
+  - a
+  - b
+  - c
+explain: В интерфейсе нет знака равенства, необязательность задаёт вопросительный знак.

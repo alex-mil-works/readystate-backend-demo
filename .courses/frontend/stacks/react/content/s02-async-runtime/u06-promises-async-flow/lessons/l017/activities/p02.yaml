@@ -1,0 +1,16 @@
+id: p02
+kind: ordering
+phase: practice
+prompt: Упорядочьте записи для `log(1); Promise.resolve().then(() => log(2)); log(3)`.
+items:
+  - id: a
+    text: "`1`"
+  - id: b
+    text: "`3`"
+  - id: c
+    text: "`2`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Даже готовый промис вызывает обработчик асинхронно.
