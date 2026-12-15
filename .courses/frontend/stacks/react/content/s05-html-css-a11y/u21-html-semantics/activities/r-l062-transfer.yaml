@@ -1,0 +1,11 @@
+id: r-l062-transfer
+kind: fix_code
+phase: revision
+prompt: Какой тег обозначает блок основных ссылок навигации? Только имя.
+starter: ""
+accepted:
+  - nav
+explain: Группа навигации получает соответствующий ориентир.
+reinforces:
+  - L062-html-landmarks
+source: original

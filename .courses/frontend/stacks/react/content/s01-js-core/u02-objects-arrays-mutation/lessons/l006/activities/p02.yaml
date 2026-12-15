@@ -1,0 +1,20 @@
+id: p02
+kind: select_order
+phase: practice
+prompt: Соберите цепочку от `rows` до суммы цен активных товаров. Цены числовые, пустая сумма равна нулю. Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`.filter(row => row.active)`"
+  - id: b
+    text: "`.map(row => row.price)`"
+  - id: c
+    text: "`.reduce((sum, n) => sum + n, 0)`"
+  - id: d
+    text: "`.forEach(row => row.price)`"
+  - id: e
+    text: "`.reduce((sum, n) => sum + n)`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Признак доступен до извлечения цены. `forEach` не возвращает массив, а свёртке нужен старт для пустого списка.

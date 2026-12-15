@@ -1,0 +1,11 @@
+id: r-l008-transfer
+kind: fix_code
+phase: revision
+prompt: Что выведет `let level = 1; { let level = 2; } console.log(level)`?
+starter: ""
+accepted:
+  - "1"
+explain: Внутреннее объявление создаёт отдельную переменную.
+reinforces:
+  - L008-js-lexical-scope-tdz
+source: original

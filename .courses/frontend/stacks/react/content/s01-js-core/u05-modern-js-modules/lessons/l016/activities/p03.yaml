@@ -1,0 +1,20 @@
+id: p03
+kind: select_order
+phase: practice
+prompt: Соберите тело конструктора производного класса. Базовый конструктор задаёт `this.id`, метод `restore` заполняет уже созданный массив. Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`super(id)`"
+  - id: b
+    text: "`this.items = []`"
+  - id: c
+    text: "`this.restore(this.id)`"
+  - id: d
+    text: "`super.restore = []`"
+  - id: e
+    text: "`return null`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Доступ к `this` требует завершения `super`. Восстановление зависит от готового массива.

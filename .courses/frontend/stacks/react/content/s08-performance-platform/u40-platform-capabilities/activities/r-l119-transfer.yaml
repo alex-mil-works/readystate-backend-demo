@@ -1,0 +1,11 @@
+id: r-l119-transfer
+kind: fix_code
+phase: revision
+prompt: Какое свойство `template` содержит его фрагмент для клонирования?
+starter: ""
+accepted:
+  - content
+explain: Клонируйте фрагмент для каждого отдельного экземпляра.
+reinforces:
+  - L119-web-components
+source: original

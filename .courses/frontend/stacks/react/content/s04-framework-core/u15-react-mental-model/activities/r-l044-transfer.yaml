@@ -1,0 +1,22 @@
+id: r-l044-transfer
+kind: multi_select
+phase: revision
+prompt: Что допустимо вернуть из компонента React?
+options:
+  - id: a
+    text: "`null`"
+    correct: true
+  - id: b
+    text: Строку
+    correct: true
+  - id: c
+    text: Массив элементов с ключами
+    correct: true
+  - id: d
+    text: "Обычный объект `{ amount: 3 }` для автоматического вывода полей"
+  - id: e
+    text: Саму функцию-обработчик
+explain: React умеет отображать узлы, числа и текст. Объекты данных нужно преобразовать в содержимое.
+reinforces:
+  - L044-react-elements-jsx
+source: original

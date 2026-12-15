@@ -1,0 +1,19 @@
+id: r-l006-transfer
+kind: multi_select
+phase: revision
+prompt: Какие вызовы для `const ids = [2, 3]` вернут число 2? Оценивайте каждый на новом массиве.
+options:
+  - id: a
+    text: "`ids.find(n => n % 2 === 0)`"
+    correct: true
+  - id: b
+    text: "`ids.map(n => n * 2).length`"
+    correct: true
+  - id: c
+    text: "`ids.indexOf(2)`"
+  - id: d
+    text: "`ids.push(2)`"
+explain: "`find` вернёт элемент, `indexOf` — индекс 0, `push` — новую длину 3. Вызовы рассматриваются независимо."
+reinforces:
+  - L006-js-arrays-iteration
+source: original

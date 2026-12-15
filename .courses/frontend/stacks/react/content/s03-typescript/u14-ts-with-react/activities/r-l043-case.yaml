@@ -1,0 +1,11 @@
+id: r-l043-case
+kind: fix_code
+phase: revision
+prompt: "Какое слово нужно в `<T ___ { id: number }>`, чтобы строка таблицы гарантированно имела числовой ID?"
+starter: ""
+accepted:
+  - extends
+explain: Ограничение оставляет дополнительные поля.
+reinforces:
+  - L043-ts-react-generic-components
+source: original

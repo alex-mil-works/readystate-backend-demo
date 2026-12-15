@@ -1,0 +1,11 @@
+id: r-l046-case
+kind: fix_code
+phase: revision
+prompt: Как называется JSX-пропс для передачи ссылки `inputRef` в поле?
+starter: ""
+accepted:
+  - ref
+explain: React присвоит DOM-узел полю `current`.
+reinforces:
+  - L046-react-declarative-ui
+source: original

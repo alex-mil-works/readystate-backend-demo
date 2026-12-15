@@ -1,0 +1,17 @@
+id: p04
+kind: multi_select
+phase: practice
+prompt: Массив rows содержит несколько строк. В каких циклах отложенные обработчики прочитают разные индексы, если массив не менялся?
+options:
+  - id: let
+    text: "`for (let i = 0; i < rows.length; i++) { rows[i].onclick = () => save(rows[i]); }`"
+    correct: true
+  - id: block
+    text: "`for (var i = 0; i < rows.length; i++) { const index = i; rows[i].onclick = () => save(rows[index]); }`"
+    correct: true
+  - id: var
+    text: "`for (var i = 0; i < rows.length; i++) { rows[i].onclick = () => save(rows[i]); }`"
+  - id: outer
+    text: "`var i; for (i = 0; i < rows.length; i++) { rows[i].onclick = () => save(rows[i]); }`"
+explain: |
+  `let` в заголовке `for` и `const` внутри итерации создают отдельную переменную на проход. Обычный `var`, в том числе объявленный снаружи, остаётся одной переменной.

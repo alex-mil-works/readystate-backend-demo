@@ -1,0 +1,8 @@
+id: p04
+kind: fix_code
+phase: practice
+prompt: Дополните `icon.___('button')` для поиска ближайшей кнопки вверх по дереву.
+starter: ""
+accepted:
+  - closest
+explain: Поиск начинается с самого элемента.

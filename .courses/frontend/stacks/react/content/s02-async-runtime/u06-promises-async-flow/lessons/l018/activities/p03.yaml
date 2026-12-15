@@ -1,0 +1,8 @@
+id: p03
+kind: fix_code
+phase: practice
+prompt: Какое слово вставить в `try { return ___ load() } catch (e) { report(e) }`, чтобы поймать асинхронное отклонение внутри этой функции `async`?
+starter: ""
+accepted:
+  - await
+explain: Без ожидания отклонение произойдёт уже за пределами этого `try`.

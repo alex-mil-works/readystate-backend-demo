@@ -1,0 +1,11 @@
+id: r-l071-transfer
+kind: fix_code
+phase: revision
+prompt: Какое значение `flex-wrap` включает обычный перенос на новые строки?
+starter: ""
+accepted:
+  - wrap
+explain: Начальное значение nowrap сохраняет одну линию.
+reinforces:
+  - L071-css-flexbox
+source: original

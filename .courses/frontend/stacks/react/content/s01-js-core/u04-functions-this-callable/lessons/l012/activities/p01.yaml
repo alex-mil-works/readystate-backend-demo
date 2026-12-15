@@ -1,0 +1,19 @@
+id: p01
+kind: multi_select
+phase: practice
+prompt: Какие выражения вызывают обычный метод `api.save` с `this === api`?
+options:
+  - id: a
+    text: "`api.save()`"
+    correct: true
+  - id: b
+    text: "`api.save.call(api)`"
+    correct: true
+  - id: c
+    text: "`api.save.bind(api)()`"
+    correct: true
+  - id: d
+    text: "`(0, api.save)()`"
+  - id: e
+    text: "`api.save.call(null)`"
+explain: Получателя задают вызов через объект, явный `call` или привязка. Оператор запятая оставляет только значение функции.

@@ -1,0 +1,12 @@
+id: r-l052-transfer
+kind: fix_code
+phase: revision
+prompt: Вызов `useDraft` должен идти до или после условного раннего возврата? Одно слово.
+starter: ""
+accepted:
+  - до
+  - До
+explain: Иначе порядок вызовов изменится при смене условия.
+reinforces:
+  - L052-react-custom-hooks
+source: original

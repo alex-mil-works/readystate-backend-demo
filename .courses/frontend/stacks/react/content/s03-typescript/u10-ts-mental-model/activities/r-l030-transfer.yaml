@@ -1,0 +1,11 @@
+id: r-l030-transfer
+kind: fix_code
+phase: revision
+prompt: "Какой тип выведен для поля `enabled` у `const cfg = { enabled: true } as const`?"
+starter: ""
+accepted:
+  - "true"
+explain: Здесь сохранён конкретный литерал.
+reinforces:
+  - L030-ts-inference-annotations
+source: original

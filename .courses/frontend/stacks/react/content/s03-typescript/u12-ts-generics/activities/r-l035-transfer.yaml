@@ -1,0 +1,11 @@
+id: r-l035-transfer
+kind: fix_code
+phase: revision
+prompt: "Для `identity<T>(x: T): T` вызов `identity<number>(3)` имеет какой тип?"
+starter: ""
+accepted:
+  - number
+explain: Тип подставлен явно.
+reinforces:
+  - L035-ts-generics-constraints
+source: original

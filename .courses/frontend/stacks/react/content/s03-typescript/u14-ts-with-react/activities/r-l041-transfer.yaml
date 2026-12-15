@@ -1,0 +1,11 @@
+id: r-l041-transfer
+kind: fix_code
+phase: revision
+prompt: "Какой тип вставить в `children: React.___` для произвольного отображаемого содержимого, включая строки?"
+starter: ""
+accepted:
+  - ReactNode
+explain: ReactElement не охватывает текст.
+reinforces:
+  - L041-ts-react-props
+source: original

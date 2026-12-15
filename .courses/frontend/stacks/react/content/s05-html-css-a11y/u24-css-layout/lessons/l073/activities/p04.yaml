@@ -1,0 +1,20 @@
+id: p04
+kind: select_order
+phase: practice
+prompt: Соберите медиазапрос для двух колонок от 48rem включительно. Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`@media (min-width: 48rem) {`"
+  - id: b
+    text: "`.cards { display: grid;`"
+  - id: c
+    text: "`grid-template-columns: 1fr 1fr; } }`"
+  - id: d
+    text: "`@media (max-width: 48rem) {`"
+  - id: e
+    text: "`grid-template-columns: 1fr; } }`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Условие min-width включает нижнюю границу.

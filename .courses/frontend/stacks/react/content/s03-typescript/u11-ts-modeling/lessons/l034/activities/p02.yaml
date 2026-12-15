@@ -1,15 +1,16 @@
 id: p02
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: "Тип `WithId & WithName` означает:"
+prompt: Пусть `id` имеет тип число или `null`. Какие проверки исключают `null` и сохраняют 0?
 options:
   - id: a
-    text: Значение должно иметь и id, и name
+    text: "`id !== null`"
     correct: true
   - id: b
-    text: Достаточно одного из полей
+    text: "`typeof id === 'number'`"
+    correct: true
   - id: c
-    text: Поля взаимоисключающие
+    text: "`Boolean(id)`"
   - id: d
-    text: Это alias для `any`
-explain: Intersection требует обе формы одновременно.
+    text: "`!!id`"
+explain: У нуля ложное логическое значение, но числовой тип.

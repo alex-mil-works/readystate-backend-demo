@@ -1,0 +1,11 @@
+id: r-l015-transfer
+kind: fix_code
+phase: revision
+prompt: Вставьте свойство `Symbol` в `obj[Symbol.___]()`, которым `for...of` получает синхронный итератор.
+starter: ""
+accepted:
+  - iterator
+explain: Метод по ключу `Symbol.iterator` возвращает итератор.
+reinforces:
+  - L015-js-map-set-symbol
+source: original

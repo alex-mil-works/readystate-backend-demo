@@ -1,0 +1,19 @@
+id: r-l055-transfer
+kind: multi_select
+phase: revision
+prompt: Что требует общего владельца состояния выбора?
+options:
+  - id: a
+    text: Список подсвечивает выбранный ID
+    correct: true
+  - id: b
+    text: Панель рядом показывает детали того же выбора
+    correct: true
+  - id: c
+    text: Кнопка справки хранит локальный фокус
+  - id: d
+    text: Тултип показывает своё наведение
+explain: Согласованный выбор связывает список и детали. Остальные состояния от него не зависят.
+reinforces:
+  - L055-react-composition
+source: original

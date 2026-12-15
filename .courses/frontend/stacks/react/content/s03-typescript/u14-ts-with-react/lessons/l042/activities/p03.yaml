@@ -1,16 +1,18 @@
 id: p03
-kind: single_choice
+kind: select_order
 phase: practice
-prompt: Хук переключателя возвращает флаг и функцию. Какой тип возврата яснее
-  для двух позиций?
-options:
+prompt: Соберите обработчик фокуса, который безопасен до подключения поля. Выберите 3 элемента и расставьте их по порядку.
+items:
   - id: a
-    text: "`[boolean, () => void]`"
-    correct: true
+    text: "`function focus() {`"
   - id: b
-    text: "`any[]`"
+    text: "`const node = inputRef.current`"
   - id: c
-    text: "`React.ReactNode`"
+    text: "`node?.focus() }`"
   - id: d
-    text: "`void`"
-explain: Кортеж фиксирует порядок. Имена нужны, когда возврат разрастается в объект.
+    text: "`node!.focus() }`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Необязательная цепочка пропускает вызов при отсутствии узла.

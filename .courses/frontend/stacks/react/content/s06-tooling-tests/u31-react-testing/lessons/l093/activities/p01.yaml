@@ -1,15 +1,16 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Как найти кнопку «Сохранить» в тесте?
+prompt: Как искать кнопку с доступным именем «Отправить» без зависимости от CSS?
 options:
   - id: a
-    text: По классу .btn-primary
+    text: "`screen.getByRole('button', { name: 'Отправить' })` для существующей кнопки"
+    correct: true
   - id: b
-    text: По роли button и доступному имени
+    text: "`await screen.findByRole('button', { name: 'Отправить' })` при ожидании"
     correct: true
   - id: c
-    text: По числу вызовов useState
+    text: "`document.querySelector('.btn')`"
   - id: d
-    text: По порядку div в разметке
-explain: Имя и роль переживут смену CSS.
+    text: "`screen.getByRole('Отправить')`"
+explain: Роль определяет вид элемента. Имя передаётся отдельным параметром.

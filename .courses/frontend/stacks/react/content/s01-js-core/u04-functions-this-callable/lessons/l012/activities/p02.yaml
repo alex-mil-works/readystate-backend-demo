@@ -1,0 +1,16 @@
+id: p02
+kind: ordering
+phase: practice
+prompt: В модуле выполняют `const save = api.save; save()`, метод читает `this.url`. Восстановите сбой.
+items:
+  - id: a
+    text: Из объекта извлекают функцию
+  - id: b
+    text: При отдельном вызове `this` равен `undefined`
+  - id: c
+    text: Чтение `url` вызывает `TypeError`
+answerIds:
+  - a
+  - b
+  - c
+explain: Ссылка на функцию не хранит объект слева от точки.

@@ -1,0 +1,11 @@
+id: r-l032-transfer
+kind: fix_code
+phase: revision
+prompt: Какое ключевое слово начинает псевдоним `___ UserId = string`?
+starter: ""
+accepted:
+  - type
+explain: Интерфейс не служит псевдонимом для строки.
+reinforces:
+  - L032-ts-object-types
+source: original

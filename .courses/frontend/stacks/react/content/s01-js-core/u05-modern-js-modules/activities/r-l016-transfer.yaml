@@ -1,0 +1,11 @@
+id: r-l016-transfer
+kind: fix_code
+phase: revision
+prompt: Какое ключевое слово пропущено в `export ___ class Cart {}`, если импорт записан как `import Basket from './cart.js'` и других экспортов нет?
+starter: ""
+accepted:
+  - default
+explain: Импорт по умолчанию позволяет выбрать локальное имя.
+reinforces:
+  - L016-js-classes-modules
+source: original

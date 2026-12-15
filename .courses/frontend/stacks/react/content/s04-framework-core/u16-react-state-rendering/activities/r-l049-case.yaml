@@ -1,0 +1,11 @@
+id: r-l049-case
+kind: fix_code
+phase: revision
+prompt: В массиве 5 разных строк. Создали новый массив, скопировав только одну изменённую строку. Сколько строк сохранили ссылки?
+starter: ""
+accepted:
+  - "4"
+explain: Ссылки на неизменённые элементы можно использовать повторно.
+reinforces:
+  - L049-react-immutable-derived
+source: original

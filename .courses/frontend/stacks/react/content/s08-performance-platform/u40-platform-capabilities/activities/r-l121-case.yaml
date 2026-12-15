@@ -1,0 +1,11 @@
+id: r-l121-case
+kind: fix_code
+phase: revision
+prompt: Какой метод `navigator.credentials` используют для регистрации нового ключа?
+starter: ""
+accepted:
+  - create
+explain: Регистрация и последующая аутентификация различаются.
+reinforces:
+  - L121-credentials-payments
+source: original

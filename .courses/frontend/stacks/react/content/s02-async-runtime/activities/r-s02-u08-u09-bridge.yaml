@@ -1,24 +1,34 @@
 id: r-s02-u08-u09-bridge
-kind: single_choice
+kind: select_order
 phase: revision
-tags: [history, fetch, abort]
-reinforces: ['L025-js-history-navigation', 'L026-js-fetch-abort']
-source: original
-prompt: |
-  Роутер сменил экран через History API, а `fetch` прошлого экрана ещё не закончился. Что сделать с запросом?
-options:
+prompt: При переходе по ссылке B соберите обработку, которая остановит ещё активный fetch страницы A перед началом нового запроса. Выберите 4 элемента и расставьте их по порядку.
+items:
   - id: a
-    text: '`abort()` его signal, иначе поздний ответ запишет состояние уже другого экрана'
-    correct: true
+    text: "`controllerA.abort()`"
   - id: b
-    text: Ничего — `pushState` отменяет все `fetch` документа
+    text: "`const res = await fetch(urlB)`"
   - id: c
-    text: Дождаться ответа — `popstate` сам отбросит чужой JSON
+    text: "`if (!res.ok) throw Error()`"
   - id: d
-    text: Положить промис в `history.state`, браузер его отменит
-explain: |
-  Смена URL не рвёт сеть. Отмена — явный `AbortController`, не побочный эффект истории.
+    text: "`show(await res.json())`"
+  - id: e
+    text: "`history.pushState({}, '', urlB)` вместо отмены"
+  - id: f
+    text: "`show(await oldRequest)`"
+answerIds:
+  - a
+  - b
+  - c
+  - d
+explain: Изменение URL не отменяет сетевую операцию. Здесь ответ B проверяют до чтения JSON.
 hints:
-  - title: U08 → U09
-    markdown: |
-      `pushState` не шлёт `popstate` и не трогает сеть. Уход с экрана и скрытие вкладки — разные поводы, но запрос гасит signal.
+  - title: Подсказка
+    markdown: За отмену отвечает контроллер, сигнал которого передан запросу A.
+tags:
+  - history
+  - fetch
+  - abort
+reinforces:
+  - L025-js-history-navigation
+  - L026-js-fetch-abort
+source: original

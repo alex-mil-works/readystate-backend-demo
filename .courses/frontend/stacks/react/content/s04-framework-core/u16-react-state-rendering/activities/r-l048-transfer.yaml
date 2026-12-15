@@ -1,0 +1,22 @@
+id: r-l048-transfer
+kind: multi_select
+phase: revision
+prompt: Когда прежнее локальное состояние редактора будет утрачено?
+options:
+  - id: a
+    text: Ключ изменился
+    correct: true
+  - id: b
+    text: Вместо редактора на его место смонтирован компонент другого типа
+    correct: true
+  - id: c
+    text: Редактор удалён из дерева и позже смонтирован заново
+    correct: true
+  - id: d
+    text: Изменился обычный пропс `title`
+  - id: e
+    text: Родитель повторно отрендерился без смены позиции и типа
+explain: Тип и положение в дереве с учётом ключа задают идентичность.
+reinforces:
+  - L048-react-keys-identity
+source: original

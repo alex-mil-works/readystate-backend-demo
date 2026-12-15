@@ -1,0 +1,11 @@
+id: r-l057-transfer
+kind: fix_code
+phase: revision
+prompt: Какой специальный атрибут позволяет сбросить всё состояние формы при смене ID заказа без эффекта?
+starter: ""
+accepted:
+  - key
+explain: Новый ключ меняет идентичность поддерева.
+reinforces:
+  - L057-react-effect-pitfalls
+source: original

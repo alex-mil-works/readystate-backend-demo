@@ -1,0 +1,20 @@
+id: p04
+kind: select_order
+phase: practice
+prompt: Восстановите ход выполнения `{ const read = () => tax; read(); let tax = 7 }`. Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: Создаётся функция `read`
+  - id: b
+    text: Вызов пытается прочитать локальную `tax`
+  - id: c
+    text: Возникает `ReferenceError`
+  - id: d
+    text: "`tax` получает 7"
+  - id: e
+    text: Возвращается `undefined`
+answerIds:
+  - a
+  - b
+  - c
+explain: Необработанное исключение прерывает выполнение блока до присваивания.

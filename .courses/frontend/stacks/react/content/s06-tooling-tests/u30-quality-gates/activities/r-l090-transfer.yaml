@@ -1,0 +1,22 @@
+id: r-l090-transfer
+kind: multi_select
+phase: revision
+prompt: Что поможет воспроизвести сбой CI локально?
+options:
+  - id: a
+    text: Точный SHA коммита
+    correct: true
+  - id: b
+    text: Версия Node и менеджера пакетов
+    correct: true
+  - id: c
+    text: Команда упавшего шага
+    correct: true
+  - id: d
+    text: Только название ветки
+  - id: e
+    text: Только время запуска
+explain: Нужны те же исходники, окружение и конкретная проверка.
+reinforces:
+  - L090-qa-check-loop
+source: original

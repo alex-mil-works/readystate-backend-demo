@@ -1,0 +1,9 @@
+id: p04
+kind: fix_code
+phase: practice
+prompt: Как называется вкладка Chrome DevTools с временной шкалой задач и кадров? Английское имя.
+starter: ""
+accepted:
+  - Performance
+  - performance
+explain: Она помогает разложить задержку на отдельные этапы.

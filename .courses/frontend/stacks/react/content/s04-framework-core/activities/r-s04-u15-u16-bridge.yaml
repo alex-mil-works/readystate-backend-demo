@@ -1,23 +1,22 @@
 id: r-s04-u15-u16-bridge
-kind: single_choice
+kind: ordering
 phase: revision
-prompt: Кнопка должна показывать число кликов. Где ошибка, если текст меняют
-  через textContent, а рядом ещё есть useState?
-options:
+prompt: Упорядочьте отображение счётчика после клика без ручной записи в DOM.
+items:
   - id: a
-    text: "Два источника: следующий рендер затрёт ручной DOM снимком state"
-    correct: true
+    text: Обработчик вызывает `setCount(n => n + 1)`
   - id: b
-    text: useState не переживает клик
+    text: Новый рендер вычисляет JSX с новым числом
   - id: c
-    text: textContent и есть декларативный UI
-  - id: d
-    text: Нужен key на кнопке
-explain: Описание от state побеждает. Императивная правка того же текста лишняя.
+    text: React обновляет текст в DOM
+answerIds:
+  - a
+  - b
+  - c
+explain: Ручная запись создала бы второй источник значения, о котором React не знает.
 hints:
-  - title: U15 → U16
-    markdown: Рендер возвращает описание. setState планирует следующий снимок, а не
-      правит текущий DOM руками.
+  - title: Подсказка
+    markdown: Рендер вычисляет результат, а commit применяет изменения.
 tags:
   - react
 reinforces:

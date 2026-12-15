@@ -1,0 +1,12 @@
+id: r-l022-transfer
+kind: fix_code
+phase: revision
+prompt: У Worker есть прямой доступ к `document` страницы? Введите `да` или `нет`.
+starter: ""
+accepted:
+  - нет
+  - Нет
+explain: Элементы обновляет основной поток после получения результата.
+reinforces:
+  - L022-js-long-tasks-raf
+source: original

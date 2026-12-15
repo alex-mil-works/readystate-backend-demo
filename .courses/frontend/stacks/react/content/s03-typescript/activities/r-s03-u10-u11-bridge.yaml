@@ -1,23 +1,22 @@
 id: r-s03-u10-u11-bridge
-kind: single_choice
+kind: multi_select
 phase: revision
-prompt: Функция принимает `string | number` и сразу вызывает `trim`. Что не так
-  на стыке «границы» и «сужения»?
+prompt: "Для функции с аргументом `id: string | number` что позволит безопасно вызвать `trim`?"
 options:
   - id: a
-    text: Метод строки недоступен, пока вариант number не отсеян
+    text: Проверить `typeof id === 'string'` и вызвать в этой ветке
     correct: true
   - id: b
-    text: Union в runtime сам выбирает trim
+    text: Сначала получить строку через `String(id)`
+    correct: true
   - id: c
-    text: "`unknown` здесь уже сужен"
+    text: Использовать `id as string` без проверки
   - id: d
-    text: Достаточно `as string` как валидации
-explain: Сначала narrowing, потом метод одной стороны union.
+    text: Поставить `id!`
+explain: Сужение проверяет реальный тип. Явное преобразование создаёт строку. Утверждение типа не меняет число.
 hints:
-  - title: U10 → U11
-    markdown: Тип на границе честный, только если внутри его сужают, а не замазывают
-      `as`.
+  - title: Подсказка
+    markdown: Нужно решить, допустимо ли по смыслу превращать число в строку.
 tags:
   - typescript
 reinforces:

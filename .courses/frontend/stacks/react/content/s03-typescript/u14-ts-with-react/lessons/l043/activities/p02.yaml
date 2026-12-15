@@ -1,15 +1,16 @@
 id: p02
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: "Компонент не вывел `T`. Что сделать вместо `items: any[]`?"
+prompt: Что допустимо для неизвестного `T` без ограничений в компоненте списка?
 options:
   - id: a
-    text: Передать явный аргумент типа или сузить constraint
+    text: "Передать элемент в `renderItem(item: T)`"
     correct: true
   - id: b
-    text: Поставить `any` на getKey
+    text: "Получить длину массива `items: T[]`"
+    correct: true
   - id: c
-    text: Убрать generic и вернуть `ReactNode` из items
+    text: Читать `item.id`
   - id: d
-    text: Обернуть в `React.FC`
-explain: "`any` рвёт связь массива и колбэка — ради этого generic и заводили."
+    text: Вызывать `item.toUpperCase()`
+explain: Тип массива известен, структура самого элемента пока нет.

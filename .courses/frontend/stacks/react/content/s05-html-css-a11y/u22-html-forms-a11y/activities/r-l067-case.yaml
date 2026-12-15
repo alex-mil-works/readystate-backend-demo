@@ -1,0 +1,11 @@
+id: r-l067-case
+kind: fix_code
+phase: revision
+prompt: Какой атрибут ARIA связывает кнопку с ID управляемого блока?
+starter: ""
+accepted:
+  - aria-controls
+explain: Это ссылка на целевой узел, а не команда открыть его.
+reinforces:
+  - L067-html-aria-when
+source: original

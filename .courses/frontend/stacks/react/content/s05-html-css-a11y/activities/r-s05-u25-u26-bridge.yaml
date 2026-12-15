@@ -1,22 +1,26 @@
 id: r-s05-u25-u26-bridge
-kind: single_choice
+kind: select_order
 phase: revision
-prompt: Кнопка дизайн-системы анимирует width и игнорирует reduced motion. Что
-  поправить в её контракте?
-options:
+prompt: Соберите вариант для уменьшения движения в кнопке, у которой обычный CSS-переход меняет ширину. Выберите 3 элемента и расставьте их по порядку.
+items:
   - id: a
-    text: Двигать transform или opacity и выключать декор при reduce
-    correct: true
+    text: "`@media (prefers-reduced-motion: reduce) {`"
   - id: b
-    text: Покрасить внутренний span снаружи и оставить width
+    text: "`.button {`"
   - id: c
-    text: Запретить токены
+    text: "`transition: none; } }`"
   - id: d
-    text: Сделать её div
-explain: Публичный компонент сам соблюдает дешёвое движение и системную настройку.
+    text: "`.button:hover { display: none; }`"
+  - id: e
+    text: "`transition: width 2s; } }`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Состояние остаётся видимым без перехода. Для обычного режима отдельно проверьте стоимость изменения ширины.
 hints:
-  - title: U25 → U26
-    markdown: Вариант кнопки — её API. Анимация не через layout и не единственный сигнал.
+  - title: Подсказка
+    markdown: Исправление не должно делать кнопку недоступной.
 tags:
   - html
   - css

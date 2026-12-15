@@ -1,16 +1,8 @@
 id: p03
-kind: single_choice
+kind: fix_code
 phase: practice
-prompt: Иконка должна стоять в строке текста, но с заданным размером 1rem. Какой
-  display ближе?
-options:
-  - id: a
-    text: inline-block или flex у строки
-    correct: true
-  - id: b
-    text: block, чтобы остаться в строке
-  - id: c
-    text: none
-  - id: d
-    text: только visibility
-explain: inline игнорирует width. inline-block принимает размер и сидит в строке.
+prompt: Какое значение `display` убирает элемент и его место из обычной раскладки?
+starter: ""
+accepted:
+  - none
+explain: Нулевая прозрачность сохраняет размеры.

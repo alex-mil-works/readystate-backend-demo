@@ -1,15 +1,16 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: "Макет: фиксированное меню и резиновый контент. Чем описать страницу?"
+prompt: Какие записи задают ровно две явные колонки?
 options:
   - id: a
-    text: "grid-template-columns: 240px 1fr"
+    text: "`1fr 2fr`"
     correct: true
   - id: b
-    text: один flex без переноса на всю страницу и надежда на float
+    text: "`repeat(2, minmax(0, 1fr))`"
+    correct: true
   - id: c
-    text: table для раскладки
+    text: "`repeat(3, 1fr)`"
   - id: d
-    text: только inline
-explain: Две колонки разного закона ширины — дорожки grid.
+    text: "`1fr`"
+explain: Каждый повтор создаёт указанное число дорожек. Запись внутри minmax задаёт одну.

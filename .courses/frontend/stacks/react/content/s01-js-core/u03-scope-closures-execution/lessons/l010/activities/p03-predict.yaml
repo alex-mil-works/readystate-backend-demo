@@ -1,0 +1,22 @@
+id: p03
+kind: predict_output
+phase: practice
+code: |
+  const saved = [];
+  for (let i = 0; i < 2; i++) {
+    saved.push(() => i);
+  }
+  console.log(saved[0](), saved[1]());
+question: Что напечатает `console.log`?
+choices:
+  - id: zero-one
+    text: "`0 1`"
+    correct: true
+  - id: two-two
+    text: "`2 2`"
+  - id: one-one
+    text: "`1 1`"
+  - id: zero-zero
+    text: "`0 0`"
+explain: |
+  `let` в `for` создаёт переменную на итерацию. Первый обработчик читает 0, второй — 1.

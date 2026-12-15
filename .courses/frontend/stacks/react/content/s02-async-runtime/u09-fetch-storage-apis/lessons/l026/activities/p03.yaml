@@ -1,0 +1,20 @@
+id: p03
+kind: select_order
+phase: practice
+prompt: Соберите получение JSON при успешном HTTP 200 и выбрасывание ошибки при 500. Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`const res = await fetch(url)`"
+  - id: b
+    text: "`if (!res.ok) throw new Error(String(res.status))`"
+  - id: c
+    text: "`return await res.json()`"
+  - id: d
+    text: "`return res.body`"
+  - id: e
+    text: "`if (res.ok) throw new Error()`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Сначала проверяется статус. Тело ошибки может оказаться HTML.

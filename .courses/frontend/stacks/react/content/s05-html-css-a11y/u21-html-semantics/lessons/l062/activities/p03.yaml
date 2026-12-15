@@ -1,15 +1,18 @@
 id: p03
-kind: single_choice
+kind: select_order
 phase: practice
-prompt: На странице два меню. Как их различить?
-options:
+prompt: Расположите заголовки от общего к частному без пропуска уровней, начиная с h1. Выберите 3 элемента и расставьте их по порядку.
+items:
   - id: a
-    text: Два `nav` с разными aria-label
-    correct: true
+    text: "`<h1>Магазин</h1>`"
   - id: b
-    text: Оба без подписи, скринридер сам поймёт
+    text: "`<h2>Каталог</h2>`"
   - id: c
-    text: Второе меню сделать div
+    text: "`<h3>Посуда</h3>`"
   - id: d
-    text: Поставить два main
-explain: Одинаковые landmarks без имени сливаются в один список.
+    text: "`<h4>Посуда</h4>`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Уровень определяется глубиной вложенности темы.

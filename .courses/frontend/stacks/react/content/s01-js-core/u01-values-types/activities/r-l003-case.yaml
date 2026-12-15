@@ -1,0 +1,22 @@
+id: r-l003-case
+kind: multi_select
+phase: revision
+prompt: Для каких значений `x` выражение `x ?? 5` вернёт именно число 5?
+options:
+  - id: a
+    text: "`null`"
+    correct: true
+  - id: b
+    text: "`undefined`"
+    correct: true
+  - id: c
+    text: "`5`"
+    correct: true
+  - id: d
+    text: "`false`"
+  - id: e
+    text: '`"5"`'
+explain: При пустом значении берётся правая часть. Число 5 слева тоже даёт 5, а строка сохраняет свой тип.
+reinforces:
+  - L003-js-equality-and-defaults
+source: original

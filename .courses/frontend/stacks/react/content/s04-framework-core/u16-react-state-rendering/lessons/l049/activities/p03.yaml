@@ -1,16 +1,20 @@
 id: p03
-kind: single_choice
+kind: select_order
 phase: practice
-prompt: Как заменить имя урока в массиве, не мутируя старый массив?
-options:
+prompt: Соберите чистую функцию обновления города через промежуточный объект `address`. Выберите 3 элемента и расставьте их по порядку.
+items:
   - id: a
-    text: "`lessons.find` и присвоить поле"
+    text: "`function move(user, city) {`"
   - id: b
-    text: "`lessons.map`, и для нужного id вернуть новый объект"
-    correct: true
+    text: "`const address = { ...user.address, city }`"
   - id: c
-    text: "`lessons.push` копии"
+    text: "`return { ...user, address } }`"
   - id: d
-    text: Поменять key и оставить тот же массив
-explain: map возвращает новый массив. Вложенный объект урока тоже новый,
-  остальные можно переиспользовать.
+    text: "`user.address.city = city`"
+  - id: e
+    text: "`return user }`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Нужны копии обоих объектов. Запись в существующий адрес меняет старый снимок.

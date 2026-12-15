@@ -1,0 +1,11 @@
+id: r-l011-case
+kind: fix_code
+phase: revision
+prompt: Что вернёт `((n = 4) => n)(null)`?
+starter: ""
+accepted:
+  - "null"
+explain: Явный `null` не включает подстановку.
+reinforces:
+  - L011-js-function-forms
+source: original

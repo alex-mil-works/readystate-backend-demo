@@ -1,0 +1,11 @@
+id: r-l045-transfer
+kind: fix_code
+phase: revision
+prompt: Сколько независимых источников выбранной валюты нужно для двух синхронных полей без черновика?
+starter: ""
+accepted:
+  - "1"
+explain: Оба поля могут читать одно состояние общего предка.
+reinforces:
+  - L045-react-props-flow
+source: original

@@ -1,0 +1,11 @@
+id: r-l035-case
+kind: fix_code
+phase: revision
+prompt: Чему равен первый элемент пустого массива при чтении по индексу 0 в JavaScript?
+starter: ""
+accepted:
+  - undefined
+explain: Сигнатура обязана учитывать этот случай, если массив может быть пуст.
+reinforces:
+  - L035-ts-generics-constraints
+source: original

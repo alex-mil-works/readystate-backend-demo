@@ -1,0 +1,16 @@
+id: p03
+kind: ordering
+phase: practice
+prompt: Вызваны `allSettled([a,b])` и обработчик результата. Сначала успешно завершается B, затем падает A. Расставьте события.
+items:
+  - id: a
+    text: Готов ответ B
+  - id: b
+    text: Отклонён A
+  - id: c
+    text: Обработчик получает статусы rejected и fulfilled
+answerIds:
+  - a
+  - b
+  - c
+explain: Метод ждёт обоих и сохраняет входной порядок.

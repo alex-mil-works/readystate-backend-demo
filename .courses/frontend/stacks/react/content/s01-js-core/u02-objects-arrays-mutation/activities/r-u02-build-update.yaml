@@ -1,0 +1,24 @@
+id: r-u02-build-update
+kind: select_order
+phase: revision
+reinforces:
+  - L007-js-mutation-copies
+source: original
+prompt: Соберите три строки функции, возвращающей копию заказа `order` с `qty` равным 2. Сохраните остальные поля и не изменяйте исходный объект.
+items:
+  - id: copy
+    text: "`const next = { ...order }`"
+  - id: qty
+    text: "`next.qty = 2`"
+  - id: ret
+    text: "`return next`"
+  - id: mutate
+    text: "`order.qty = 2`"
+  - id: back
+    text: "`return order`"
+answerIds:
+  - copy
+  - qty
+  - ret
+explain: |
+  Новый объект получает новое количество и уходит наружу. Запись в `order` и возврат `order` оставляют прежнюю ссылку.

@@ -1,0 +1,22 @@
+id: r-l112-transfer
+kind: multi_select
+phase: revision
+prompt: Что нужно проверить на прототипе нового режима рендеринга?
+options:
+  - id: a
+    text: Прямой вход по вложенной ссылке
+    correct: true
+  - id: b
+    text: Первый HTML без выполнения JS
+    correct: true
+  - id: c
+    text: Повторный переход внутри приложения
+    correct: true
+  - id: d
+    text: Только наличие файла конфигурации
+  - id: e
+    text: Только запуск пустого шаблона
+explain: Начальная загрузка и клиентский переход могут идти разными путями.
+reinforces:
+  - L112-render-meta-react
+source: original

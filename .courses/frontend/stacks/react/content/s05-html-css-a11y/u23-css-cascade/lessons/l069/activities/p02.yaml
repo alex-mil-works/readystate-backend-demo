@@ -1,15 +1,19 @@
 id: p02
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Зачем почти всем ставить border-box?
+prompt: Что входит в заданную ширину при `border-box`?
 options:
   - id: a
-    text: Процент и пиксели ширины уже включают padding и border
+    text: Содержимое
     correct: true
   - id: b
-    text: Так отключается каскад
+    text: Внутренние отступы
+    correct: true
   - id: c
-    text: Margin начинает входить в width
+    text: Рамка
+    correct: true
   - id: d
-    text: Overflow становится hidden
-explain: Иначе два блока по 50% с паддингом не встают в ряд.
+    text: Внешние отступы
+  - id: e
+    text: Тень
+explain: Внешнее оформление может выходить за рамку блока.

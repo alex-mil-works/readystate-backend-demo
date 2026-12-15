@@ -1,0 +1,17 @@
+id: r01
+kind: fix_code
+phase: revision
+prompt: |
+  `makeCounter()` вызвали дважды. После `a(); a(); b()` какое число вернёт следующий вызов `b()`? Введите его.
+starter: ""
+accepted:
+  - "2"
+explain: |
+  У `b` своя переменная. Первый вызов уже вернул 1, следующий увеличит её до 2. Вызовы `a` эту переменную не меняют.
+code: |-
+  function makeCounter() {
+    let n = 0;
+    return () => ++n;
+  }
+  const a = makeCounter(), b = makeCounter();
+  a(); a(); b();

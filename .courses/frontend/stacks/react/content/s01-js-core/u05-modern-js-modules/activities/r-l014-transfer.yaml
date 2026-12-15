@@ -1,0 +1,11 @@
+id: r-l014-transfer
+kind: fix_code
+phase: revision
+prompt: Какой знак разделяет имя поля и новое имя переменной в `const { id ___ key } = row`?
+starter: ""
+accepted:
+  - ":"
+explain: Двоеточие задаёт локальное имя. Знак равенства задавал бы значение по умолчанию.
+reinforces:
+  - L014-js-destructuring-spread
+source: original

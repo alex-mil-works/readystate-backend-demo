@@ -1,0 +1,8 @@
+id: p04
+kind: fix_code
+phase: practice
+prompt: Какое событие транзакции IndexedDB означает её успешное завершение? Без префикса on.
+starter: ""
+accepted:
+  - complete
+explain: Успех отдельного запроса ещё не гарантирует успех всей транзакции.

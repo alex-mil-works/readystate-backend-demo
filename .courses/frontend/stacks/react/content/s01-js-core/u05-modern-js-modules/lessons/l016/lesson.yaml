@@ -11,10 +11,12 @@ insights:
   - insights/01-classes-prototypes.md
   - insights/02-es-modules.md
 
+  - insights/03-case.md
 activities:
   - activities/p01-predict-output.yaml
-  - activities/p02-single-choice.yaml
-  - activities/p03-single-choice.yaml
-  - activities/p04-single-choice.yaml
+  - activities/p02.yaml
+  - activities/p03.yaml
+  - activities/p04.yaml
+  - activities/p05.yaml
   - activities/r01-revision.yaml
   - activities/i01-phrasing.yaml

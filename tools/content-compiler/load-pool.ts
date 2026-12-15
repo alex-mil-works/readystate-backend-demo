@@ -2,7 +2,7 @@ import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
 
 import type { PoolActivity, PoolScope } from '../../src/content/schemas/activity.js';
-import { parseActivityYaml } from './parse-yaml.js';
+import { assertUniqueActivityIds, parseActivityYaml } from './parse-yaml.js';
 import { toRepoRelative } from './paths.js';
 
 export type PoolLoadContext = {
@@ -29,7 +29,7 @@ export async function loadPoolDir(
     .filter((name) => name.endsWith('.yaml') || name.endsWith('.yml'))
     .toSorted();
 
-  return Promise.all(
+  const activities = await Promise.all(
     yamlFiles.map(async (fileName) => {
       const filePath = path.join(poolDir, fileName);
       const source = await readFile(filePath, 'utf8');
@@ -44,4 +44,6 @@ export async function loadPoolDir(
       };
     }),
   );
+  assertUniqueActivityIds(activities, toRepoRelative(poolDir));
+  return activities;
 }

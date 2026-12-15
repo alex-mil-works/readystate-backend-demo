@@ -1,0 +1,8 @@
+id: p04
+kind: fix_code
+phase: practice
+prompt: Какое свойство `URL` вернёт `/orders` без параметров и фрагмента?
+starter: ""
+accepted:
+  - pathname
+explain: Параметры доступны отдельно в search.

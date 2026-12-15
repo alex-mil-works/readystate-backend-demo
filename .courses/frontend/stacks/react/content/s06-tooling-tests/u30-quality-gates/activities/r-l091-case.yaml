@@ -1,0 +1,11 @@
+id: r-l091-case
+kind: fix_code
+phase: revision
+prompt: Какой стандартный префикс Vite открывает пользовательскую переменную клиенту? Укажите с подчёркиванием.
+starter: ""
+accepted:
+  - VITE_
+explain: Префикс можно настроить, но он не служит защитой секретов.
+reinforces:
+  - L091-qa-sourcemaps-env
+source: original

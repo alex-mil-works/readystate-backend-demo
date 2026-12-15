@@ -1,0 +1,8 @@
+id: p04
+kind: fix_code
+phase: practice
+prompt: Как называется метод события, продлевающий install до завершения промиса?
+starter: ""
+accepted:
+  - waitUntil
+explain: Установка зависит от завершения переданной операции.

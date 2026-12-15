@@ -1,0 +1,11 @@
+id: r-l072-transfer
+kind: fix_code
+phase: revision
+prompt: Какое свойство задаёт сразу оба межэлементных промежутка в grid?
+starter: ""
+accepted:
+  - gap
+explain: Промежуток не добавляет внешние отступы.
+reinforces:
+  - L072-css-grid
+source: original

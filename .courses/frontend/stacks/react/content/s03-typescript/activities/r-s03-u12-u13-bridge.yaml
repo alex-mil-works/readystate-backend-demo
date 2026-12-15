@@ -1,23 +1,14 @@
 id: r-s03-u12-u13-bridge
-kind: single_choice
+kind: fix_code
 phase: revision
-prompt: "`Pick<User, 'id'>` и свежий литерал `{ id: '1', extra: true }` в эту
-  проекцию. Что произойдёт?"
-options:
-  - id: a
-    text: Excess property check увидит лишний ключ у литерала
-    correct: true
-  - id: b
-    text: Pick удалит extra в runtime
-  - id: c
-    text: Лишний ключ всегда молча проходит в Pick
-  - id: d
-    text: Pick превращает значение в `any`
-explain: Утилита задаёт форму. Свежий литерал в этой форме проверяется на лишние поля.
+prompt: "Пусть `type User = { id: string; name: string }`. После `const u = { id: '1', name: 'A' }; const p: Pick<User, 'id'> = u` сколько ключей у `Object.keys(p)`?"
+starter: ""
+accepted:
+  - "2"
+explain: Аннотация ограничивает доступные через тип поля. Сам объект по-прежнему содержит имя.
 hints:
-  - title: U12 → U13
-    markdown: Pick не копия полей. Excess check относится к литералу, не к более
-      широкой переменной.
+  - title: Подсказка
+    markdown: Объект уже хранится в переменной. Тип не удаляет свойства в JavaScript.
 tags:
   - typescript
 reinforces:

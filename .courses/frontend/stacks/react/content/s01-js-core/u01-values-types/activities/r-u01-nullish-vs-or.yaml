@@ -2,7 +2,7 @@ id: r-u01-nullish-vs-or
 kind: single_choice
 phase: revision
 tags: [nullish, falsy, defaults]
-reinforces: ['L004-js-truthiness-nullish']
+reinforces: ['L003-js-equality-and-defaults']
 source: original
 prompt: |
   Что вернёт `const n = 0 ?? 10;`?

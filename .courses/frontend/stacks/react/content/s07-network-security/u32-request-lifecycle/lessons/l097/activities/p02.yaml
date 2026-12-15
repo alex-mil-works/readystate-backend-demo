@@ -1,15 +1,19 @@
 id: p02
-kind: single_choice
+kind: ordering
 phase: practice
-prompt: Почему нельзя кэшировать HTML кабинета как общий публичный ответ?
-options:
+prompt: Упорядочьте повторную проверку неизменившегося ответа по ETag.
+items:
   - id: a
-    text: В нём чужие данные, их увидит следующий человек на том же кэше
-    correct: true
+    text: Сохранить тело и ETag от первого ответа
   - id: b
-    text: HTML нельзя передавать по HTTPS
+    text: Отправить условный GET с If-None-Match
   - id: c
-    text: Cache-Control работает только для картинок
+    text: Получить 304
   - id: d
-    text: Иначе сломается DNS
-explain: Персональное помечают private или не кэшируют.
+    text: Использовать сохранённое тело
+answerIds:
+  - a
+  - b
+  - c
+  - d
+explain: Валидатор связывает запрос с сохранённой версией.

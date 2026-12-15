@@ -1,0 +1,8 @@
+id: p05
+kind: fix_code
+phase: practice
+prompt: Какой метод `screen` возвращает промис одного элемента по тексту при ожидании?
+starter: ""
+accepted:
+  - findByText
+explain: Он подходит для отложенного появления текста.

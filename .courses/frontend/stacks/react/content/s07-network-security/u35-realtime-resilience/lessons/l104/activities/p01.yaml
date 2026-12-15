@@ -1,16 +1,16 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Сервер изредка присылает статус сборки, клиент ничего не шлёт обратно.
-  Что ближе?
+prompt: Что подходит для потока SSE в браузере?
 options:
   - id: a
-    text: SSE или редкий опрос
+    text: Односторонние статусы заказа от сервера
     correct: true
   - id: b
-    text: Обязательный WebSocket с собственным протоколом
+    text: Текстовые уведомления с идентификаторами
+    correct: true
   - id: c
-    text: Только DNS
+    text: Двусторонний обмен бинарными кадрами в том же EventSource
   - id: d
-    text: POST без ответа
-explain: Одно направление не требует двустороннего сокета.
+    text: Отправка сообщений через `source.send()` у EventSource
+explain: Встроенный EventSource принимает текстовый поток. Обратные команды можно отправлять отдельно.

@@ -1,15 +1,20 @@
 id: p02
-kind: single_choice
+kind: select_order
 phase: practice
-prompt: Двум соседним полям нужен общий флаг «форма грязная». Куда его положить?
-options:
+prompt: Соберите использование `Panel` с одной вложенной кнопкой и заголовком через пропс. Выберите 3 элемента и расставьте их по порядку.
+items:
   - id: a
-    text: В ближайшего родителя, который рендерит оба поля
-    correct: true
+    text: '`<Panel title="Заказ">`'
   - id: b
-    text: В Context всего приложения
+    text: "`<button onClick={save}>Сохранить</button>`"
   - id: c
-    text: В каждый input своим useState
+    text: "`</Panel>`"
   - id: d
-    text: В key формы случайным числом
-explain: Ближний владелец ограничивает рендер и делает поток данных очевидным.
+    text: "`<Panel />`"
+  - id: e
+    text: "`{save()}`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Вложенное содержимое приходит как children. Вызов `save()` при рендере был бы побочным эффектом.

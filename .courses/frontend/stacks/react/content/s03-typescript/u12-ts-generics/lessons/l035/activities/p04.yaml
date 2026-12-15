@@ -1,0 +1,18 @@
+id: p04
+kind: select_order
+phase: practice
+prompt: Соберите обобщённую функцию тождества. Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`function identity<T>`"
+  - id: b
+    text: "`(value: T): T {`"
+  - id: c
+    text: "`return value }`"
+  - id: d
+    text: "`(value: unknown): T {`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Один параметр типа связывает аргумент и результат.

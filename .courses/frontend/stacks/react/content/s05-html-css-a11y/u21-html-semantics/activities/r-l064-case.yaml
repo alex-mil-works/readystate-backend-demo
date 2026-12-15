@@ -1,0 +1,11 @@
+id: r-l064-case
+kind: fix_code
+phase: revision
+prompt: Какой атрибут `html` задаёт основной язык документа?
+starter: ""
+accepted:
+  - lang
+explain: Скринридер использует его при выборе произношения.
+reinforces:
+  - L064-html-metadata-enhancement
+source: original

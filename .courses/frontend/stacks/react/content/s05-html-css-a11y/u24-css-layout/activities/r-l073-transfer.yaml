@@ -1,0 +1,11 @@
+id: r-l073-transfer
+kind: fix_code
+phase: revision
+prompt: При ширине окна 800 px сколько составляет 25vw в пикселях?
+starter: ""
+accepted:
+  - "200"
+explain: Одна единица vw равна сотой доле ширины viewport.
+reinforces:
+  - L073-css-responsive
+source: original

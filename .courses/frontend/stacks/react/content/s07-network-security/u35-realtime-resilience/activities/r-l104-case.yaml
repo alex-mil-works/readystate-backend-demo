@@ -1,0 +1,11 @@
+id: r-l104-case
+kind: fix_code
+phase: revision
+prompt: Какой MIME-тип у ответа с потоком SSE?
+starter: ""
+accepted:
+  - text/event-stream
+explain: Поток состоит из текстовых событий.
+reinforces:
+  - L104-rt-ws-sse
+source: original

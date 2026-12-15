@@ -1,15 +1,16 @@
 id: p03
-kind: single_choice
+kind: ordering
 phase: practice
-prompt: Какое свойство само придёт к вложенному span от родителя?
-options:
+prompt: Расположите селекторы по возрастанию специфичности.
+items:
   - id: a
-    text: color
-    correct: true
+    text: "`button`"
   - id: b
-    text: margin
+    text: "`.submit`"
   - id: c
-    text: padding
-  - id: d
-    text: border
-explain: Текст наследуется. Отступы и рамка — нет.
+    text: "`#save`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Вклад ID выше классов, вклад классов выше имён элементов.

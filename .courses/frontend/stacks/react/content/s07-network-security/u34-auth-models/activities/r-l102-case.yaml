@@ -1,0 +1,11 @@
+id: r-l102-case
+kind: fix_code
+phase: revision
+prompt: Какое зарегистрированное поле JWT указывает предполагаемую аудиторию?
+starter: ""
+accepted:
+  - aud
+explain: Получатель сверяет аудиторию с ожидаемой для сервиса.
+reinforces:
+  - L102-auth-jwt
+source: original

@@ -1,0 +1,12 @@
+id: r-u02-own-key
+kind: fix_code
+phase: revision
+reinforces:
+  - L005-js-objects-ownership
+source: original
+prompt: Дополните `Object.___(order, "sku")` для проверки собственного свойства, даже если у заказа нет прототипа. Введите только имя статического метода.
+starter: ""
+accepted:
+  - hasOwn
+explain: |
+  `in` истинен и для унаследованного имени. `Object.hasOwn` смотрит только собственные поля.

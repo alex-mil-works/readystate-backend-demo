@@ -1,0 +1,11 @@
+id: r-l106-case
+kind: fix_code
+phase: revision
+prompt: Какой статус HTTP означает Precondition Failed?
+starter: ""
+accepted:
+  - "412"
+explain: Он подходит при невыполненном условии If-Match.
+reinforces:
+  - L106-rt-error-recovery
+source: original

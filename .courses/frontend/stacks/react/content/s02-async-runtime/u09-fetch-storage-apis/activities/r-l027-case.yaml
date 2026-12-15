@@ -1,0 +1,11 @@
+id: r-l027-case
+kind: fix_code
+phase: revision
+prompt: Что вернёт `localStorage.getItem('draft')`, если ключа нет?
+starter: ""
+accepted:
+  - "null"
+explain: Отсутствие отличается от сохранённой строки `"null"`.
+reinforces:
+  - L027-js-storage-blobs
+source: original

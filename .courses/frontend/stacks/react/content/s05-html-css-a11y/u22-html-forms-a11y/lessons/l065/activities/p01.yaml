@@ -1,15 +1,18 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Иконка «показать пароль» стоит в форме входа. Какой у неё type?
+prompt: Какие поля попадут в данные обычной формы?
 options:
   - id: a
-    text: button, иначе клик отправит форму
+    text: Текстовое поле с `name` и `readonly`
     correct: true
   - id: b
-    text: submit
+    text: Отмеченный флажок с `name`
+    correct: true
   - id: c
-    text: можно не указывать, div надёжнее
+    text: Поле с `disabled`
   - id: d
-    text: reset всегда
-explain: Кнопка без type внутри form — это submit.
+    text: Неотмеченный флажок
+  - id: e
+    text: Поле только с `id`
+explain: Форме нужны успешные именованные элементы. Неотмеченный флажок не создаёт запись.

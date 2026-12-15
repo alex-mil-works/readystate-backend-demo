@@ -1,6 +1,7 @@
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
+import type { Activity, CourseContentBundle } from '../../src/content/types';
 
 import { compileStack } from '../../tools/content-compiler/compile-stack';
 import { discoverDisciplines } from '../../tools/content-compiler/load-discipline';
@@ -30,15 +31,17 @@ describe.skipIf(!hasFrontendCurriculum)('content-compiler L001-js-values-model',
     const lesson = await loadLesson(lessonDir, { unitId: 'U01', stageId: 'S01' });
 
     expect(lesson.id).toBe('L001-js-values-model');
-    expect(lesson.insights).toHaveLength(2);
-    expect(lesson.activities).toHaveLength(5);
+    expect(lesson.insights).toHaveLength(3);
+    expect(lesson.activities).toHaveLength(7);
     expect(lesson.insights[0]?.kind).toBe('insight');
-    expect(lesson.activities[0]?.kind).toBe('single_choice');
-    expect(lesson.insights.map((insight) => insight.id)).toEqual(['i01', 'i02']);
+    expect(lesson.activities[0]?.kind).toBe('multi_select');
+    expect(lesson.insights.map((insight) => insight.id)).toEqual(['i01', 'i02', 'i03']);
     expect(lesson.activities.map((activity) => activity.id)).toEqual([
       'p01',
       'p02',
       'p03',
+      'p04',
+      'p05',
       'r01',
       'i01',
     ]);
@@ -53,10 +56,9 @@ describe.skipIf(!hasFrontendCurriculum)('content-compiler frontend react', () =>
     expect(lessons.map((lesson) => lesson.id)).toEqual([
       'L001-js-values-model',
       'L002-js-typeof-primitives',
-      'L003-js-equality-coercion',
-      'L004-js-truthiness-nullish',
+      'L003-js-equality-and-defaults',
     ]);
-    expect(lessons.reduce((sum, l) => sum + l.activities.length, 0)).toBe(21);
+    expect(lessons.reduce((sum, l) => sum + l.activities.length, 0)).toBe(20);
   });
 
   it('loads U02 lessons in unit order', async () => {
@@ -68,7 +70,7 @@ describe.skipIf(!hasFrontendCurriculum)('content-compiler frontend react', () =>
       'L006-js-arrays-iteration',
       'L007-js-mutation-copies',
     ]);
-    expect(lessons.reduce((sum, l) => sum + l.activities.length, 0)).toBe(17);
+    expect(lessons.reduce((sum, l) => sum + l.activities.length, 0)).toBe(20);
   });
 
   it('indexes unit/stage/course pools', async () => {
@@ -91,8 +93,8 @@ describe.skipIf(!hasFrontendCurriculum)('content-compiler frontend react', () =>
       courseId: 'frontend/react',
     });
 
-    expect(u01Pool).toHaveLength(4);
-    expect(u02Pool).toHaveLength(4);
+    expect(u01Pool).toHaveLength(9);
+    expect(u02Pool).toHaveLength(12);
     expect(stagePool).toHaveLength(6);
     expect(coursePool).toEqual([]);
   });
@@ -104,10 +106,47 @@ describe.skipIf(!hasFrontendCurriculum)('content-compiler frontend react', () =>
     expect(result.stageCount).toBe(8);
     expect(result.emptyStageCount).toBe(0);
     expect(result.unitCount).toBe(39);
-    expect(result.lessonCount).toBe(118);
-    expect(result.activityCount).toBe(601);
-    expect(result.poolCount).toBe(195);
+    expect(result.lessonCount).toBe(117);
+    expect(result.activityCount).toBeGreaterThanOrEqual(715);
+    expect(result.poolCount).toBeGreaterThanOrEqual(434);
     expect(result.outPath).toMatch(/artifacts\/frontend\/react\/course\.json$/);
+
+    // Editorial targets for the authored React course, not compiler limits for other stacks.
+    const course: CourseContentBundle = JSON.parse(readFileSync(result.outPath, 'utf8'));
+    const ids = new Set(course.stages.flatMap(s => s.units.flatMap(u => u.lessons.map(l => l.id))));
+    const checkMix = (cards: Activity[], label: string) => {
+      const graded = cards.filter(a => a.kind !== 'interview_phrasing');
+      const four = graded.filter(a =>
+        (a.kind === 'single_choice' && a.options.length === 4) ||
+        (a.kind === 'predict_output' && a.choices.length === 4),
+      );
+      expect(four.length * 2, label).toBeLessThan(graded.length);
+    };
+    for (const stage of course.stages) {
+      const pool = [...stage.pools.stage, ...stage.units.flatMap(unit => unit.pools.unit)];
+      checkMix(pool, stage.stageId);
+      for (const kind of ['multi_select', 'ordering', 'select_order', 'fix_code']) {
+        expect(pool.some(a => a.kind === kind), stage.stageId + '/' + kind).toBe(true);
+      }
+      for (const card of pool) {
+        expect(card.reinforces?.length, card.id).toBeGreaterThan(0);
+        for (const id of card.reinforces ?? []) expect(ids.has(id), card.id + '/' + id).toBe(true);
+      }
+      for (const unit of stage.units) {
+        for (const lesson of unit.lessons) {
+          const { id, insights, activities } = lesson;
+          const steps = insights.length + activities.length;
+          expect(steps, id).toBeGreaterThanOrEqual(9);
+          expect(steps, id).toBeLessThanOrEqual(12);
+          expect(activities.filter(a => a.phase === 'revision'), id).toHaveLength(1);
+          expect(activities.at(-1)?.kind, id).toBe('interview_phrasing');
+          expect(activities.some(a => a.kind === 'fix_code'), id).toBe(true);
+          checkMix(activities, id);
+          const solo = unit.pools.unit.filter(a => a.reinforces?.length === 1 && a.reinforces[0] === id);
+          expect(solo.length, id).toBeGreaterThanOrEqual(2);
+        }
+      }
+    }
   });
 
   it('discovers frontend and qa-automation disciplines', async () => {
@@ -117,7 +156,7 @@ describe.skipIf(!hasFrontendCurriculum)('content-compiler frontend react', () =>
     expect(disciplineIds).toContain('qa-automation');
   });
 
-  it('keeps between two and nine lessons per unit', async () => {
+  it('keeps between two and six lessons per unit', async () => {
     const stage = await loadStage(s01Stage);
     for (const unit of stage.units) {
       expect(unit.lessons.length).toBeGreaterThanOrEqual(2);

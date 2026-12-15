@@ -1,15 +1,8 @@
 id: p02
-kind: single_choice
+kind: fix_code
 phase: practice
-prompt: Почему кегль текста лучше в rem, чем в px?
-options:
-  - id: a
-    text: Он следует размеру шрифта, который задал пользователь
-    correct: true
-  - id: b
-    text: rem не каскадируется
-  - id: c
-    text: px всегда равен 1vh
-  - id: d
-    text: rem отключает media queries
-explain: Корень 16px по умолчанию, но человек может увеличить базовый шрифт.
+prompt: Корневой шрифт 20 px. Сколько пикселей в 1.5rem?
+starter: ""
+accepted:
+  - "30"
+explain: 1,5 умножаем на 20.

@@ -1,0 +1,11 @@
+id: r-l048-case
+kind: fix_code
+phase: revision
+prompt: Какое значение даёт чтение `props.key` у `<Row key="a" />` в React?
+starter: ""
+accepted:
+  - undefined
+explain: Специальный ключ не передаётся как обычный пропс. Для чтения передайте отдельный ID.
+reinforces:
+  - L048-react-keys-identity
+source: original

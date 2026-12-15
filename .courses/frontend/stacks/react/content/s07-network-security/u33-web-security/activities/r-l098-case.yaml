@@ -1,0 +1,11 @@
+id: r-l098-case
+kind: fix_code
+phase: revision
+prompt: Введите значение `credentials` для запроса fetch с учётными данными к другому origin, без кавычек.
+starter: ""
+accepted:
+  - include
+explain: Окончательное решение по cookie также зависит от политики браузера.
+reinforces:
+  - L098-sec-origin-cors
+source: original

@@ -1,0 +1,11 @@
+id: r-l061-case
+kind: fix_code
+phase: revision
+prompt: Как называется хук React для чтения значения ближайшего провайдера контекста?
+starter: ""
+accepted:
+  - useContext
+explain: Он подписывает потребителя на изменения значения провайдера.
+reinforces:
+  - L061-react-state-placement
+source: original

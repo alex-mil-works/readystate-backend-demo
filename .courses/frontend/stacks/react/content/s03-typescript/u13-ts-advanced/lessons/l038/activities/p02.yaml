@@ -1,16 +1,16 @@
 id: p02
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: "Почему `draw({ x: 1, y: 2, z: 9 })` — ошибка, а переменная с теми же
-  полями — нет?"
+prompt: "Что совместимо с `{ id: number }`, если передавать уже объявленные переменные?"
 options:
   - id: a
-    text: Свежий литерал проверяют на лишние ключи, чтобы поймать опечатку
+    text: Объект с числовым `id`
     correct: true
   - id: b
-    text: Литерал становится `any`
+    text: Объект с числовым `id` и строковым `name`
+    correct: true
   - id: c
-    text: Переменная проходит nominal check по имени `dot`
+    text: Объект только с `name`
   - id: d
-    text: Ошибка будет и там, и там
-explain: Excess property check применяется к свежему литералу в типизированной позиции.
+    text: Объект со строковым `id`
+explain: Обязательная часть должна совпасть по структуре.

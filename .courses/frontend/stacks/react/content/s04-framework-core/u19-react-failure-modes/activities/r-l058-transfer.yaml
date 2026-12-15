@@ -1,0 +1,19 @@
+id: r-l058-transfer
+kind: multi_select
+phase: revision
+prompt: Какие условия стоит зафиксировать при сравнении двух профилей?
+options:
+  - id: a
+    text: Одинаковый набор строк
+    correct: true
+  - id: b
+    text: Одинаковая сборка по режиму оптимизаций
+    correct: true
+  - id: c
+    text: В одной версии отключить все данные
+  - id: d
+    text: Сравнить старт страницы с вводом текста
+explain: Разные режимы сборки и действия смешивают эффект оптимизации с посторонними факторами.
+reinforces:
+  - L058-react-render-profiling
+source: original

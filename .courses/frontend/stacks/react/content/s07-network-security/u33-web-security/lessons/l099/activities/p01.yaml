@@ -1,15 +1,16 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Имя пользователя пришло из API и его надо показать. Как?
+prompt: Что подходит для показа недоверенной строки именно как текста в абзаце?
 options:
   - id: a
-    text: Как текст узла, не как HTML-строку
+    text: "`p.textContent = title`"
     correct: true
   - id: b
-    text: Склеить в innerHTML
+    text: "`<p>{title}</p>` в React"
+    correct: true
   - id: c
-    text: Положить в src скрипта
+    text: "`p.innerHTML = title`"
   - id: d
-    text: Только в комментарий HTML, браузер комментарии исполняет
-explain: Текст не создаёт теги. Сырая разметка создаёт.
+    text: Передача необработанного текста в `dangerouslySetInnerHTML`
+explain: Текстовая вставка не интерпретирует HTML. Контексты ссылок и стилей требуют своих проверок.

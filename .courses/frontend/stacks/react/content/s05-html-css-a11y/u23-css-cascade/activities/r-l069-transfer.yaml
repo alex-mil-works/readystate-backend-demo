@@ -1,0 +1,11 @@
+id: r-l069-transfer
+kind: fix_code
+phase: revision
+prompt: Какое значение `overflow-x` включает полосу прокрутки по горизонтали по мере необходимости?
+starter: ""
+accepted:
+  - auto
+explain: В отличие от принудительной прокрутки полоса нужна лишь при переполнении.
+reinforces:
+  - L069-css-box-model
+source: original

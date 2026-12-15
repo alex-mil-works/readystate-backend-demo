@@ -1,0 +1,11 @@
+id: r-l043-transfer
+kind: fix_code
+phase: revision
+prompt: "Чем разделить `T` и `>` в `const List = <T_>(props: Props<T>) => null`, чтобы один параметр не читался как JSX в TSX? Введите знак."
+starter: ""
+accepted:
+  - ","
+explain: Запись `<T,>` снимает неоднозначность синтаксиса.
+reinforces:
+  - L043-ts-react-generic-components
+source: original

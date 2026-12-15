@@ -1,0 +1,12 @@
+id: r-l107-case
+kind: fix_code
+phase: revision
+prompt: Какая метрика описывает появление крупнейшего видимого элемента содержимого? Латинская аббревиатура.
+starter: ""
+accepted:
+  - LCP
+  - lcp
+explain: Типичным кандидатом служит главное изображение или большой текстовый блок.
+reinforces:
+  - L107-perf-cwv
+source: original

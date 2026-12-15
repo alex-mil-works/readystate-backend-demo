@@ -1,0 +1,8 @@
+id: p04
+kind: fix_code
+phase: practice
+prompt: Какое поле содержит экспорт по умолчанию у `const mod = await import('./chart.js')`?
+starter: ""
+accepted:
+  - default
+explain: Пространство имён содержит привязку с именем default.

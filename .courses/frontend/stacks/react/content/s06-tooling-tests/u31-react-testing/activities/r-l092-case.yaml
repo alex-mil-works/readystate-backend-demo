@@ -1,0 +1,11 @@
+id: r-l092-case
+kind: fix_code
+phase: revision
+prompt: Какой метод Vitest в `expect(actual).___(expected)` сравнит содержимое объектов без строгой проверки их прототипов?
+starter: ""
+accepted:
+  - toEqual
+explain: "`toBe` проверяет идентичность объектов."
+reinforces:
+  - L092-test-unit-vitest
+source: original

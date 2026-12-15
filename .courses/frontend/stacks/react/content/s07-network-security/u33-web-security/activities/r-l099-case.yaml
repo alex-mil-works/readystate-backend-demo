@@ -1,0 +1,11 @@
+id: r-l099-case
+kind: fix_code
+phase: revision
+prompt: Какая директива CSP задаёт источники скриптов? Название в нижнем регистре.
+starter: ""
+accepted:
+  - script-src
+explain: Она ограничивает загрузку и выполнение скриптов по политике документа.
+reinforces:
+  - L099-sec-xss-csp
+source: original

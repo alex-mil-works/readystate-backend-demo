@@ -1,0 +1,8 @@
+id: p02
+kind: fix_code
+phase: practice
+prompt: В `const double = multiply.___(null, 2)` заполните метод частичного применения.
+starter: ""
+accepted:
+  - bind
+explain: Первое число закреплено, второе передадут при вызове.

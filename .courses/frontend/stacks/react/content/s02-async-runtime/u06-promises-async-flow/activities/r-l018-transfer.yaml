@@ -1,0 +1,11 @@
+id: r-l018-transfer
+kind: fix_code
+phase: revision
+prompt: Какое значение даст `await Promise.resolve(8).finally(() => 0)`?
+starter: ""
+accepted:
+  - "8"
+explain: Обычный возврат из `finally` не заменяет результат промиса.
+reinforces:
+  - L018-js-async-await-errors
+source: original

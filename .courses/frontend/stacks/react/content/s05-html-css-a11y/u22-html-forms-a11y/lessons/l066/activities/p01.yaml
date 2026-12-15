@@ -1,15 +1,16 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Подпись поля сделана только placeholder. Что не так?
+prompt: Что может дать пустой кнопке с декоративной иконкой доступное имя?
 options:
   - id: a
-    text: После ввода имя пропадает, и это слабый контраст
+    text: "`aria-label` с названием действия"
     correct: true
   - id: b
-    text: placeholder всегда становится label
+    text: "`aria-labelledby` со ссылкой на текст"
+    correct: true
   - id: c
-    text: for тогда не нужен никогда
+    text: '`tabindex="0"`'
   - id: d
-    text: input нельзя фокусировать
-explain: Placeholder — подсказка. Имя поля остаётся в label, когда текст уже введён.
+    text: "`aria-describedby` без имени"
+explain: Описание дополняет имя. Порядок фокуса не задаёт текст действия.

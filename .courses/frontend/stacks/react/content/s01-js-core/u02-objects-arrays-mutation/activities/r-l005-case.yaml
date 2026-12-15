@@ -1,0 +1,11 @@
+id: r-l005-case
+kind: fix_code
+phase: revision
+prompt: "В `const p = { qty: undefined }` есть собственный ключ `qty`. Что вернёт `'qty' in p`?"
+starter: ""
+accepted:
+  - "true"
+explain: Наличие ключа и его значение проверяются отдельно.
+reinforces:
+  - L005-js-objects-ownership
+source: original

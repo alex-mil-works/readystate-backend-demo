@@ -1,0 +1,19 @@
+id: p01
+kind: multi_select
+phase: practice
+prompt: Какие ситуации нужно обработать, даже если свойство `geolocation` есть в `navigator`?
+options:
+  - id: a
+    text: Пользователь отказал
+    correct: true
+  - id: b
+    text: Время ожидания истекло
+    correct: true
+  - id: c
+    text: Координаты недоступны
+    correct: true
+  - id: d
+    text: Разрешение уже гарантировано наличием свойства
+  - id: e
+    text: Координаты всегда приходят синхронно
+explain: Наличие API не гарантирует успешный результат. Нужен путь ручного выбора города.

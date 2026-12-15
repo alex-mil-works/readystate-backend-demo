@@ -1,0 +1,11 @@
+id: r-l058-case
+kind: fix_code
+phase: revision
+prompt: Из 1000 строк виртуализатор выводит 20 видимых и по 5 с каждой стороны. Сколько строк в DOM в середине списка?
+starter: ""
+accepted:
+  - "30"
+explain: Буфер по краям снижает риск пустот при прокрутке.
+reinforces:
+  - L058-react-render-profiling
+source: original

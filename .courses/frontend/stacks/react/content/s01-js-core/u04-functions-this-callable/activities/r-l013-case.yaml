@@ -1,0 +1,11 @@
+id: r-l013-case
+kind: fix_code
+phase: revision
+prompt: Что вернёт `fn.bind(obj) === fn.bind(obj)` для обычной функции?
+starter: ""
+accepted:
+  - "false"
+explain: Каждая привязка создаёт новый объект функции.
+reinforces:
+  - L013-js-arrow-call-bind
+source: original

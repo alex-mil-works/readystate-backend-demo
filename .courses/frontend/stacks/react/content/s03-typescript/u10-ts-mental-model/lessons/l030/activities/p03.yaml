@@ -1,15 +1,8 @@
 id: p03
-kind: single_choice
+kind: fix_code
 phase: practice
-prompt: Пустой массив `const ids = []` и потом `ids.push(1)`. Что не так без аннотации?
-options:
-  - id: a
-    text: Массив выводится как `never[]`, push числа спорит с компилятором
-    correct: true
-  - id: b
-    text: Массив всегда становится `any[]`
-  - id: c
-    text: TypeScript запрещает `const` для массивов
-  - id: d
-    text: Тип станет `number[]` по первому `push` задним числом
-explain: Пустой массив не из чего вывести. Нужно `number[]` или начальное значение.
+prompt: "Заполните `const req = { method: 'GET' } as ___` для сохранения литерального типа."
+starter: ""
+accepted:
+  - const
+explain: Утверждение действует на литерал целиком.

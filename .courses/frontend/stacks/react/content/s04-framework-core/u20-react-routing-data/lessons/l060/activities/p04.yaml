@@ -1,18 +1,8 @@
 id: p04
-kind: single_choice
+kind: fix_code
 phase: practice
-prompt: >-
-  Пользователь ушёл с A на B. Cleanup абортит A; B падает с 500. Что показать?
-options:
-  - id: a
-    text: Ошибку abort от A как status error на экране B
-  - id: b
-    text: >-
-      Ошибку B после фильтра AbortError A; UI B — pending, затем error
-    correct: true
-  - id: c
-    text: Данные A, пока B не ответил
-  - id: d
-    text: Пустой экран без статуса — «тихий» abort покрывает всё
-explain: Abort прошлого запроса молчит. На экране B виден его pending и его
-  ошибка, не abort A.
+prompt: Пусть `currentId = 9`, `requestId = 8`. Что вернёт `requestId === currentId`?
+starter: ""
+accepted:
+  - "false"
+explain: Результат для другого ID устарел. Для повторных запросов одного ID нужен ещё и номер запроса или флаг конкретного запуска.

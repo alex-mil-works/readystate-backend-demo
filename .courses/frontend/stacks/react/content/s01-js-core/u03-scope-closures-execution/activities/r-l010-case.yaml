@@ -1,0 +1,11 @@
+id: r-l010-case
+kind: fix_code
+phase: revision
+prompt: После `for (let i = 0; i < 3; i++) jobs.push(() => i)` чему равна сумма результатов трёх функций из изначально пустого массива?
+starter: ""
+accepted:
+  - "3"
+explain: Функции читают 0, 1 и 2 из отдельных переменных.
+reinforces:
+  - L010-js-var-let-const-loops
+source: original

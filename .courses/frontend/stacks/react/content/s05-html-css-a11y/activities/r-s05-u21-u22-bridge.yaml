@@ -1,21 +1,14 @@
 id: r-s05-u21-u22-bridge
-kind: single_choice
+kind: fix_code
 phase: revision
-prompt: Кнопка «показать пароль» внутри формы логина. Какой элемент и type?
-options:
-  - id: a
-    text: "button type=button: действие, но не отправка формы"
-    correct: true
-  - id: b
-    text: ссылка с href на ту же страницу
-  - id: c
-    text: div, потому что это иконка
-  - id: d
-    text: submit
-explain: Команда на странице — кнопка. Внутри form тип обязателен.
+prompt: Какое значение `type` задать кнопке показа пароля внутри формы, чтобы она не отправляла данные?
+starter: ""
+accepted:
+  - button
+explain: Для действия внутри формы нужна обычная кнопка без поведения submit.
 hints:
-  - title: U21 → U22
-    markdown: Ссылка ведёт по адресу. Кнопка в форме без type станет submit.
+  - title: Подсказка
+    markdown: Кнопка раскрывает текст и не выполняет навигацию.
 tags:
   - html
   - css

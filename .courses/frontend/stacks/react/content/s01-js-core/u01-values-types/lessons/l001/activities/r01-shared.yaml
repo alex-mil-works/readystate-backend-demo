@@ -1,0 +1,19 @@
+id: r01
+kind: multi_select
+phase: revision
+prompt: После `let qty = 2; const cart = { qty }; const copy = cart; qty = 5; copy.qty++` какие сравнения истинны?
+options:
+  - id: a
+    text: "`qty === 5`"
+    correct: true
+  - id: b
+    text: "`cart.qty === 3`"
+    correct: true
+  - id: c
+    text: "`copy === cart`"
+    correct: true
+  - id: d
+    text: "`copy.qty === 6`"
+  - id: e
+    text: "`cart.qty === qty`"
+explain: Число 2 скопировано в поле при создании объекта. Переназначение переменной qty не затрагивает поле. Увеличение через copy видно по той же ссылке cart.

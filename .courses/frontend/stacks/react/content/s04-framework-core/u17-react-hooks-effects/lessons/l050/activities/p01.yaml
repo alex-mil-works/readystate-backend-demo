@@ -1,15 +1,16 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Почему `if (ready) { const [n, setN] = useState(0); }` ломает компонент?
+prompt: Какие функции обновляют числовой счётчик без побочных эффектов?
 options:
   - id: a
-    text: useState нельзя писать в функции
+    text: "`n => n + 1`"
+    correct: true
   - id: b
-    text: Число вызовов хуков меняется между рендерами, слоты путаются
+    text: "`n => Math.max(0, n - 1)`"
     correct: true
   - id: c
-    text: ready всегда false в React
+    text: "`n => { send(n); return n + 1 }`"
   - id: d
-    text: Так начальное значение становится props
-explain: Хуки вызывают на верхнем уровне компонента, в постоянном порядке.
+    text: "`n => n + Math.random()`"
+explain: Функция должна давать воспроизводимый результат и не выполнять внешние действия.

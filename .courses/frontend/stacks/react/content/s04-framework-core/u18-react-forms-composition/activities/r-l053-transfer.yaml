@@ -1,0 +1,11 @@
+id: r-l053-transfer
+kind: fix_code
+phase: revision
+prompt: Вставьте пропс `<input ___="Анна" />` для начального текста без дальнейшего управления.
+starter: ""
+accepted:
+  - defaultValue
+explain: Текущее значение после ввода хранит сам элемент.
+reinforces:
+  - L053-react-controlled-inputs
+source: original

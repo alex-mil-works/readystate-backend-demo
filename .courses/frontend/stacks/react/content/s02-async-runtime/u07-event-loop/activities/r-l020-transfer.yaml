@@ -1,0 +1,11 @@
+id: r-l020-transfer
+kind: fix_code
+phase: revision
+prompt: Вызвали `async function run(){ log(1); await 0; log(2) }` как `run(); log(3)`. Какая цифра последняя?
+starter: ""
+accepted:
+  - "2"
+explain: Продолжение после `await` выполнится асинхронно.
+reinforces:
+  - L020-js-event-loop-tasks
+source: original

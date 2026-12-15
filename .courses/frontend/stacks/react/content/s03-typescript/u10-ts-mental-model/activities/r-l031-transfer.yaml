@@ -1,0 +1,11 @@
+id: r-l031-transfer
+kind: fix_code
+phase: revision
+prompt: "Какой тип отключает статическую проверку произвольных обращений к свойствам: `any` или `unknown`?"
+starter: ""
+accepted:
+  - any
+explain: Так ошибка может пройти в код потребителя.
+reinforces:
+  - L031-ts-any-unknown-never
+source: original

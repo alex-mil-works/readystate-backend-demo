@@ -1,0 +1,19 @@
+id: r-l100-transfer
+kind: multi_select
+phase: revision
+prompt: Что следует учесть перед добавлением внешнего виджета?
+options:
+  - id: a
+    text: Какие данные страницы будут ему доступны
+    correct: true
+  - id: b
+    text: Как поведёт себя страница, если файл не загрузится
+    correct: true
+  - id: c
+    text: Только размер логотипа поставщика
+  - id: d
+    text: Только наличие HTTPS у поставщика
+explain: Доступ к данным и устойчивость при отказе важны независимо от защиты канала.
+reinforces:
+  - L100-sec-https-supply
+source: original

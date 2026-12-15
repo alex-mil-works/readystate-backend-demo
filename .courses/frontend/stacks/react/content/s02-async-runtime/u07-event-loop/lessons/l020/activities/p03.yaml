@@ -1,0 +1,16 @@
+id: p03
+kind: ordering
+phase: practice
+prompt: Упорядочьте вывод `setTimeout(() => log('T')); queueMicrotask(() => log('M')); log('S')` в одной задаче.
+items:
+  - id: a
+    text: "`S`"
+  - id: b
+    text: "`M`"
+  - id: c
+    text: "`T`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Синхронная часть завершается раньше опустошения очереди микрозадач.

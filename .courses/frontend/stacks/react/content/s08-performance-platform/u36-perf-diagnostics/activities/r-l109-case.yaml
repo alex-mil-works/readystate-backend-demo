@@ -1,0 +1,11 @@
+id: r-l109-case
+kind: fix_code
+phase: revision
+prompt: Какой остаток в КБ у бюджета 300 КБ после двух начальных чанков 120 и 140 КБ?
+starter: ""
+accepted:
+  - "40"
+explain: В сумме они занимают 260 КБ.
+reinforces:
+  - L109-perf-budgets
+source: original

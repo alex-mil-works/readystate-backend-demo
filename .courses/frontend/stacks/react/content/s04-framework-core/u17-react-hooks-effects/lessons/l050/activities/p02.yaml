@@ -7,7 +7,7 @@ code: |-
     setN((prev) => prev + 1);
     setN((prev) => prev + 1);
   }
-question: С какого значения стартовал счётчик 0. Сколько станет после `addTwice`?
+question: Счётчик равен 0. Чему он станет равен после одного вызова addTwice?
 choices:
   - id: a
     text: "1"
@@ -18,4 +18,4 @@ choices:
     correct: true
   - id: d
     text: undefined
-explain: Каждый updater видит уже увеличенное предыдущее значение.
+explain: Первая функция получает 0 и возвращает 1. Вторая получает 1 и возвращает 2.

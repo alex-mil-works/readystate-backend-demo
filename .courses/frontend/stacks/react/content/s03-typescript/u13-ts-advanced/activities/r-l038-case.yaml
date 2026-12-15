@@ -1,0 +1,21 @@
+id: r-l038-case
+kind: select_order
+phase: revision
+prompt: Соберите отправку только поля `email` из строки с лишними данными. Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`const { email } = row`"
+  - id: b
+    text: "`const body = JSON.stringify({ email })`"
+  - id: c
+    text: "`send(body)`"
+  - id: d
+    text: "`const body = JSON.stringify(row)`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Явная проекция исключает служебные поля.
+reinforces:
+  - L038-ts-structural-excess
+source: original

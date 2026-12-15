@@ -1,0 +1,11 @@
+id: r-l069-case
+kind: fix_code
+phase: revision
+prompt: Ширина содержимого 80, padding по 5, рамка по 1 пикселю с каждой стороны. Ширина по внешним краям рамки?
+starter: ""
+accepted:
+  - "92"
+explain: 80 + 10 + 2.
+reinforces:
+  - L069-css-box-model
+source: original

@@ -1,0 +1,19 @@
+id: r-l020-case
+kind: ordering
+phase: revision
+prompt: Микрозадача A ставит C. В момент запуска A за ней уже стоит B. Упорядочьте выполнение.
+items:
+  - id: a
+    text: A
+  - id: b
+    text: B
+  - id: c
+    text: C
+answerIds:
+  - a
+  - b
+  - c
+explain: Новая микрозадача попадает в конец очереди.
+reinforces:
+  - L020-js-event-loop-tasks
+source: original

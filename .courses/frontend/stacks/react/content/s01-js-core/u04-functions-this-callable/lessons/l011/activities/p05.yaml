@@ -1,0 +1,8 @@
+id: p05
+kind: fix_code
+phase: practice
+prompt: Чему равен результат `function fee(n = 5) { return n }` при вызове `fee(0)`?
+starter: ""
+accepted:
+  - "0"
+explain: Значение параметра по умолчанию подставляется только при `undefined`.

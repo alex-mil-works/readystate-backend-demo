@@ -1,0 +1,16 @@
+id: p01
+kind: multi_select
+phase: practice
+prompt: Какие обработчики передадут результат промиса `load()` дальше?
+options:
+  - id: a
+    text: "`() => load()`"
+    correct: true
+  - id: b
+    text: "`() => { return load() }`"
+    correct: true
+  - id: c
+    text: "`() => { load() }`"
+  - id: d
+    text: "`() => load`"
+explain: Нужен сам промис. Блок без возврата даёт `undefined`, имя без вызова — функцию.

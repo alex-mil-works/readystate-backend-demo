@@ -1,0 +1,11 @@
+id: r-l026-case
+kind: fix_code
+phase: revision
+prompt: "Что вернёт `new Response(null, { status: 204 }).ok`?"
+starter: ""
+accepted:
+  - "true"
+explain: Успешный ответ может не содержать тела.
+reinforces:
+  - L026-js-fetch-abort
+source: original

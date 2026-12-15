@@ -1,0 +1,11 @@
+id: r-l017-transfer
+kind: fix_code
+phase: revision
+prompt: Какой метод промиса принимает два обработчика, успеха и ошибки? Только имя.
+starter: ""
+accepted:
+  - then
+explain: Второй аргумент обрабатывает отклонение исходного промиса.
+reinforces:
+  - L017-js-promise-states
+source: original

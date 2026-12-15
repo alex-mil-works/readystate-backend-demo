@@ -1,0 +1,12 @@
+id: r-l101-case
+kind: fix_code
+phase: revision
+prompt: Какой атрибут cookie принимает значения Strict, Lax и None?
+starter: ""
+accepted:
+  - SameSite
+  - samesite
+explain: Он регулирует межсайтовую отправку в сочетании с другими правилами.
+reinforces:
+  - L101-auth-cookie-csrf
+source: original

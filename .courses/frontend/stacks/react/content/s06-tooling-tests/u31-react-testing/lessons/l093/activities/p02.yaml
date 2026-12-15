@@ -1,16 +1,23 @@
 id: p02
-kind: single_choice
+kind: select_order
 phase: practice
-prompt: Тест упал, потому что сменили класс, а текст и клик те же. Какой тест
-  был хрупким?
-options:
+prompt: Соберите сценарий появления статуса после клика. До нажатия статуса нет. Выберите 4 элемента и расставьте их по порядку.
+items:
   - id: a
-    text: Тот, что жал кнопку по имени и читал статус
+    text: "`const user = userEvent.setup()`"
   - id: b
-    text: Любой тест компонента хрупкий одинаково
+    text: "`await user.click(screen.getByRole('button'))`"
   - id: c
-    text: Тот, что искал узел по классу или внутренней структуре
-    correct: true
+    text: "`const status = await screen.findByRole('status')`"
   - id: d
-    text: Юнит чистой функции
-explain: Поведение на экране не изменилось. Контракт теста был не про поведение.
+    text: "`expect(status).toHaveTextContent('Готово')`"
+  - id: e
+    text: "`await sleep(500)`"
+  - id: f
+    text: "`const status = screen.queryByRole('missing')`"
+answerIds:
+  - a
+  - b
+  - c
+  - d
+explain: Ждём наблюдаемый результат вместо фиксированной задержки.

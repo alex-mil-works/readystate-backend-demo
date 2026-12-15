@@ -1,0 +1,11 @@
+id: r-l007-case
+kind: fix_code
+phase: revision
+prompt: В заказе `a` есть обычное поле `address` с объектом. После `const b = { ...a }` что вернёт `a.address === b.address`?
+starter: ""
+accepted:
+  - "true"
+explain: Разворачивание копирует значение поля. Для объекта это та же ссылка.
+reinforces:
+  - L007-js-mutation-copies
+source: original

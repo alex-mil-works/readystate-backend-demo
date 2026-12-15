@@ -1,16 +1,16 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: «Открыть урок» ведёт на URL. Какой элемент?
+prompt: Где уместна нативная кнопка?
 options:
   - id: a
-    text: Ссылка с href
+    text: Раскрыть фильтры
     correct: true
   - id: b
-    text: div с onClick
+    text: Добавить товар без перехода
+    correct: true
   - id: c
-    text: button без type, который меняет location вручную
+    text: Перейти на постоянный адрес справки
   - id: d
-    text: span внутри таблицы
-explain: "Переход — ссылка: её можно открыть в новой вкладке и найти через
-  список ссылок."
+    text: Открыть страницу товара по URL
+explain: Действия выполняет кнопка, адресные переходы сохраняют возможности ссылки.

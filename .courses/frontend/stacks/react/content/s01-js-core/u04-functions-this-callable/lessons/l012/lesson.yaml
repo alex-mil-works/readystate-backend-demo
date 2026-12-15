@@ -11,9 +11,11 @@ insights:
   - insights/01-this-rules.md
   - insights/02-bind-and-constructor.md
 
+  - insights/03-case.md
 activities:
-  - activities/p01-predict-output.yaml
-  - activities/p02-single-choice.yaml
+  - activities/p01.yaml
+  - activities/p02.yaml
   - activities/p03-predict-output.yaml
+  - activities/p04.yaml
   - activities/r01-revision.yaml
   - activities/i01-phrasing.yaml

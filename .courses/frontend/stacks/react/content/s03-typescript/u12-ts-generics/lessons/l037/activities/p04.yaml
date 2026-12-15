@@ -1,0 +1,8 @@
+id: p04
+kind: fix_code
+phase: practice
+prompt: Вставьте тип `___<User, 'secret'>` для исключения поля.
+starter: ""
+accepted:
+  - Omit
+explain: В результате остаются остальные ключи.

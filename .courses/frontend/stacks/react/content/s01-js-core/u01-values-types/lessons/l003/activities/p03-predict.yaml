@@ -1,0 +1,18 @@
+id: p03
+kind: predict_output
+phase: practice
+code: |
+  console.log(0 || '', 0 ?? 10);
+question: Что напечатает вызов?
+choices:
+  - id: empty-zero
+    text: "пустая строка, затем `0`"
+    correct: true
+  - id: zero-zero
+    text: "`0`, затем `0`"
+  - id: empty-ten
+    text: "пустая строка, затем `10`"
+  - id: zero-ten
+    text: "`0`, затем `10`"
+explain: |
+  `||` пропускает ложный ноль и возвращает последний операнд, пустую строку. `??` оставляет ноль, потому что это не `null` и не `undefined`.

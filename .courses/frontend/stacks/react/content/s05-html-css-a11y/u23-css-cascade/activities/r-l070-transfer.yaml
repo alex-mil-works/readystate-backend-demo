@@ -1,0 +1,11 @@
+id: r-l070-transfer
+kind: fix_code
+phase: revision
+prompt: "Заполните `isolation: ___` для явного создания контекста наложения."
+starter: ""
+accepted:
+  - isolate
+explain: Потомки группируются в отдельном контексте.
+reinforces:
+  - L070-css-display-stacking
+source: original

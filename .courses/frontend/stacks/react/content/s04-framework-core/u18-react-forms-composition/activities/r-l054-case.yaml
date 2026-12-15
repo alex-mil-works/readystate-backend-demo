@@ -1,0 +1,11 @@
+id: r-l054-case
+kind: fix_code
+phase: revision
+prompt: Сколько рендеров непосредственно планирует присваивание `ref.current = 4` вне рендера?
+starter: ""
+accepted:
+  - "0"
+explain: Ref не уведомляет React об изменении.
+reinforces:
+  - L054-react-refs-dom
+source: original

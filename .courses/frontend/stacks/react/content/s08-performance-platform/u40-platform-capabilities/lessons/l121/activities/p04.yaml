@@ -1,0 +1,8 @@
+id: p04
+kind: fix_code
+phase: practice
+prompt: Какой метод `navigator.credentials` запрашивает использование существующего passkey?
+starter: ""
+accepted:
+  - get
+explain: Для регистрации нового ключа применяют create.

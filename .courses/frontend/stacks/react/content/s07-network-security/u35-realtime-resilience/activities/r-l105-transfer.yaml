@@ -1,0 +1,11 @@
+id: r-l105-transfer
+kind: fix_code
+phase: revision
+prompt: Допущены две повторные попытки после первой. Сколько запросов максимум?
+starter: ""
+accepted:
+  - "3"
+explain: Начальный запрос не входит в число повторов.
+reinforces:
+  - L105-rt-retry-cancel
+source: original

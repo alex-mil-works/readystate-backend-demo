@@ -11,9 +11,11 @@ insights:
   - insights/01-lexical-scope.md
   - insights/02-hoisting-and-tdz.md
 
+  - insights/03-case.md
 activities:
   - activities/p01-predict-output.yaml
-  - activities/p02-single-choice.yaml
-  - activities/p03-predict-output.yaml
+  - activities/p02.yaml
+  - activities/p03.yaml
+  - activities/p04.yaml
   - activities/r01-revision.yaml
   - activities/i01-phrasing.yaml

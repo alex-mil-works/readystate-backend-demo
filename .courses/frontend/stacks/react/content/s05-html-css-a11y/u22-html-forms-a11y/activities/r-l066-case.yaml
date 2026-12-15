@@ -1,0 +1,11 @@
+id: r-l066-case
+kind: fix_code
+phase: revision
+prompt: Какой JSX-пропс заменяет HTML-атрибут `for` у `label`?
+starter: ""
+accepted:
+  - htmlFor
+explain: Значение по-прежнему должно совпадать с ID.
+reinforces:
+  - L066-html-labels-focus
+source: original

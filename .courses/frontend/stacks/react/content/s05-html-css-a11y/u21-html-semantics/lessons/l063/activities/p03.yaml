@@ -1,15 +1,20 @@
 id: p03
-kind: single_choice
+kind: select_order
 phase: practice
-prompt: "Расписание модулей: строки и колонки с заголовками. Чем сверстать?"
-options:
+prompt: Соберите ссылку на корзину, у которой имя даёт единственное изображение. Выберите 3 элемента и расставьте их по порядку.
+items:
   - id: a
-    text: table, caption и th
-    correct: true
+    text: '`<a href="/cart">`'
   - id: b
-    text: table без ячеек-заголовков, только td
+    text: '`<img src="cart.svg" alt="Корзина">`'
   - id: c
-    text: div-сетка, потому что table устарела для любых данных
+    text: "`</a>`"
   - id: d
-    text: список img
-explain: Данные со связью «строка–колонка» — таблица. Раскладка страницы — нет.
+    text: '`<img src="cart.svg" alt="">`'
+  - id: e
+    text: "`<span>`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Текстовая альтернатива становится именем ссылки.

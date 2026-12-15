@@ -1,0 +1,11 @@
+id: r-l019-case
+kind: fix_code
+phase: revision
+prompt: Какое поле результата `allSettled` содержит причину отказа? Только имя.
+starter: ""
+accepted:
+  - reason
+explain: У отклонённого элемента есть `status` и `reason`.
+reinforces:
+  - L019-js-promise-combinators
+source: original

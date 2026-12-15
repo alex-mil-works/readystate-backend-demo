@@ -1,0 +1,11 @@
+id: r-l096-case
+kind: fix_code
+phase: revision
+prompt: Какой метод запрашивает метаданные ресурса аналогично GET без тела ответа? Заглавными буквами.
+starter: ""
+accepted:
+  - HEAD
+explain: Он полезен, если содержимое пока не требуется.
+reinforces:
+  - L096-net-http
+source: original

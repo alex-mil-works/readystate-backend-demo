@@ -1,0 +1,22 @@
+id: p02
+kind: predict_output
+phase: practice
+code: |
+  let qty = 1;
+  const cart = { qty };
+  const draft = cart;
+  draft.qty = 2;
+  console.log(qty, cart.qty);
+question: Что напечатает `console.log`?
+choices:
+  - id: one-two
+    text: "`1 2`"
+    correct: true
+  - id: two-two
+    text: "`2 2`"
+  - id: one-one
+    text: "`1 1`"
+  - id: two-one
+    text: "`2 1`"
+explain: |
+  Число `qty` и поле `cart.qty` — разные значения. `draft` ссылается на тот же объект, что и `cart`, поэтому меняется только поле объекта.

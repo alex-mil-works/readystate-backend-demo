@@ -1,0 +1,11 @@
+id: r-l006-case
+kind: fix_code
+phase: revision
+prompt: Чему равна длина `[0, 1, 2].filter(Boolean)`?
+starter: ""
+accepted:
+  - "2"
+explain: Ноль даёт `false`. Такой фильтр опасен, если ноль означает бесплатный товар.
+reinforces:
+  - L006-js-arrays-iteration
+source: original

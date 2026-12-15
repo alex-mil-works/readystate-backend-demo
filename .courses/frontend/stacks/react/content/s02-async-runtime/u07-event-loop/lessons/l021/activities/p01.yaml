@@ -1,0 +1,16 @@
+id: p01
+kind: multi_select
+phase: practice
+prompt: Что верно для `requestAnimationFrame`?
+options:
+  - id: a
+    text: Для следующего кадра нужна новая регистрация
+    correct: true
+  - id: b
+    text: В фоновой вкладке вызовы могут приостанавливаться
+    correct: true
+  - id: c
+    text: Гарантирует интервал ровно 16 мс
+  - id: d
+    text: Сам объединяет все переданные функции в одну
+explain: Частота зависит от устройства и видимости. Каждый запрос одноразовый.

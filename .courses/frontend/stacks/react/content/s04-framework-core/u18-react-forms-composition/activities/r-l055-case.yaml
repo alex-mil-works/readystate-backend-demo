@@ -1,0 +1,11 @@
+id: r-l055-case
+kind: fix_code
+phase: revision
+prompt: Какой пропс вставить вместо пропуска в `<Dialog onClose={close} ___={open} />`, если диалог читает `props.visible`?
+starter: ""
+accepted:
+  - visible
+explain: Имя задаёт контракт дочернего компонента.
+reinforces:
+  - L055-react-composition
+source: original

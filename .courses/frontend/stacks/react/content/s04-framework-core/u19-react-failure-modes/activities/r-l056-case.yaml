@@ -1,0 +1,11 @@
+id: r-l056-case
+kind: fix_code
+phase: revision
+prompt: "Что вернёт `Object.is({ x: 1 }, { x: 1 })`?"
+starter: ""
+accepted:
+  - "false"
+explain: Каждый литерал создаёт свой объект.
+reinforces:
+  - L056-react-memo-stability
+source: original

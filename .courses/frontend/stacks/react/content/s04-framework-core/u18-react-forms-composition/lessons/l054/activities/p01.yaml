@@ -1,16 +1,19 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Кнопка должна сфокусировать соседний input. Где хранить узел?
+prompt: Что разумно хранить в ref без обновления экрана при записи?
 options:
   - id: a
-    text: В ref и вызвать focus в обработчике клика
+    text: ID таймера
     correct: true
   - id: b
-    text: В state, чтобы рендер сам вызвал focus
+    text: Ссылку на DOM-узел
+    correct: true
   - id: c
-    text: В props строки id
+    text: Экземпляр внешнего плеера
+    correct: true
   - id: d
-    text: В key формы
-explain: Фокус — команда узлу, не данные для JSX. Запись в ref не планирует
-  лишний рендер.
+    text: Текст управляемого поля как единственный источник JSX
+  - id: e
+    text: Видимое количество товаров как единственный источник JSX
+explain: Запись в `current` сама не планирует рендер.

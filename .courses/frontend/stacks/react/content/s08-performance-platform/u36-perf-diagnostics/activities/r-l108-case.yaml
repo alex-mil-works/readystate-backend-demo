@@ -1,0 +1,11 @@
+id: r-l108-case
+kind: fix_code
+phase: revision
+prompt: Из 400 мс задачи сортировка занимает 300. Какой это процент? Только число.
+starter: ""
+accepted:
+  - "75"
+explain: 300 делим на 400. Это доля конкретной задачи, а не всей загрузки.
+reinforces:
+  - L108-perf-devtools
+source: original

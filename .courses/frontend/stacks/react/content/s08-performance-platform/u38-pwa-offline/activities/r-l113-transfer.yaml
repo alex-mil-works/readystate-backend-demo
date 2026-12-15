@@ -1,0 +1,11 @@
+id: r-l113-transfer
+kind: fix_code
+phase: revision
+prompt: Какой метод `self` запрашивает пропуск ожидания новой версии Service Worker?
+starter: ""
+accepted:
+  - skipWaiting
+explain: Момент переключения нужно согласовать со страницами старой версии.
+reinforces:
+  - L113-pwa-service-worker
+source: original

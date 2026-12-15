@@ -1,0 +1,11 @@
+id: r-l094-case
+kind: fix_code
+phase: revision
+prompt: Вставьте имя проверки Playwright в `await expect(locator).___()` для ожидания видимости.
+starter: ""
+accepted:
+  - toBeVisible
+explain: Проверка повторяется до успеха или тайм-аута.
+reinforces:
+  - L094-test-e2e-playwright
+source: original

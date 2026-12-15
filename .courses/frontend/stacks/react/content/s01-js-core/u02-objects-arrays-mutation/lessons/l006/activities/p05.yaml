@@ -1,0 +1,8 @@
+id: p05
+kind: fix_code
+phase: practice
+prompt: Заполните имя метода `rows.___(row => row.id)` для преобразования каждой строки в её ID с сохранением длины массива.
+starter: ""
+accepted:
+  - map
+explain: "`map` возвращает массив результатов, `forEach` возвращает `undefined`."

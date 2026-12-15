@@ -1,0 +1,20 @@
+id: p02
+kind: select_order
+phase: practice
+prompt: Соберите тело функции, которая убирает `id` из `row` и возвращает копию остальных полей с обновлённой меткой. Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`const { id, ...fields } = row`"
+  - id: b
+    text: "`const patch = { ...fields, updated: true }`"
+  - id: c
+    text: "`return patch`"
+  - id: d
+    text: "`delete row.id`"
+  - id: e
+    text: "`return row`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Остаток собирает поля в новый объект. Удаление изменило бы исходную строку.

@@ -1,0 +1,8 @@
+id: p04
+kind: fix_code
+phase: practice
+prompt: Что вернёт `Boolean('false')`?
+starter: ""
+accepted:
+  - "true"
+explain: Пустой является только строка нулевой длины.

@@ -1,0 +1,11 @@
+id: r-l021-case
+kind: fix_code
+phase: revision
+prompt: Сколько миллисекунд между кадрами при идеальных 100 Гц?
+starter: ""
+accepted:
+  - "10"
+explain: Секунду делим на 100. На работу JavaScript доступна лишь часть времени.
+reinforces:
+  - L021-js-timers-microtasks-rendering
+source: original

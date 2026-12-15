@@ -1,0 +1,11 @@
+id: r-l083-case
+kind: fix_code
+phase: revision
+prompt: В какое поле package.json обычно помещают тестовый раннер приложения, нужный только разработчикам?
+starter: ""
+accepted:
+  - devDependencies
+explain: Он требуется при разработке и проверках проекта.
+reinforces:
+  - L083-pkg-manifest-semver
+source: original

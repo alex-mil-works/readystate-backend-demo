@@ -1,16 +1,16 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: "Кнопки в шапке: одна слева, одна справа, по вертикали по центру. Что
-  задать контейнеру?"
+prompt: Что относится к главной оси Flexbox?
 options:
   - id: a
-    text: "flex, space-between и align-items: center"
+    text: Распределение свободного пространства через `justify-content`
     correct: true
   - id: b
-    text: block и float на обеих
+    text: Направление из `flex-direction`
+    correct: true
   - id: c
-    text: inline без ширины
+    text: Выравнивание через `align-items`
   - id: d
-    text: только z-index
-explain: Один ряд — flex. Края главной оси — space-between.
+    text: Порядок Tab через `order`
+explain: "`align-items` работает по поперечной оси. Визуальный порядок не меняет DOM."

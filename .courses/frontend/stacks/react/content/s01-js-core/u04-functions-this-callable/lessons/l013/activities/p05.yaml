@@ -1,0 +1,8 @@
+id: p05
+kind: fix_code
+phase: practice
+prompt: "`const add = (a, b) => a + b; const extra = add.bind(null, 5)`. Что вернёт `extra(3)`?"
+starter: ""
+accepted:
+  - "8"
+explain: У стрелки нельзя заменить `this`, но можно зафиксировать первый аргумент.

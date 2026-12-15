@@ -1,0 +1,11 @@
+id: r-l064-transfer
+kind: fix_code
+phase: revision
+prompt: Как называется метатег настройки области просмотра? Введите значение `name`.
+starter: ""
+accepted:
+  - viewport
+explain: Он позволяет задать ширину по устройству.
+reinforces:
+  - L064-html-metadata-enhancement
+source: original

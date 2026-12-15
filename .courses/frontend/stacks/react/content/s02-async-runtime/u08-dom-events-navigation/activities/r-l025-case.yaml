@@ -1,0 +1,11 @@
+id: r-l025-case
+kind: fix_code
+phase: revision
+prompt: Для `?tag=a&tag=b` что вернёт `params.get('tag')` без кавычек?
+starter: ""
+accepted:
+  - a
+explain: Одиночное чтение берёт первое вхождение.
+reinforces:
+  - L025-js-history-navigation
+source: original

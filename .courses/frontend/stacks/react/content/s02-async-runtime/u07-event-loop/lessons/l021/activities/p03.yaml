@@ -1,0 +1,8 @@
+id: p03
+kind: fix_code
+phase: practice
+prompt: Как называется функция отмены запрошенного кадра по его ID?
+starter: ""
+accepted:
+  - cancelAnimationFrame
+explain: Для таймеров и кадров используются разные функции отмены.

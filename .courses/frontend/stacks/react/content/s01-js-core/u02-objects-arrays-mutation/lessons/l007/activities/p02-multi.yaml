@@ -1,0 +1,17 @@
+id: p02
+kind: multi_select
+phase: practice
+prompt: "Пусть `order = { qty: 1, items: [{ qty: 1 }] }` и `const next = { ...order }`. Какие операции изменят данные внутри `order`? Рассматривайте их независимо."
+options:
+  - id: push
+    text: "`next.items.push({ sku: 'bun' })`"
+    correct: true
+  - id: nested
+    text: "`next.items[0].qty = 2`"
+    correct: true
+  - id: qty
+    text: "`next.qty = order.qty + 1`"
+  - id: replace
+    text: "`next.items = order.items.map((item) => ({ ...item, qty: item.qty + 1 }))`"
+explain: |
+  Spread копирует только верхний уровень. Массив и его объекты остаются общими, поэтому `push` и запись `qty` позиции меняют старый заказ. Новое число `next.qty` и новый массив из `map` пишут уже в копию.

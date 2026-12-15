@@ -1,0 +1,11 @@
+id: r-l013-transfer
+kind: fix_code
+phase: revision
+prompt: Заполните метод в `sum.___(null, [2, 3])` для немедленного вызова с двумя числами.
+starter: ""
+accepted:
+  - apply
+explain: "`call` передал бы массив целиком."
+reinforces:
+  - L013-js-arrow-call-bind
+source: original

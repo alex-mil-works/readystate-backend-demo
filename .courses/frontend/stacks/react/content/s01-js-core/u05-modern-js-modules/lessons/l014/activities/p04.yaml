@@ -1,0 +1,8 @@
+id: p04
+kind: fix_code
+phase: practice
+prompt: "Чему равно `({ page: 1, ...{ page: 4 } }).page`?"
+starter: ""
+accepted:
+  - "4"
+explain: Последняя запись с тем же ключом побеждает.

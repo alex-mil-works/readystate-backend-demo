@@ -1,0 +1,11 @@
+id: r-l120-case
+kind: fix_code
+phase: revision
+prompt: Какой метод геолокации отменяет наблюдение, начатое через watchPosition?
+starter: ""
+accepted:
+  - clearWatch
+explain: Ему передают ID наблюдения.
+reinforces:
+  - L120-device-permissions
+source: original

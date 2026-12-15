@@ -1,0 +1,11 @@
+id: r-l040-case
+kind: fix_code
+phase: revision
+prompt: Какой тип поставить вместо `any` на входе валидатора произвольных данных?
+starter: ""
+accepted:
+  - unknown
+explain: Так потребитель обязан подтвердить форму.
+reinforces:
+  - L040-ts-runtime-validation
+source: original

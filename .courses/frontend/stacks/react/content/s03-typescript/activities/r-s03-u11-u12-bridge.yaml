@@ -1,22 +1,26 @@
 id: r-s03-u11-u12-bridge
-kind: single_choice
+kind: select_order
 phase: revision
-prompt: Одна функция читает поле у пользователя и у урока. Как не скатиться в `any`?
-options:
+prompt: Соберите функцию, возвращающую строковый ID любого объекта с обязательным строковым полем id. Выберите 3 элемента и расставьте их по порядку.
+items:
   - id: a
-    text: Generic с constraint на форму, которую реально читают
-    correct: true
+    text: "`function getId<T extends { id: string }>`"
   - id: b
-    text: Два `as any`
+    text: "`(value: T): string {`"
   - id: c
-    text: Вернуть `object`
+    text: "`return value.id }`"
   - id: d
-    text: Перегрузку из десяти `Function`
-explain: Параметр типа сохраняет аргумент, constraint ограничивает чтение.
+    text: "`function getId<T>`"
+  - id: e
+    text: "`(value: unknown): string {`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Ограничение даёт право читать ID и допускает дополнительные поля.
 hints:
-  - title: U11 → U12
-    markdown: "Объектная форма из прошлого юнита становится constraint `T extends {
-      id: string }`."
+  - title: Подсказка
+    markdown: Требуйте от типа только то, что читает функция.
 tags:
   - typescript
 reinforces:

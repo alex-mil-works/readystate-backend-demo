@@ -1,0 +1,8 @@
+id: p04
+kind: fix_code
+phase: practice
+prompt: Вставьте имя метода в `const job = api.save.___(api)`, чтобы выполнить сохранение позже.
+starter: ""
+accepted:
+  - bind
+explain: "`call` и `apply` вызвали бы функцию сразу."

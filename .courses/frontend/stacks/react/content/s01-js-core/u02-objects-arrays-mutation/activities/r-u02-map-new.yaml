@@ -1,0 +1,15 @@
+id: r-u02-map-new
+kind: single_choice
+phase: revision
+reinforces: ['L006-js-arrays-iteration']
+source: original
+prompt: |
+  `cart.items.map(...)` вернул новый массив, но старый список на экране не изменился. Это ошибка?
+options:
+  - id: no
+    text: "Нет. `map` не меняет исходный массив. На экран нужно отдать новый"
+    correct: true
+  - id: yes
+    text: "Да. `map` обязан записать результат обратно в тот же массив"
+explain: |
+  `map` создаёт новый массив. Прежний список останется на экране, пока состояние не начнёт ссылаться на результат.

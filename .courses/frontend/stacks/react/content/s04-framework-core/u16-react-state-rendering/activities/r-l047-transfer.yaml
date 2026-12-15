@@ -1,0 +1,11 @@
+id: r-l047-transfer
+kind: fix_code
+phase: revision
+prompt: При `n = 1` дважды вызвали `setN(x => x * 2)`. Итог?
+starter: ""
+accepted:
+  - "4"
+explain: Каждая функция получает результат предыдущей.
+reinforces:
+  - L047-react-state-snapshot
+source: original

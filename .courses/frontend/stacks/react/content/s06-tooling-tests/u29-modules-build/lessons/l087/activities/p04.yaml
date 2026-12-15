@@ -1,0 +1,16 @@
+id: p04
+kind: ordering
+phase: practice
+prompt: Упорядочьте локальную проверку собранного приложения после изменения base.
+items:
+  - id: a
+    text: Сохранить конфигурацию
+  - id: b
+    text: Запустить `vite build`
+  - id: c
+    text: Открыть сборку через `vite preview`
+answerIds:
+  - a
+  - b
+  - c
+explain: Preview показывает результат сборки. Для публикации нужен подходящий сервер.

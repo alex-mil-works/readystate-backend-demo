@@ -1,0 +1,11 @@
+id: r-l037-transfer
+kind: fix_code
+phase: revision
+prompt: Чем дополнить `___<string, number>` для словаря числовых счётчиков?
+starter: ""
+accepted:
+  - Record
+explain: Первый аргумент задаёт ключи, второй — значения.
+reinforces:
+  - L037-ts-utility-types
+source: original

@@ -1,0 +1,16 @@
+id: p01
+kind: multi_select
+phase: practice
+prompt: Какие выражения фиксируют состав выборки в момент вызова?
+options:
+  - id: a
+    text: "`list.querySelectorAll('li')`"
+    correct: true
+  - id: b
+    text: "`Array.from(list.children)`"
+    correct: true
+  - id: c
+    text: "`list.children`"
+  - id: d
+    text: "`list.getElementsByTagName('li')`"
+explain: Статический NodeList и массив сохраняют состав. Живые коллекции отражают изменения дерева.

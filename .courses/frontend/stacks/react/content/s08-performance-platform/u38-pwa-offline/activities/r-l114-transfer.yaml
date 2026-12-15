@@ -1,0 +1,19 @@
+id: r-l114-transfer
+kind: multi_select
+phase: revision
+prompt: Что предложить при появлении новой версии и наличии черновика?
+options:
+  - id: a
+    text: Сохранить локальную копию
+    correct: true
+  - id: b
+    text: Отложить перезагрузку до подтверждения
+    correct: true
+  - id: c
+    text: Немедленно очистить хранилище
+  - id: d
+    text: Перезагрузить без предупреждения
+explain: Выпуск новой версии не должен лишать пользователя незавершённой работы.
+reinforces:
+  - L114-pwa-install-update
+source: original

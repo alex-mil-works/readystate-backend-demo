@@ -1,0 +1,18 @@
+id: p02
+kind: predict_output
+phase: practice
+code: |
+  console.log(typeof null, Array.isArray(null), Number.isNaN(NaN));
+question: Что напечатает вызов?
+choices:
+  - id: object-false-true
+    text: '`object false true`'
+    correct: true
+  - id: null-false-true
+    text: '`null false true`'
+  - id: object-true-true
+    text: '`object true true`'
+  - id: object-false-false
+    text: '`object false false`'
+explain: |
+  `typeof null` исторически равен `"object"`. `Array.isArray(null)` ложен. `Number.isNaN(NaN)` истинен.

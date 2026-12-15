@@ -1,0 +1,19 @@
+id: p01
+kind: multi_select
+phase: practice
+prompt: Какие вызовы для обычного массива чисел создают новый массив, сохраняя исходный?
+options:
+  - id: a
+    text: "`prices.map(Math.abs)`"
+    correct: true
+  - id: b
+    text: "`prices.filter(n => n > 0)`"
+    correct: true
+  - id: c
+    text: "`prices.slice(1)`"
+    correct: true
+  - id: d
+    text: "`prices.splice(1)`"
+  - id: e
+    text: "`prices.reverse()`"
+explain: "`splice` и `reverse` меняют получателя. Копирование массива само по себе не копирует объекты внутри."

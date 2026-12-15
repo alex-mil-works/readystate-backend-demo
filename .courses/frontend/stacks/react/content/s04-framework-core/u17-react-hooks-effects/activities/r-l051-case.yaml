@@ -1,0 +1,11 @@
+id: r-l051-case
+kind: fix_code
+phase: revision
+prompt: Сколько активных подписок останется после «подключить → очистить → подключить», если каждая очистка снимает ровно свою подписку?
+starter: ""
+accepted:
+  - "1"
+explain: Проверочный цикл помогает выявить утечки.
+reinforces:
+  - L051-react-effects-cleanup
+source: original

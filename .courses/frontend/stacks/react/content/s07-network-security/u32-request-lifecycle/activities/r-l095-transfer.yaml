@@ -1,0 +1,11 @@
+id: r-l095-transfer
+kind: fix_code
+phase: revision
+prompt: Что вернёт `new URL('https://shop.example/cart#pay').hash`? Включите начальный символ.
+starter: ""
+accepted:
+  - "#pay"
+explain: Свойство hash сохраняет решётку у непустого фрагмента.
+reinforces:
+  - L095-net-url-to-server
+source: original

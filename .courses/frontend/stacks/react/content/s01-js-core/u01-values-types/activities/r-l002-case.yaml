@@ -1,0 +1,11 @@
+id: r-l002-case
+kind: fix_code
+phase: revision
+prompt: В поле пришло `new String("42")`. Что вернёт `typeof`? Введите без кавычек.
+starter: ""
+accepted:
+  - object
+explain: Конструктор создаёт объект-обёртку. Строковый примитив дал бы `string`.
+reinforces:
+  - L002-js-typeof-primitives
+source: original

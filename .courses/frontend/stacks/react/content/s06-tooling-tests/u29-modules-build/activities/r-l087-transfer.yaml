@@ -1,0 +1,11 @@
+id: r-l087-transfer
+kind: fix_code
+phase: revision
+prompt: Какая подкоманда Vite предназначена для локального просмотра уже готовой сборки?
+starter: ""
+accepted:
+  - preview
+explain: Она не заменяет предварительный build.
+reinforces:
+  - L087-mod-vite
+source: original

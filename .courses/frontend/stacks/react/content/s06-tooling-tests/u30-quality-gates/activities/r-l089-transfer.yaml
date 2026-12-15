@@ -1,0 +1,11 @@
+id: r-l089-transfer
+kind: fix_code
+phase: revision
+prompt: Какой флаг ESLint применяет доступные автоматические исправления?
+starter: ""
+accepted:
+  - --fix
+explain: Результат стоит просмотреть. Не все нарушения исправимы автоматически.
+reinforces:
+  - L089-qa-eslint-prettier
+source: original

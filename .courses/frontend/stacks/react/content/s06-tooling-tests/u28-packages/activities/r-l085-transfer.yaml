@@ -1,0 +1,11 @@
+id: r-l085-transfer
+kind: fix_code
+phase: revision
+prompt: Какое имя у стандартного манифеста npm-пакета?
+starter: ""
+accepted:
+  - package.json
+explain: Манифест задаёт требования, а локфайл фиксирует разрешение зависимостей.
+reinforces:
+  - L085-pkg-lock-supply
+source: original

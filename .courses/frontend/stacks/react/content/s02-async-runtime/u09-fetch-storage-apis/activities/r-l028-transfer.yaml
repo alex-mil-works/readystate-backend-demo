@@ -1,0 +1,11 @@
+id: r-l028-transfer
+kind: fix_code
+phase: revision
+prompt: Какое строковое значение `visibilityState` соответствует видимой странице? Без кавычек.
+starter: ""
+accepted:
+  - visible
+explain: Видимость и фокус окна могут различаться.
+reinforces:
+  - L028-js-capability-apis
+source: original

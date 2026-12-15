@@ -1,0 +1,11 @@
+id: r-l067-transfer
+kind: fix_code
+phase: revision
+prompt: Что задаёт имя через ссылку на уже видимый заголовок? Имя атрибута ARIA.
+starter: ""
+accepted:
+  - aria-labelledby
+explain: Значение указывает на элементы с текстом имени.
+reinforces:
+  - L067-html-aria-when
+source: original

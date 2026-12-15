@@ -1,0 +1,26 @@
+id: r-l051-transfer
+kind: select_order
+phase: revision
+prompt: Соберите эффект с корректной отпиской для импортированных `bus` и `handle`. Выберите 4 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`useEffect(() => {`"
+  - id: b
+    text: "`bus.on('save', handle)`"
+  - id: c
+    text: "`return () => bus.off('save', handle)`"
+  - id: d
+    text: "`}, [])`"
+  - id: e
+    text: "`return bus.off('save', handle)`"
+  - id: f
+    text: "`bus.off('save', () => handle())`"
+answerIds:
+  - a
+  - b
+  - c
+  - d
+explain: Возвращается функция очистки. Снятие подписки требует той же ссылки на обработчик.
+reinforces:
+  - L051-react-effects-cleanup
+source: original

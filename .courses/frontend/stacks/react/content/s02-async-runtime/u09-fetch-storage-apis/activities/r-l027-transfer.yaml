@@ -1,0 +1,11 @@
+id: r-l027-transfer
+kind: fix_code
+phase: revision
+prompt: В каких единицах измеряется `File.size`? Введите английское название во множественном числе.
+starter: ""
+accepted:
+  - bytes
+explain: Размер в байтах не равен числу символов текста.
+reinforces:
+  - L027-js-storage-blobs
+source: original

@@ -1,0 +1,11 @@
+id: r-l026-transfer
+kind: fix_code
+phase: revision
+prompt: Какой метод `AbortController` отменяет запрос?
+starter: ""
+accepted:
+  - abort
+explain: Отменённый сигнал нельзя повторно использовать для нового запроса.
+reinforces:
+  - L026-js-fetch-abort
+source: original

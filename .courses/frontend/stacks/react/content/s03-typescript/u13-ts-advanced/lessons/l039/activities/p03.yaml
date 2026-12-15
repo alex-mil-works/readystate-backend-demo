@@ -1,17 +1,18 @@
 id: p03
-kind: single_choice
+kind: select_order
 phase: practice
-prompt: "Что делает предикат `function isCircle(s: Shape): s is Extract<Shape, {
-  kind: 'circle' }>`?"
-options:
+prompt: Соберите проверку таблицы подписей для двух состояний без утверждения типа. Выберите 3 элемента и расставьте их по порядку.
+items:
   - id: a
-    text: В `if (isCircle(s))` компилятор сужает `s` до circle
-    correct: true
+    text: "`const labels =`"
   - id: b
-    text: Меняет значение `s` в runtime на круг
+    text: "`{ ok: 'Готово', error: 'Ошибка' }`"
   - id: c
-    text: Запрещает switch
+    text: "`satisfies Record<State['kind'], string>`"
   - id: d
-    text: Превращает Shape в `any`
-explain: Type predicate — подсказка компилятору о результате проверки. Саму
-  проверку пишете вы.
+    text: "`as any`"
+answerIds:
+  - a
+  - b
+  - c
+explain: "`satisfies` проверит ключи и тип значений."

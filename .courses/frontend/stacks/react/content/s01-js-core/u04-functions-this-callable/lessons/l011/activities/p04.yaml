@@ -1,0 +1,16 @@
+id: p04
+kind: ordering
+phase: practice
+prompt: Упорядочьте вычисления в `render(format(total(cart)))` после разрешения имён функций.
+items:
+  - id: a
+    text: Получить сумму корзины
+  - id: b
+    text: Преобразовать сумму в строку
+  - id: c
+    text: Передать строку на отрисовку
+answerIds:
+  - a
+  - b
+  - c
+explain: Каждый внешний вызов ждёт значение своего аргумента.

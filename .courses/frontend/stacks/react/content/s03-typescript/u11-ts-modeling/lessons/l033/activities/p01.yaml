@@ -1,15 +1,16 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Как описать обработчик, которому передают id строки?
+prompt: "При строгой проверке какие обработчики подходят для `(value: string) => void`?"
 options:
   - id: a
-    text: "`(id: string) => void`"
+    text: "`() => {}`"
     correct: true
   - id: b
-    text: "`Function`"
+    text: "`value => console.log(value.length)`"
+    correct: true
   - id: c
-    text: "`() => any`"
+    text: "`(n: number) => {}`"
   - id: d
-    text: "`(id: any) => any`"
-explain: "`Function` и `any` стирают контракт. Вызывающий код перестаёт проверяться."
+    text: "`(s: string, id: number) => {}`"
+explain: Игнорировать аргумент можно. Требовать дополнительный обязательный параметр нельзя.

@@ -1,0 +1,11 @@
+id: r-l065-case
+kind: fix_code
+phase: revision
+prompt: Что вставить в `<input type="___">` для нативной проверки формата электронной почты?
+starter: ""
+accepted:
+  - email
+explain: Для запрета пустого значения нужен также required.
+reinforces:
+  - L065-html-native-forms
+source: original

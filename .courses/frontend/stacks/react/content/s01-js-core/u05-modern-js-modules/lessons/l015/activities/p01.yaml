@@ -1,0 +1,19 @@
+id: p01
+kind: multi_select
+phase: practice
+prompt: Какие пары займут один ключ в `Map` при двух записях?
+options:
+  - id: a
+    text: "`NaN` и `NaN`"
+    correct: true
+  - id: b
+    text: "`-0` и `+0`"
+    correct: true
+  - id: c
+    text: Две ссылки на один объект
+    correct: true
+  - id: d
+    text: "`1` и `'1'`"
+  - id: e
+    text: Два вызова `Symbol('id')`
+explain: Для ключей действует SameValueZero. Типы не приводятся, каждый вызов `Symbol` создаёт новое значение.

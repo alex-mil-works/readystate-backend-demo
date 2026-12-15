@@ -11,9 +11,11 @@ insights:
   - insights/01-own-vs-inherited.md
   - insights/02-dot-vs-bracket.md
 
+  - insights/03-case.md
 activities:
-  - activities/p01-single-choice.yaml
+  - activities/p01.yaml
   - activities/p02-predict-output.yaml
-  - activities/p03-single-choice.yaml
+  - activities/p03.yaml
+  - activities/p04.yaml
   - activities/r01-revision.yaml
   - activities/i01-phrasing.yaml

@@ -1,0 +1,11 @@
+id: r-l012-case
+kind: fix_code
+phase: revision
+prompt: "`const x = { n: 2, read() { return this.n } }; const y = { n: 5, read: x.read }`. Чему равно `y.read()`?"
+starter: ""
+accepted:
+  - "5"
+explain: Получатель при вызове — `y`.
+reinforces:
+  - L012-js-this-binding
+source: original

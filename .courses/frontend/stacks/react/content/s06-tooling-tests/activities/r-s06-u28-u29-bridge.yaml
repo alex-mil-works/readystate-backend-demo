@@ -1,22 +1,25 @@
 id: r-s06-u28-u29-bridge
-kind: single_choice
+kind: multi_select
 phase: revision
-prompt: Сборка на CI собрала другой граф, чем у автора. Что проверить первым?
+prompt: На CI собрался другой граф зависимостей. Что сравнить с локальным запуском?
 options:
   - id: a
-    text: Тот ли менеджер и не переписан ли лок при установке
+    text: Менеджер и его версию
     correct: true
   - id: b
-    text: Цвет кнопки в CSS
+    text: Содержимое локфайла
+    correct: true
   - id: c
-    text: Число коммитов в reflog
+    text: Режим установки в CI
+    correct: true
   - id: d
-    text: Только Prettier
-explain: Бандлер видит то, что установка положила в дерево.
+    text: Только текст главного заголовка
+  - id: e
+    text: Только список расширений редактора
+explain: Разные версии инструментов и пересчёт графа могут повлиять на сборку.
 hints:
-  - title: U28 → U29
-    markdown: Один установщик и замороженный лок. Иначе Vite или Rollup идут по
-      другому графу.
+  - title: Подсказка
+    markdown: Начните с воспроизведения установки.
 tags:
   - tooling
 reinforces:

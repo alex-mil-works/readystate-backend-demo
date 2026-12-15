@@ -1,0 +1,9 @@
+id: r01
+kind: fix_code
+phase: revision
+prompt: |
+  Какую строку вернёт `typeof null`? Введите её без кавычек.
+starter: ""
+accepted: ["object"]
+explain: |
+  `typeof null` исторически равен строке `object`. Для пустого поля формы сравнивайте с `null` через `===`.

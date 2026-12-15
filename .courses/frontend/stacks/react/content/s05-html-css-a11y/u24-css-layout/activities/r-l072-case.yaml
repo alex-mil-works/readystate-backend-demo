@@ -1,0 +1,11 @@
+id: r-l072-case
+kind: fix_code
+phase: revision
+prompt: Сколько вертикальных линий ограничивают три колонки в простой сетке?
+starter: ""
+accepted:
+  - "4"
+explain: Между крайними линиями три интервала.
+reinforces:
+  - L072-css-grid
+source: original

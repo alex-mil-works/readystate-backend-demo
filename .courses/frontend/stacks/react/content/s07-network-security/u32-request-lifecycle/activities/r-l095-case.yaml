@@ -1,0 +1,11 @@
+id: r-l095-case
+kind: fix_code
+phase: revision
+prompt: Какой стандартный порт HTTPS используется без явного указания в URL? Число.
+starter: ""
+accepted:
+  - "443"
+explain: Это порт по умолчанию для схемы https.
+reinforces:
+  - L095-net-url-to-server
+source: original

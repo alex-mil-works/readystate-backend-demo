@@ -1,0 +1,19 @@
+id: p02
+kind: multi_select
+phase: practice
+prompt: "`class Cart { items = []; add(x) { this.items.push(x) } }`. Создали `a` и `b` через `new Cart()`. Что верно?"
+options:
+  - id: a
+    text: "`a.add === b.add`"
+    correct: true
+  - id: b
+    text: "`a.items !== b.items`"
+    correct: true
+  - id: c
+    text: "`a instanceof Cart`"
+    correct: true
+  - id: d
+    text: "`Object.hasOwn(a, 'add')`"
+  - id: e
+    text: "`a === b`"
+explain: Метод общий в прототипе, поле инициализируется при каждом создании экземпляра.

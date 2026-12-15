@@ -1,0 +1,11 @@
+id: r-l090-case
+kind: fix_code
+phase: revision
+prompt: Как называется Git-хук, который запускается перед созданием коммита и часто проверяет подготовленные файлы?
+starter: ""
+accepted:
+  - pre-commit
+explain: Локальная проверка ускоряет обратную связь, централизованная остаётся нужна.
+reinforces:
+  - L090-qa-check-loop
+source: original

@@ -1,16 +1,18 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Что поставить на результат `await response.json()`, если хотите поймать
-  кривой payload?
+prompt: Какие значения пройдут `typeof x === 'number' && Number.isFinite(x)`?
 options:
   - id: a
-    text: "`unknown`, затем парсер в `User`"
+    text: "`0`"
     correct: true
   - id: b
-    text: "`as User` сразу в `setState`"
+    text: "`-3`"
+    correct: true
   - id: c
-    text: "`any` и чтение полей"
+    text: "`NaN`"
   - id: d
-    text: "`never`"
-explain: Утверждение не смотрит на JSON. Парсер смотрит.
+    text: "`'20'`"
+  - id: e
+    text: "`Infinity`"
+explain: Проверка отсеивает строки и неограниченные значения, но допускает отрицательные числа.

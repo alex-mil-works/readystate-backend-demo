@@ -1,0 +1,11 @@
+id: r-l022-case
+kind: fix_code
+phase: revision
+prompt: Чему равна суммарная длительность четырёх синхронных частей по 20 мс без пауз, в мс?
+starter: ""
+accepted:
+  - "80"
+explain: Вызовы внутри одной задачи не дают браузеру паузу.
+reinforces:
+  - L022-js-long-tasks-raf
+source: original

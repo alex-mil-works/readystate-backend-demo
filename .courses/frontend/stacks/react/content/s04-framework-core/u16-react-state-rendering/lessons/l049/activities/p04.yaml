@@ -1,0 +1,8 @@
+id: p04
+kind: fix_code
+phase: practice
+prompt: "В `setRows(prev => prev.___(r => r.id === id ? { ...r, qty } : r))` заполните метод преобразования без смены длины."
+starter: ""
+accepted:
+  - map
+explain: Получаем новый массив, а остальные элементы остаются прежними.

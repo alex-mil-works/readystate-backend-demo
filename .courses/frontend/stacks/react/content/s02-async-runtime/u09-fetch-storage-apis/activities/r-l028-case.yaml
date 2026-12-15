@@ -1,0 +1,11 @@
+id: r-l028-case
+kind: fix_code
+phase: revision
+prompt: Какое событие документа сообщает о смене видимости страницы?
+starter: ""
+accepted:
+  - visibilitychange
+explain: Проверяйте состояние заново внутри обработчика.
+reinforces:
+  - L028-js-capability-apis
+source: original

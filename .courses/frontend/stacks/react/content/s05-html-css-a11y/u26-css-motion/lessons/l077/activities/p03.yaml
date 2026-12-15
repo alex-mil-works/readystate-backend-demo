@@ -1,15 +1,16 @@
 id: p03
-kind: single_choice
+kind: ordering
 phase: practice
-prompt: Индикатор должен пройти три разных поворота по кругу. Что ближе?
-options:
+prompt: Расположите события завершившегося перехода без отмены и с положительной задержкой.
+items:
   - id: a
-    text: keyframes
-    correct: true
+    text: "`transitionrun`"
   - id: b
-    text: один transition на color
+    text: "`transitionstart`"
   - id: c
-    text: смена title
-  - id: d
-    text: "overflow: auto"
-explain: Две точки закрывает transition. Сценарий из нескольких — keyframes.
+    text: "`transitionend`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Создание перехода предшествует началу активного изменения после задержки.

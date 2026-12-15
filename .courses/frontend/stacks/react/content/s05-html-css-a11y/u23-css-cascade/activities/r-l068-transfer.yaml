@@ -1,0 +1,11 @@
+id: r-l068-transfer
+kind: fix_code
+phase: revision
+prompt: При `@layer base, theme;` в каком из этих слоёв сильнее обычный авторский стиль?
+starter: ""
+accepted:
+  - theme
+explain: Приоритет слоя сравнивается до специфичности.
+reinforces:
+  - L068-css-cascade-specificity
+source: original

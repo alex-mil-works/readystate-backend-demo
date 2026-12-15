@@ -1,0 +1,8 @@
+id: p05
+kind: fix_code
+phase: practice
+prompt: Чему равна `tail.length` после `const [, ...tail] = [3, 4, 5]`?
+starter: ""
+accepted:
+  - "2"
+explain: Первый элемент пропущен, оставшиеся два собираются в массив.

@@ -1,16 +1,18 @@
 id: p03
-kind: single_choice
+kind: select_order
 phase: practice
-prompt: "Почему после `if (typeof user === 'string') return` параметр `user:
-  string | Box` внизу функции уже `Box`?"
-options:
+prompt: Соберите обработку входа с типом строка или число. Строки нужно обрезать, числа округлять. Выберите 3 элемента и расставьте их по порядку.
+items:
   - id: a
-    text: Строковая ветка вышла, в оставшемся коде string исключён
-    correct: true
+    text: "`if (typeof id === 'string') {`"
   - id: b
-    text: "`return` не влияет на типы"
+    text: "`return id.trim() }`"
   - id: c
-    text: Тип стал `never`
+    text: "`return id.toFixed(0)`"
   - id: d
-    text: TypeScript сужает только `switch`
-explain: Ранний выход убирает вариант из union в последующем коде.
+    text: "`return id.trim()`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Ранний выход из строковой ветки оставляет число.

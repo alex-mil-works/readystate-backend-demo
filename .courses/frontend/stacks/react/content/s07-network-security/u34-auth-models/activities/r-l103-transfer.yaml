@@ -1,0 +1,11 @@
+id: r-l103-transfer
+kind: fix_code
+phase: revision
+prompt: Как называется область доступа, включающая OIDC в запрос авторизации? Строчными буквами.
+starter: ""
+accepted:
+  - openid
+explain: Эта область отличает запрос OpenID Connect.
+reinforces:
+  - L103-auth-oauth
+source: original

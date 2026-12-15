@@ -1,0 +1,11 @@
+id: r-l071-case
+kind: fix_code
+phase: revision
+prompt: Контейнер оставил 300 px. У двух элементов рост 1 и 2, база нулевая, ограничений нет. Сколько пикселей получит второй?
+starter: ""
+accepted:
+  - "200"
+explain: Ему достанутся две трети остатка.
+reinforces:
+  - L071-css-flexbox
+source: original

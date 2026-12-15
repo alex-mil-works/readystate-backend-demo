@@ -1,0 +1,20 @@
+id: p04
+kind: select_order
+phase: practice
+prompt: Соберите объявление и использование переменной цвета в CSS. Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`:root { --ink: navy; }`"
+  - id: b
+    text: "`.label {`"
+  - id: c
+    text: "`color: var(--ink); }`"
+  - id: d
+    text: "`color: $ink; }`"
+  - id: e
+    text: "`.label(ink)`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Сначала задаём токен на корне, затем читаем его внутри правила.

@@ -1,0 +1,8 @@
+id: p04
+kind: fix_code
+phase: practice
+prompt: Какое свойство `Node` вставить в `node.___ = message` для задания простого текста без HTML-парсинга?
+starter: ""
+accepted:
+  - textContent
+explain: Текст не разбирается как набор тегов.

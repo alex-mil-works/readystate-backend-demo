@@ -1,24 +1,26 @@
 id: r-s02-u07-u08-bridge
-kind: single_choice
+kind: multi_select
 phase: revision
-tags: [long-task, events]
-reinforces: ['L022-js-long-tasks-raf', 'L024-js-events-delegation']
-source: original
-prompt: |
-  Пока идёт синхронный цикл, пользователь кликнул кнопку. Когда выполнится слушатель `click`?
+prompt: Клик ожидает во время длинного синхронного расчёта. Что может сократить задержку следующих кликов?
 options:
   - id: a
-    text: После возврата из цикла — клик это task, она не вклинивается в стек
+    text: Перенести тяжёлый расчёт без DOM в Worker
     correct: true
   - id: b
-    text: Сразу, события обходят event loop
+    text: Разбить работу на короткие задачи с паузами
+    correct: true
   - id: c
-    text: В ближайшей микрозадаче, наравне с `then`
+    text: Запустить расчёт в одном обработчике промиса
   - id: d
-    text: Клик теряется, если цикл длиннее 16 мс
-explain: |
-  Слушатель DOM не вытесняет текущую функцию. Long task задерживает и жест, и всплытие.
+    text: Перевесить тот же обработчик с кнопки на родителя
+explain: Делегирование не освобождает основной поток. Большая микрозадача тоже задержит ввод.
 hints:
-  - title: U07 → U08
-    markdown: |
-      Событие попадает в очередь tasks. Пока стек занят, неважны ни bubble, ни делегирование — слушатель ещё не вызван.
+  - title: Подсказка
+    markdown: Событию нужна возможность начать следующую задачу.
+tags:
+  - long-task
+  - events
+reinforces:
+  - L022-js-long-tasks-raf
+  - L024-js-events-delegation
+source: original

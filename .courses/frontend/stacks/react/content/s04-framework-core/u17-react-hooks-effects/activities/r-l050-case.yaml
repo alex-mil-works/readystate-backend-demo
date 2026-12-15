@@ -1,0 +1,11 @@
+id: r-l050-case
+kind: fix_code
+phase: revision
+prompt: Исходно 3. После `setN(x => x + 1); setN(6)` какой итог?
+starter: ""
+accepted:
+  - "6"
+explain: Последней стоит полная замена.
+reinforces:
+  - L050-react-state-hooks
+source: original

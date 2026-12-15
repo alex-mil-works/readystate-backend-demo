@@ -1,0 +1,12 @@
+id: r-l100-case
+kind: fix_code
+phase: revision
+prompt: Как сокращается Subresource Integrity? Латинские буквы.
+starter: ""
+accepted:
+  - SRI
+  - sri
+explain: Механизм проверяет соответствие конкретной версии файла ожидаемому хешу.
+reinforces:
+  - L100-sec-https-supply
+source: original

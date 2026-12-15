@@ -1,0 +1,11 @@
+id: r-u04-second-form
+kind: fix_code
+phase: revision
+reinforces: ['L011-js-function-forms']
+source: original
+prompt: |
+  Как называется выражение `const save = function () {}` по-английски, одним словом в нижнем регистре: declaration или expression?
+starter: ""
+accepted: ["expression"]
+explain: |
+  Функция в позиции значения — function expression. Объявление `function save() {}` было бы declaration.

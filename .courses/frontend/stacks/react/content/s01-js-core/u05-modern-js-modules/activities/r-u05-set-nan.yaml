@@ -1,0 +1,15 @@
+id: r-u05-set-nan
+kind: single_choice
+phase: revision
+reinforces: ['L015-js-map-set-symbol']
+source: original
+prompt: |
+  `new Set([NaN, NaN]).size` равно 1. Какое сравнение использует `Set`?
+options:
+  - id: zero
+    text: "SameValueZero: два `NaN` совпадают, `+0` и `-0` тоже"
+    correct: true
+  - id: strict
+    text: "Строгое `===`, поэтому второй `NaN` тоже должен был сохраниться"
+explain: |
+  `Set` и ключи `Map` сравниваются по SameValueZero. Это не `===`: `NaN === NaN` ложно, а в `Set` остаётся один `NaN`.

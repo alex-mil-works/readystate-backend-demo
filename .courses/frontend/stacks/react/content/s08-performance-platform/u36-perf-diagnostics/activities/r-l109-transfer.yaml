@@ -1,0 +1,12 @@
+id: r-l109-transfer
+kind: fix_code
+phase: revision
+prompt: Какой английский термин на R в RAIL относится к отклику на действие пользователя?
+starter: ""
+accepted:
+  - Response
+  - response
+explain: Модель разделяет отклик, анимацию, простой и загрузку.
+reinforces:
+  - L109-perf-budgets
+source: original

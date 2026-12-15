@@ -1,0 +1,11 @@
+id: r-l029-transfer
+kind: fix_code
+phase: revision
+prompt: Какой результат даст `typeof (null as any)` без кавычек?
+starter: ""
+accepted:
+  - object
+explain: Оператор выполняется по правилам JavaScript.
+reinforces:
+  - L029-ts-compile-boundary
+source: original

@@ -1,0 +1,11 @@
+id: r-l062-case
+kind: fix_code
+phase: revision
+prompt: Какой уровень заголовка у прямого подраздела `h2` при последовательной иерархии? Цифра.
+starter: ""
+accepted:
+  - "3"
+explain: Новый уровень глубже на единицу.
+reinforces:
+  - L062-html-landmarks
+source: original

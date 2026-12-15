@@ -1,0 +1,11 @@
+id: r-l077-transfer
+kind: fix_code
+phase: revision
+prompt: Какое свойство с диапазоном от 0 до 1 используют для плавного изменения непрозрачности?
+starter: ""
+accepted:
+  - opacity
+explain: Изменение прозрачности не убирает элемент из потока.
+reinforces:
+  - L077-css-transitions
+source: original

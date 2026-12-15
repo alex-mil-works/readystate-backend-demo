@@ -1,0 +1,20 @@
+id: p04
+kind: select_order
+phase: practice
+prompt: Соберите нативную кнопку раскрытия для открытого блока `id="info"`. Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: '`<button type="button"`'
+  - id: b
+    text: '`aria-expanded="true" aria-controls="info">`'
+  - id: c
+    text: "`Подробности</button>`"
+  - id: d
+    text: '`aria-hidden="true">`'
+  - id: e
+    text: '`aria-expanded="false">`'
+answerIds:
+  - a
+  - b
+  - c
+explain: Кнопка доступна, состояние совпадает с видимым блоком.

@@ -1,0 +1,12 @@
+id: r-l097-case
+kind: fix_code
+phase: revision
+prompt: Какой заголовок запроса передаёт сохранённый ETag для условного GET?
+starter: ""
+accepted:
+  - If-None-Match
+  - if-none-match
+explain: Если текущая версия совпала, сервер может вернуть 304.
+reinforces:
+  - L097-net-cache-reuse
+source: original

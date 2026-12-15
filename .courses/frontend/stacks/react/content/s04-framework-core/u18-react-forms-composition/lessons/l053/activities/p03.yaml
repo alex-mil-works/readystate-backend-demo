@@ -1,16 +1,20 @@
 id: p03
-kind: single_choice
+kind: select_order
 phase: practice
-prompt: Когда уместен defaultValue, а не value?
-options:
+prompt: Соберите обработку отправки формы без навигации. Отмена должна предшествовать чтению данных. Выберите 3 элемента и расставьте их по порядку.
+items:
   - id: a
-    text: Редкий черновик, который React не должен контролировать каждый символ
-    correct: true
+    text: "`function submit(e) { e.preventDefault()`"
   - id: b
-    text: Когда текст надо сбрасывать из props каждый рендер
+    text: "`const data = new FormData(e.currentTarget)`"
   - id: c
-    text: "Всегда: value устарел"
+    text: "`save(data) }`"
   - id: d
-    text: Только для чекбокса
-explain: Неконтролируемое поле хранит текст в DOM. Сброс тогда делают новым key,
-  а не пустым value.
+    text: "`location.reload()`"
+  - id: e
+    text: "`save(e.target.value) }`"
+answerIds:
+  - a
+  - b
+  - c
+explain: На событии отправки `currentTarget` указывает на форму. FormData использует имена полей.

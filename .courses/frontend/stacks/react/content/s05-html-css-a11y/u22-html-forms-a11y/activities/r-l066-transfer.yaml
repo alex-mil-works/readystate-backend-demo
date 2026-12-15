@@ -1,0 +1,11 @@
+id: r-l066-transfer
+kind: fix_code
+phase: revision
+prompt: Какой отрицательный tabindex обычно ставят у заголовка для программного фокуса без добавления в последовательность Tab? Введите число.
+starter: ""
+accepted:
+  - "-1"
+explain: Это полезно для фокусировки заголовка при навигации.
+reinforces:
+  - L066-html-labels-focus
+source: original

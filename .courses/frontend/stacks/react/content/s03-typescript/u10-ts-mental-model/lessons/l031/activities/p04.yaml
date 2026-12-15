@@ -1,0 +1,8 @@
+id: p04
+kind: fix_code
+phase: practice
+prompt: Что выведет `typeof undefined`? Без кавычек.
+starter: ""
+accepted:
+  - undefined
+explain: Это строка с именем типа, а не значение `undefined`.

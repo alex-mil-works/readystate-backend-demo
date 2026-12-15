@@ -1,0 +1,20 @@
+id: p04
+kind: select_order
+phase: practice
+prompt: Соберите нативную форму поиска. Поле расположено перед кнопкой. Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: '`<form action="/search" method="get">`'
+  - id: b
+    text: '`<label>Поиск <input name="q"></label>`'
+  - id: c
+    text: "`<button>Найти</button></form>`"
+  - id: d
+    text: '`<input id="q">`'
+  - id: e
+    text: '`<button type="button">Найти</button></form>`'
+answerIds:
+  - a
+  - b
+  - c
+explain: Нужны имя поля и отправляющая кнопка.

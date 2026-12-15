@@ -1,0 +1,11 @@
+id: r-l076-transfer
+kind: fix_code
+phase: revision
+prompt: Какой цвет даст `var(--ink, navy)`, если `--ink` нигде не определена?
+starter: ""
+accepted:
+  - navy
+explain: Используется запасное значение.
+reinforces:
+  - L076-css-tooling-boundaries
+source: original

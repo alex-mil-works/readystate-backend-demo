@@ -1,0 +1,21 @@
+id: r-l036-case
+kind: select_order
+phase: revision
+prompt: Соберите сигнатуру функции чтения свойства по допустимому ключу. Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`declare function read<T,`"
+  - id: b
+    text: "`K extends keyof T>`"
+  - id: c
+    text: "`(obj: T, key: K): T[K]`"
+  - id: d
+    text: "`K extends T>`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Ключ ограничен именами свойств, результат индексируется им.
+reinforces:
+  - L036-ts-keyof-mapped
+source: original

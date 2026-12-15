@@ -1,0 +1,19 @@
+id: p04
+kind: ordering
+phase: practice
+prompt: Расположите этапы Authorization Code с PKCE.
+items:
+  - id: a
+    text: Создать verifier и вычислить challenge
+  - id: b
+    text: Начать авторизацию с challenge
+  - id: c
+    text: Получить код и проверить связь с запросом
+  - id: d
+    text: Обменять код с исходным verifier
+answerIds:
+  - a
+  - b
+  - c
+  - d
+explain: При обмене сервер сопоставляет доказательство с начатым запросом.

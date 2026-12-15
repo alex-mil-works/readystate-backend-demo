@@ -1,0 +1,11 @@
+id: r-u05-default-name
+kind: fix_code
+phase: revision
+reinforces: ['L014-js-destructuring-spread']
+source: original
+prompt: |
+  В `const { qty = 1 } = order` поле `qty` отсутствует. Какое число получит `qty`? Введите его.
+starter: ""
+accepted: ["1"]
+explain: |
+  Значение по умолчанию при деструктуризации подставляется, когда свойства нет или оно `undefined`.

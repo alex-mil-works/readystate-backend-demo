@@ -1,15 +1,20 @@
 id: p03
-kind: single_choice
+kind: select_order
 phase: practice
-prompt: Где ещё прочитать ту же настройку, если движение запускает скрипт?
-options:
+prompt: Соберите правило, отключающее анимацию уведомления при запросе на уменьшение движения. Выберите 3 элемента и расставьте их по порядку.
+items:
   - id: a
-    text: matchMedia в JS и не стартовать лишний цикл
-    correct: true
+    text: "`@media (prefers-reduced-motion: reduce) {`"
   - id: b
-    text: Только в title
+    text: "`.toast {`"
   - id: c
-    text: В alt картинки
+    text: "`animation: none; } }`"
   - id: d
-    text: Её нельзя прочитать из скрипта
-explain: CSS-медиа не останавливает requestAnimationFrame само.
+    text: "`@media (prefers-reduced-motion: no-preference) {`"
+  - id: e
+    text: "`display: none; } }`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Отключаем эффект, сохраняя само сообщение.

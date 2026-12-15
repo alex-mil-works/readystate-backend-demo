@@ -1,0 +1,13 @@
+id: p03
+kind: fix_code
+phase: practice
+prompt: |
+  Сколько разных объектов с полем `items` существует после этих строк? Введите целое число.
+code: |
+  const cart = { items: ['tea'] };
+  const draft = cart;
+  draft.items.push('bun');
+starter: ""
+accepted: ["1"]
+explain: |
+  `draft` и `cart` — один объект. `push` дописывает строку в тот же массив и не создаёт вторую корзину.

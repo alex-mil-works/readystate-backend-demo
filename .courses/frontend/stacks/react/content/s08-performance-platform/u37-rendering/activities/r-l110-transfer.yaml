@@ -1,0 +1,19 @@
+id: r-l110-transfer
+kind: multi_select
+phase: revision
+prompt: Какие данные разумно передать для воспроизводимого первого рендера?
+options:
+  - id: a
+    text: Выбранную сервером локаль
+    correct: true
+  - id: b
+    text: Снимок показанного списка заказов без закрытых полей
+    correct: true
+  - id: c
+    text: Секрет подписи серверной сессии
+  - id: d
+    text: Новый случайный ID, созданный отдельно на клиенте
+explain: Первый рендер использует общие данные. Всё отправленное в браузер доступно клиенту.
+reinforces:
+  - L110-render-csr-ssr
+source: original

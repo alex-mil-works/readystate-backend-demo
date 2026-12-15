@@ -1,0 +1,11 @@
+id: r-l114-case
+kind: fix_code
+phase: revision
+prompt: Как называется логическое свойство `navigator`, которое даёт подсказку о подключении, но не гарантирует доступность API?
+starter: ""
+accepted:
+  - onLine
+explain: Запрос к конкретному серверу всё ещё может завершиться ошибкой.
+reinforces:
+  - L114-pwa-install-update
+source: original

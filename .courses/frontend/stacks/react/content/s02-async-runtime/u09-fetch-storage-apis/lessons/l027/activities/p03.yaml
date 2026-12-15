@@ -1,0 +1,16 @@
+id: p03
+kind: ordering
+phase: practice
+prompt: Упорядочьте жизненный цикл адреса превью.
+items:
+  - id: a
+    text: Создать URL для выбранного файла
+  - id: b
+    text: Использовать URL как `src`
+  - id: c
+    text: Убрать превью и освободить URL
+answerIds:
+  - a
+  - b
+  - c
+explain: Преждевременный отзыв мешает дальнейшему использованию адреса.

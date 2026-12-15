@@ -1,0 +1,11 @@
+id: r-l019-transfer
+kind: fix_code
+phase: revision
+prompt: Чему равна длина `await Promise.all([])`?
+starter: ""
+accepted:
+  - "0"
+explain: Пустой набор даёт пустой массив.
+reinforces:
+  - L019-js-promise-combinators
+source: original

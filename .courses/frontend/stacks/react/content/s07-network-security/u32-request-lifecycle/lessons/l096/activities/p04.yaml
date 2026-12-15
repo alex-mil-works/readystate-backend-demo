@@ -1,0 +1,20 @@
+id: p04
+kind: select_order
+phase: practice
+prompt: Соберите обработку удаления по контракту «успех только 204». Выберите 3 элемента и расставьте их по порядку.
+items:
+  - id: a
+    text: "`const res = await fetch(url, { method: 'DELETE' })`"
+  - id: b
+    text: "`if (res.status !== 204) throw Error()`"
+  - id: c
+    text: "`removeRow(id)`"
+  - id: d
+    text: "`await res.json()`"
+  - id: e
+    text: "`if (!res.ok) removeRow(id)`"
+answerIds:
+  - a
+  - b
+  - c
+explain: Убираем строку только после ожидаемого ответа без тела.

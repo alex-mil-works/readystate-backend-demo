@@ -1,0 +1,11 @@
+id: r-l049-transfer
+kind: fix_code
+phase: revision
+prompt: При `qty = 3` и `price = 9` чему равен вычисляемый итог после замены `qty` на 2?
+starter: ""
+accepted:
+  - "18"
+explain: Вычисление по текущим данным исключает отдельное обновление итога.
+reinforces:
+  - L049-react-immutable-derived
+source: original

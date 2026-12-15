@@ -1,16 +1,8 @@
 id: p03
-kind: single_choice
+kind: fix_code
 phase: practice
-prompt: Длинное слово раздвигает колонку. Что сделать, не пряча фокус соседей навсегда?
-options:
-  - id: a
-    text: "overflow-wrap или min-width: 0 у flex-ребёнка, не overflow: hidden на всю
-      страницу"
-    correct: true
-  - id: b
-    text: "overflow: hidden на body всегда"
-  - id: c
-    text: убрать box-sizing
-  - id: d
-    text: отрицательный margin на html
-explain: hidden на большом контейнере обрежет и выпадашки, и кольцо фокуса.
+prompt: "При `width: 100px; box-sizing: border-box; padding: 10px; border: 2px solid` сколько пикселей у содержимого по ширине?"
+starter: ""
+accepted:
+  - "76"
+explain: Вычитаем 20 внутренних отступов и 4 рамки.

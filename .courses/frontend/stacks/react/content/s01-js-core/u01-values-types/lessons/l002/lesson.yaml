@@ -1,19 +1,20 @@
 id: L002-js-typeof-primitives
 order: 2
-title: '`typeof`, primitives, objects и `null`'
-titleEn: '`typeof`, Primitives, Objects & null'
-essence: >-
-  Карта семи typeof-результатов и исторический баг `typeof null`. Отличить primitive от object.
+title: "Какие типы различает typeof"
+titleEn: typeof, null, Arrays & NaN
+essence: "typeof возвращает строку про значение. null, массив и NaN этой строки недостаточно."
 depth: mechanism
 required: true
 
 insights:
   - insights/01-typeof-map.md
   - insights/02-null-and-boxed.md
+  - insights/03-check-input.md
 
 activities:
-  - activities/p01-single-choice.yaml
-  - activities/p02-predict-output.yaml
-  - activities/p03-single-choice.yaml
-  - activities/r01-revision.yaml
+  - activities/p01-multi.yaml
+  - activities/p02-predict.yaml
+  - activities/p03-isnan.yaml
+  - activities/p04-array.yaml
+  - activities/r01-input.yaml
   - activities/i01-phrasing.yaml

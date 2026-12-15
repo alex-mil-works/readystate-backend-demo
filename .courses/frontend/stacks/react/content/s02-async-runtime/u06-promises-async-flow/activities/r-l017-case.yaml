@@ -1,0 +1,11 @@
+id: r-l017-case
+kind: fix_code
+phase: revision
+prompt: Чему равно `await Promise.resolve(3).then(n => n * 4)`?
+starter: ""
+accepted:
+  - "12"
+explain: Цепочка принимает результат преобразования.
+reinforces:
+  - L017-js-promise-states
+source: original

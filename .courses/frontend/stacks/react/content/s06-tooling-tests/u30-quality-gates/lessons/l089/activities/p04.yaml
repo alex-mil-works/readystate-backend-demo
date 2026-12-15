@@ -1,0 +1,8 @@
+id: p04
+kind: fix_code
+phase: practice
+prompt: Какой флаг `prettier` проверит формат без записи в файлы?
+starter: ""
+accepted:
+  - --check
+explain: При расхождениях проверка завершится с ошибкой.

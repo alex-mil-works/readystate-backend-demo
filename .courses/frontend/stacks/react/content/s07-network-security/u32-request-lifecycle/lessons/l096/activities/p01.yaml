@@ -1,15 +1,19 @@
 id: p01
-kind: single_choice
+kind: multi_select
 phase: practice
-prompt: Какой метод по контракту не меняет данные на сервере?
+prompt: У каких методов семантика HTTP идемпотентна?
 options:
   - id: a
     text: GET
     correct: true
   - id: b
-    text: POST
+    text: PUT
+    correct: true
   - id: c
-    text: любой с телом JSON
+    text: DELETE
+    correct: true
   - id: d
-    text: тот, у которого статус 500
-explain: Безопасный метод можноprefetch-ить и класть в кэш. POST — нет.
+    text: POST в общем случае
+  - id: e
+    text: PATCH в общем случае
+explain: Повтор идентичного запроса имеет тот же предполагаемый эффект. Статус повторного ответа может отличаться.

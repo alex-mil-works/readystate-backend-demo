@@ -1,0 +1,11 @@
+id: r-l097-transfer
+kind: fix_code
+phase: revision
+prompt: Какой HTTP-статус означает Not Modified?
+starter: ""
+accepted:
+  - "304"
+explain: Он используется при условном запросе без передачи полного содержимого.
+reinforces:
+  - L097-net-cache-reuse
+source: original

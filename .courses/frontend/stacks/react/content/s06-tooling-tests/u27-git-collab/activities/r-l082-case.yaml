@@ -1,0 +1,11 @@
+id: r-l082-case
+kind: fix_code
+phase: revision
+prompt: Какая команда Git показывает локальный журнал перемещений HEAD? Только подкоманда.
+starter: ""
+accepted:
+  - reflog
+explain: Она помогает даже после перемещения ветки.
+reinforces:
+  - L082-git-reflog-restore
+source: original

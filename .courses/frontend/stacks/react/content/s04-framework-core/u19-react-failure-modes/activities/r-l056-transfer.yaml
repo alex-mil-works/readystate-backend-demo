@@ -1,0 +1,19 @@
+id: r-l056-transfer
+kind: multi_select
+phase: revision
+prompt: Что обязан учесть собственный компаратор `memo`, если строка использует эти пропсы?
+options:
+  - id: a
+    text: Заголовок строки
+    correct: true
+  - id: b
+    text: Функцию клика с замыканием
+    correct: true
+  - id: c
+    text: Только длину заголовка
+  - id: d
+    text: Только наличие функции без сравнения ссылок
+explain: И вид, и поведение должны оставаться эквивалентными. Старая функция может читать прежние данные.
+reinforces:
+  - L056-react-memo-stability
+source: original

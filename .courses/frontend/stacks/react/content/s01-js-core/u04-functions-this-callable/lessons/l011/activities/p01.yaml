@@ -1,0 +1,16 @@
+id: p01
+kind: multi_select
+phase: practice
+prompt: "Какие функции возвращают цену при вызове с `{ price: 8 }`?"
+options:
+  - id: a
+    text: "`row => row.price`"
+    correct: true
+  - id: b
+    text: "`function price(row) { return row.price }`"
+    correct: true
+  - id: c
+    text: "`row => { row.price }`"
+  - id: d
+    text: "`row => ({ price: row.price })`"
+explain: Блок без возврата даёт `undefined`. Последняя форма с объектом возвращает целый объект.

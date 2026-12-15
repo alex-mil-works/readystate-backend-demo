@@ -1,0 +1,11 @@
+id: r-l091-transfer
+kind: fix_code
+phase: revision
+prompt: Какое стандартное расширение добавляют к имени JS-файла для внешней карты исходников? Укажите с точкой.
+starter: ""
+accepted:
+  - .map
+explain: Карта хранит соответствия с исходным кодом.
+reinforces:
+  - L091-qa-sourcemaps-env
+source: original
