@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Тег варианта"
+title: Тег варианта
 minutes: 3
 ---
 

@@ -1,8 +1,21 @@
 id: p03
 kind: fix_code
 phase: practice
-prompt: Какой специальный атрибут в `<Editor ___={doc.id} />` сбросит локальный черновик при смене документа?
-starter: ""
+prompt: |
+  Локальный черновик `Editor` должен сбрасываться при смене документа. Добавьте специальный атрибут идентичности со значением `doc.id`. Сохраните существующие пропсы `docId` и `initial` — `key` не передаётся в props компонента.
+code: |
+  function DocPane({ doc }) {
+    return <Editor docId={doc.id} initial={doc.body} />;
+  }
+starter: |
+  <Editor docId={doc.id} initial={doc.body} />
 accepted:
-  - key
-explain: Смена ключа создаёт новое поддерево с новым состоянием.
+  - "<Editor key={doc.id} docId={doc.id} initial={doc.body} />"
+  - "<Editor docId={doc.id} key={doc.id} initial={doc.body} />"
+  - "<Editor docId={doc.id} initial={doc.body} key={doc.id} />"
+input: multiline
+check: code_fragment
+hint: |
+  Нужен атрибут `key`. React использует его сам; через `props` он в `Editor` не попадёт.
+explain: |
+  Смена `key` создаёт новый экземпляр `Editor` с чистым локальным state. `key` — особое поле React, поэтому прежние пропсы вроде `docId` нужно оставить рядом, иначе компонент потеряет данные документа.

@@ -6,15 +6,15 @@ code: |-
     event.preventDefault();
     save(query);
   }
-question: Зачем здесь preventDefault?
+explain: "`preventDefault()` отменяет стандартное действие браузера. Обработчик продолжает выполняться и вызывает `save(query)`. Всплытие события управляется отдельно."
+question: Обработчик привязан к `onSubmit` формы. Какое действие отменит `preventDefault()`?
 choices:
   - id: a
-    text: Браузер не перезагрузит страницу нативной отправкой формы
+    text: Стандартную отправку формы браузером
     correct: true
   - id: b
-    text: Чтобы input стал controlled
+    text: Всплытие события до родителя формы
   - id: c
-    text: Чтобы очистить query
+    text: Вызов `save` в этой функции
   - id: d
-    text: preventDefault отменяет React-рендер
-explain: Нативный submit уходит с документа. preventDefault оставляет обработку вам.
+    text: Проверку полей до события `submit`

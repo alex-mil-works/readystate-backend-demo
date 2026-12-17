@@ -10,9 +10,10 @@ options:
   - id: list
     text: "`['tea', 'bun']`"
     correct: true
+  - id: record
+    text: "`{ qty: 1 }`"
+    correct: true
   - id: qty
     text: "`0`"
-  - id: missing
-    text: "`undefined`"
 explain: |
-  И `null`, и массив дают строку `"object"`. Ноль — `"number"`, отсутствующее значение — `"undefined"`. Поэтому этой одной проверки мало.
+  `null`, массив и обычный объект дают строку `"object"`. Ноль — `"number"`. Поэтому одной проверки `typeof` для «есть ли значение» недостаточно.

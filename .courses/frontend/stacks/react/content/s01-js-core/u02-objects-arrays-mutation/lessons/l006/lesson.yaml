@@ -1,15 +1,13 @@
 id: L006-js-arrays-iteration
 order: 6
-title: "Массивы и методы преобразования"
+title: Массивы и методы преобразования
 titleEn: Arrays, Iteration & Transformations
-essence: "Одни методы массива изменяют его на месте, другие создают новый массив. Пропущенная позиция ведёт себя иначе, чем элемент со значением undefined."
+essence: Одни методы массива изменяют его на месте, другие создают новый массив. Пропущенная позиция ведёт себя иначе, чем элемент со значением undefined.
 depth: trace
 required: true
-
 insights:
   - insights/01-immutable-iterators.md
   - insights/02-holes-vs-empty.md
-
   - insights/03-case.md
 activities:
   - activities/p01.yaml

@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Почему элемент Flexbox не сжимается"
+title: Почему элемент Flexbox не сжимается
 minutes: 3
 ---
 

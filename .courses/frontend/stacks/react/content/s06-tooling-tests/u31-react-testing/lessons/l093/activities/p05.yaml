@@ -1,8 +1,15 @@
 id: p05
 kind: fix_code
 phase: practice
-prompt: Какой метод `screen` возвращает промис одного элемента по тексту при ожидании?
-starter: ""
+prompt: После сохранения сообщение появляется асинхронно. Замените синхронное чтение на ожидание через `findByText`. Сохраните переменную `notice`.
+code: |-
+  await user.click(screen.getByRole('button', { name: 'Сохранить' }));
+  const notice = screen.getByText('Готово');
+  expect(notice).toBeVisible();
+starter: const notice = screen.getByText('Готово');
 accepted:
-  - findByText
-explain: Он подходит для отложенного появления текста.
+  - const notice = await screen.findByText('Готово');
+input: short
+check: code_fragment
+hint: Поиск с ожиданием возвращает промис. До проверки видимости получите из него элемент.
+explain: "`getByText` проверяет DOM сразу. `findByText` повторяет поиск до появления элемента или таймаута. Клик по кнопке выполняется один раз."

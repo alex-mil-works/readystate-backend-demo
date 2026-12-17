@@ -1,11 +1,20 @@
 id: r-l034-transfer
 kind: fix_code
 phase: revision
-prompt: Укажите числовой ID, который теряется при проверке истинности среди целых чисел от 0 до 9.
-starter: ""
-accepted:
-  - "0"
-explain: Ноль — единственное ложное число в этом диапазоне.
 reinforces:
   - L034-ts-unions-narrowing
 source: original
+prompt: Номер заказа имеет тип `number | null`, при этом `0` допустим. Замените условие явным строгим сравнением с `null`.
+code: |-
+  function showOrder(id: number | null) {
+    if (id) openOrder(id);
+  }
+starter: if (id)
+accepted:
+  - if (id !== null)
+  - if (id!==null)
+  - if (null !== id)
+input: short
+check: code_fragment
+hint: Проверка истинности отбросит и нулевой номер.
+explain: После `id !== null` TypeScript сужает тип до `number`, сохраняя значение `0`.

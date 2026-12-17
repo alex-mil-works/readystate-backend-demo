@@ -1,8 +1,8 @@
 id: L052-react-custom-hooks
 order: 52
-title: "Логика в собственных хуках"
+title: Логика в собственных хуках
 titleEn: Custom Hooks and Reusable Logic
-essence: "Собственный хук объединяет повторяющуюся логику. У каждого вызова остаётся своё локальное состояние."
+essence: Собственный хук объединяет повторяющуюся логику. У каждого вызова остаётся своё локальное состояние.
 depth: application
 required: true
 insights:

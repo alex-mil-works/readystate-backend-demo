@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Отложить тяжёлое"
+title: Отложить тяжёлое
 minutes: 3
 ---
 

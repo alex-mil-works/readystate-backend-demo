@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Сужение по потоку"
+title: Сужение по потоку
 minutes: 3
 ---
 

@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Кто вызывает компонент"
+title: Кто вызывает компонент
 minutes: 3
 ---
 

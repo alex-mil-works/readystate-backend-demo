@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Типы стираются"
+title: Типы стираются
 minutes: 3
 ---
 

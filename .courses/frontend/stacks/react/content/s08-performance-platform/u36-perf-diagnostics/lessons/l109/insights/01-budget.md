@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Бюджет первого экрана"
+title: Бюджет первого экрана
 minutes: 3
 ---
 

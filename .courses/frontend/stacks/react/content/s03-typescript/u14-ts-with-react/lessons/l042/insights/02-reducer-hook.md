@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Действие как union"
+title: Действие как union
 minutes: 3
 ---
 

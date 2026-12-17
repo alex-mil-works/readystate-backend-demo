@@ -1,24 +1,29 @@
 id: r-u02-map-vs-push
-kind: single_choice
+kind: fix_code
 phase: revision
-tags: [arrays, immutability]
+tags: [arrays, immutability, react]
 reinforces: ['L006-js-arrays-iteration']
 source: original
 prompt: |
-  После `const items = [1]; items.push(2); setItems(items)` список может не обновиться. Почему?
-options:
-  - id: a
-    text: 'Метод push меняет прежний массив, и сеттер получает тот же объект'
-    correct: true
-  - id: b
-    text: '`push` запрещён в strict mode'
-  - id: c
-    text: React не поддерживает числа в массивах
-  - id: d
-    text: Нужен `useMemo`
+  Список на экране не обновляется. Замените две строки одной инструкцией `setItems`.
+  Используйте spread. Если передаёте функцию обновления, назовите параметр `prev`.
+code: |
+  const [items, setItems] = useState([1]);
+
+  function addItem() {
+    items.push(2);
+    setItems(items);
+  }
+starter: |
+  items.push(2);
+  setItems(items);
+accepted:
+  - setItems((prev) => [...prev, 2]);
+  - setItems(prev => [...prev, 2]);
+  - setItems([...items, 2]);
+input: multiline
+check: code_fragment
+hint: |
+  React сравнивает следующее и предыдущее значения через Object.is. Мутация того же массива оставляет ту же ссылку.
 explain: |
-  Сеттер получил прежний массив. Передайте новый массив, например `setItems([...items, 2])`.
-hints:
-  - title: Immutable list update
-    markdown: |
-      `setItems((prev) => [...prev, item])` — безопасный паттерн.
+  `push` меняет прежний массив, и сеттер получает тот же объект. Нужна новая ссылка, например `setItems((prev) => [...prev, 2])`.

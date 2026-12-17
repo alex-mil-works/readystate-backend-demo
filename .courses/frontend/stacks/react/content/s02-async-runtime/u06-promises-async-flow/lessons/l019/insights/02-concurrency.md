@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Что запускает запросы"
+title: Что запускает запросы
 minutes: 3
 ---
 

@@ -1,7 +1,7 @@
 id: p01
 kind: multi_select
 phase: practice
-prompt: Какие функции обновляют числовой счётчик без побочных эффектов?
+prompt: Какие функции обновляют числовой счётчик без побочных эффектов и дают воспроизводимый результат?
 options:
   - id: a
     text: "`n => n + 1`"
@@ -13,4 +13,9 @@ options:
     text: "`n => { send(n); return n + 1 }`"
   - id: d
     text: "`n => n + Math.random()`"
-explain: Функция должна давать воспроизводимый результат и не выполнять внешние действия.
+  - id: e
+    text: "`n => { console.log(n); return n + 1 }`"
+  - id: f
+    text: "`n => fetch('/api/count').then(() => n + 1)`"
+explain: |
+  Updater должен быть чистым: без сети, логов и случайности. Иначе React не может безопасно повторить его в Strict Mode и при пакетной обработке.

@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Кто меняет данные"
+title: Кто меняет данные
 minutes: 3
 ---
 

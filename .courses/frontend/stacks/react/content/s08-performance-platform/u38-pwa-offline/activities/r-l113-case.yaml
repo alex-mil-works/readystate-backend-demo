@@ -1,11 +1,18 @@
 id: r-l113-case
 kind: fix_code
 phase: revision
-prompt: Какой метод события `fetch` позволяет передать подготовленный ответ?
-starter: ""
-accepted:
-  - respondWith
-explain: Можно передать и промис ответа.
 reinforces:
   - L113-pwa-service-worker
 source: original
+prompt: Service Worker должен вернуть браузеру промис ответа из `fromCacheOrNetwork`. Исправьте вызов метода события `fetch`.
+code: |-
+  self.addEventListener('fetch', (event) => {
+    event.waitUntil(fromCacheOrNetwork(event.request));
+  });
+starter: event.waitUntil(fromCacheOrNetwork(event.request));
+accepted:
+  - event.respondWith(fromCacheOrNetwork(event.request));
+input: short
+check: code_fragment
+hint: Нужен метод, который принимает `Response` или промис ответа.
+explain: "`respondWith` задаёт ответ на перехваченный запрос. `waitUntil` продлевает время обработки события, например для фонового обновления кэша."

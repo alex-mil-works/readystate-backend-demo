@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Между двумя значениями"
+title: Между двумя значениями
 minutes: 3
 ---
 

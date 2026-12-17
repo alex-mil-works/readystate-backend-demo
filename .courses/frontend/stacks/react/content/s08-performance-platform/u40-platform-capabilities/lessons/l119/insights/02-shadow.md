@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Границы стилей в Shadow DOM"
+title: Границы стилей в Shadow DOM
 minutes: 3
 ---
 

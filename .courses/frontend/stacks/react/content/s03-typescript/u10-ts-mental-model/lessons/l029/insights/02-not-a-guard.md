@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Почему данные API нужно проверять"
+title: Почему данные API нужно проверять
 minutes: 3
 ---
 

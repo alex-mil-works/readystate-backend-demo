@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Запасной способ оплаты"
+title: Запасной способ оплаты
 minutes: 3
 ---
 

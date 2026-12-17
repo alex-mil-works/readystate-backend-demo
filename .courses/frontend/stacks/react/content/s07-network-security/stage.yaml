@@ -1,5 +1,5 @@
 id: S07
-title: "Сеть, безопасность и аутентификация"
+title: Сеть, безопасность и аутентификация
 titleEn: Network, Security & Auth
 units:
   - u32-request-lifecycle

@@ -9,8 +9,13 @@ options:
   - id: b
     text: Направление из `flex-direction`
     correct: true
+  - id: extra-1
+    text: Распределение положительного свободного места между элементами через `flex-grow`
+    correct: true
   - id: c
     text: Выравнивание через `align-items`
   - id: d
     text: Порядок Tab через `order`
-explain: "`align-items` работает по поперечной оси. Визуальный порядок не меняет DOM."
+  - id: extra-2
+    text: Распределение строк контейнера через `align-content`
+explain: "`flex-direction` определяет главную ось. `flex-grow` распределяет пространство между размерами элементов, а `justify-content` работает с оставшимся местом. `align-items` и `align-content` отвечают за поперечную ось."

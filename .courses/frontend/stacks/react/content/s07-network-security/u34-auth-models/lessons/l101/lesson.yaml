@@ -1,8 +1,8 @@
 id: L101-auth-cookie-csrf
 order: 101
-title: "Сессионные cookie и защита запросов"
+title: Сессионные cookie и защита запросов
 titleEn: Cookies, Sessions, and Cross-Site Requests
-essence: "Сессионная cookie может отправляться браузером автоматически. HttpOnly ограничивает чтение из JavaScript. Защиту меняющих состояние запросов проверяет сервер."
+essence: Сессионная cookie может отправляться браузером автоматически. HttpOnly ограничивает чтение из JavaScript. Защиту меняющих состояние запросов проверяет сервер.
 depth: security
 required: true
 insights:

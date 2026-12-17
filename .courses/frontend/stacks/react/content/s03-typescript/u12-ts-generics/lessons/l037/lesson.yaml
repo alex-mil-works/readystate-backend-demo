@@ -1,9 +1,8 @@
 id: L037-ts-utility-types
 order: 37
-title: "Стандартные преобразования типов"
+title: Стандартные преобразования типов
 titleEn: Utility Types and Generic APIs
-essence: "`Partial`, `Pick`, `Omit`, `ReturnType` собирают тип из уже
-  описанного, чтобы не копировать форму руками."
+essence: "`Partial`, `Pick`, `Omit`, `ReturnType` собирают тип из уже описанного, чтобы не копировать форму руками."
 depth: application
 required: true
 insights:

@@ -1,15 +1,13 @@
 id: L012-js-this-binding
 order: 12
-title: "От чего зависит this при вызове функции"
-titleEn: 'this: Implicit, Explicit, Bound & Constructor'
-essence: "У обычной функции значение this зависит от способа вызова. Разберём вызов метода, отдельной функции, конструктора и вызов с явным контекстом."
+title: От чего зависит this при вызове функции
+titleEn: "this: Implicit, Explicit, Bound & Constructor"
+essence: У обычной функции значение this зависит от способа вызова. Разберём вызов метода, отдельной функции, конструктора и вызов с явным контекстом.
 depth: mechanism
 required: true
-
 insights:
   - insights/01-this-rules.md
   - insights/02-bind-and-constructor.md
-
   - insights/03-case.md
 activities:
   - activities/p01.yaml

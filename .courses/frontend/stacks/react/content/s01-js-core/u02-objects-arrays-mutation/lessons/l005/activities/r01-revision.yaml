@@ -5,14 +5,14 @@ prompt: |
   Что вернёт `Object.hasOwn({ toString: 1 }, 'toString')`?
 options:
   - id: b
-    text: 'true — own shadowing'
+    text: true — own shadowing
     correct: true
   - id: a
-    text: 'false — всегда inherited'
+    text: false — всегда inherited
   - id: c
-    text: 'TypeError'
+    text: TypeError
   - id: d
-    text: 'undefined'
+    text: undefined
 explain: |
   Own-свойство с тем же именем **затеняет** inherited. `hasOwn` смотрит только на объект, не на prototype.
 hints:

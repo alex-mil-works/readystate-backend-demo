@@ -12,6 +12,6 @@ options:
   - id: c
     text: Использовать `break` везде вместо return
   - id: d
-    text: '`continue` как замена `return`'
+    text: "`continue` как замена `return`"
 explain: |
   Ранний `return` уменьшает ветвления и делает flow предсказуемым.

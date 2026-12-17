@@ -1,8 +1,8 @@
 id: L086-mod-esm-splitting
 order: 86
-title: "ES-модули и разделение кода"
+title: ES-модули и разделение кода
 titleEn: ESM, the Module Graph, and Code Splitting
-essence: "Статические импорты образуют граф зависимостей. Динамический import() позволяет запросить модуль позже, например при открытии редактора."
+essence: Статические импорты образуют граф зависимостей. Динамический import() позволяет запросить модуль позже, например при открытии редактора.
 depth: mechanism
 required: true
 insights:

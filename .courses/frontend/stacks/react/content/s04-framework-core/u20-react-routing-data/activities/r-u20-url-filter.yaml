@@ -1,0 +1,25 @@
+id: r-u20-url-filter
+kind: fix_code
+phase: revision
+tags: [react, url, searchparams]
+reinforces: ['L059-react-routing-url']
+source: original
+prompt: |
+  Фильтр `q` должен жить в query. Исправьте чтение: возьмите значение из `searchParams`, а не из отдельного state, который забыли синхронизировать.
+code: |
+  function Catalog() {
+    const [searchParams] = useSearchParams();
+    const [q] = useState('');
+    return <input value={q} readOnly />;
+  }
+starter: |
+  const [q] = useState('');
+accepted:
+  - "const q = searchParams.get('q') ?? '';"
+  - 'const q = searchParams.get("q") ?? "";'
+input: multiline
+check: code_fragment
+hint: |
+  `searchParams.get('q')` читает адрес. Пустое значение замените на `''`.
+explain: |
+  Отдельный `useState('')` игнорирует ссылку и кнопку «назад». Query из `useSearchParams` — источник истины для фильтра в адресе.

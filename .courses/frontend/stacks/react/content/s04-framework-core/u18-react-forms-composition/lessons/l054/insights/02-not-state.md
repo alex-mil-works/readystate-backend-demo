@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Какие значения удобно хранить в ref"
+title: Какие значения удобно хранить в ref
 minutes: 3
 ---
 

@@ -9,8 +9,13 @@ options:
   - id: b
     text: "`<p>{title}</p>` в React"
     correct: true
+  - id: extra-1
+    text: "`p.replaceChildren(document.createTextNode(title))`"
+    correct: true
   - id: c
     text: "`p.innerHTML = title`"
   - id: d
     text: Передача необработанного текста в `dangerouslySetInnerHTML`
-explain: Текстовая вставка не интерпретирует HTML. Контексты ссылок и стилей требуют своих проверок.
+  - id: extra-2
+    text: '`p.insertAdjacentHTML("beforeend", title)`'
+explain: Текстовый узел, `textContent` и строка внутри JSX выводят текст. При вставке HTML браузер разбирает разметку, что опасно для недоверенных данных.

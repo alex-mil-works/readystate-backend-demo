@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Своя история и чужая"
+title: Своя история и чужая
 minutes: 3
 ---
 

@@ -1,9 +1,8 @@
 id: L043-ts-react-generic-components
 order: 43
-title: "Компоненты с параметром типа"
+title: Компоненты с параметром типа
 titleEn: Generic Components and Public APIs
-essence: Список и таблица берут параметр типа элемента. Наружу отдают props
-  type. Внутрь не протаскивают `any`, чтобы «подошло всё».
+essence: Список и таблица берут параметр типа элемента. Наружу отдают props type. Внутрь не протаскивают `any`, чтобы «подошло всё».
 depth: tradeoff
 required: true
 insights:

@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Меньше JS по умолчанию"
+title: Меньше JS по умолчанию
 minutes: 3
 ---
 

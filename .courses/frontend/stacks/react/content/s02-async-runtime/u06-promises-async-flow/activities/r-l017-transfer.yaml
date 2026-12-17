@@ -1,11 +1,21 @@
 id: r-l017-transfer
 kind: fix_code
 phase: revision
-prompt: Какой метод промиса принимает два обработчика, успеха и ошибки? Только имя.
-starter: ""
-accepted:
-  - then
-explain: Второй аргумент обрабатывает отклонение исходного промиса.
 reinforces:
   - L017-js-promise-states
 source: original
+prompt: Новая цена должна попасть в `renderPrice`. Сейчас обработчик возвращает `undefined`. Сохраните стрелочную функцию и верните из неё результат `loadPrice(id)`.
+code: |-
+  findProductId()
+    .then(id => { loadPrice(id); })
+    .then(renderPrice)
+    .catch(showError);
+starter: id => { loadPrice(id); }
+accepted:
+  - id => loadPrice(id)
+  - id => { return loadPrice(id); }
+  - id => { return loadPrice(id) }
+input: short
+check: code_fragment
+hint: В теле со скобками `{}` проверьте наличие `return`.
+explain: Если вернуть промис, следующая часть цепочки дождётся цены. Ошибка загрузки дойдёт до общего `catch`. Без возврата цепочка продолжит работу с `undefined`.

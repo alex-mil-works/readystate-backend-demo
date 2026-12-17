@@ -2,7 +2,7 @@ id: L095-net-url-to-server
 order: 95
 title: От URL до сервера
 titleEn: From URL to Server
-essence: "Для нового HTTPS-соединения нужны разрешение имени и защищённый транспорт. HTTP/2 использует TCP с TLS, HTTP/3 — QUIC. Фрагмент URL в запрос не входит."
+essence: Для нового HTTPS-соединения нужны разрешение имени и защищённый транспорт. HTTP/2 использует TCP с TLS, HTTP/3 — QUIC. Фрагмент URL в запрос не входит.
 depth: mechanism
 required: true
 insights:

@@ -16,4 +16,8 @@ options:
     text: "`value.trim()`"
   - id: e
     text: "`value.name`"
-explain: Передавать значение в функцию, принимающую любой тип, можно. Свойства ещё неизвестны.
+  - id: extra-1
+    text: "`const label: string = value`"
+  - id: extra-2
+    text: "`value?.trim()`"
+explain: С `unknown` разрешены проверки и явное преобразование через `String`. Для вызова строкового метода сначала подтвердите тип. Оператор `?.` проверяет только `null` и `undefined`.

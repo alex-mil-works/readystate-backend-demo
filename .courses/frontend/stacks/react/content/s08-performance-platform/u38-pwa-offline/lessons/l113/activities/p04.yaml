@@ -1,8 +1,15 @@
 id: p04
 kind: fix_code
 phase: practice
-prompt: Как называется метод события, продлевающий install до завершения промиса?
-starter: ""
+prompt: Установка Service Worker должна дождаться заполнения кэша. Оберните вызов `precache()` в метод события `install`. Функция `precache` возвращает промис.
+code: |-
+  self.addEventListener('install', (event) => {
+    precache();
+  });
+starter: precache();
 accepted:
-  - waitUntil
-explain: Установка зависит от завершения переданной операции.
+  - event.waitUntil(precache());
+input: short
+check: code_fragment
+hint: Передайте промис событию, пока его обработчик выполняется.
+explain: "`waitUntil` связывает завершение установки с промисом. Если заполнение обязательного кэша завершится ошибкой, установка этой версии не будет считаться успешной."

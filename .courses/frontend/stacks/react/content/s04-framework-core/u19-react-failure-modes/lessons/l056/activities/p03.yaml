@@ -1,8 +1,19 @@
 id: p03
 kind: fix_code
 phase: practice
-prompt: В `useCallback(() => onPick(id), [onPick, ___])` добавьте пропущенный пропс.
-starter: ""
+prompt: |
+  Обработчик строки устаревает после смены `id`. Исправьте массив зависимостей `useCallback`: добавьте все значения, которые читает функция.
+code: |
+  const onSelect = useCallback(() => {
+    onPick(id);
+  }, [onPick]);
+starter: "[onPick]"
 accepted:
-  - id
-explain: Без ID может остаться функция с данными прежней строки.
+  - "[onPick, id]"
+  - "[id, onPick]"
+input: short
+check: code_fragment
+hint: |
+  Если функция читает `id`, его нужно перечислить рядом с `onPick`.
+explain: |
+  Без `id` в зависимостях остаётся функция с данными прежней строки, даже после обновления пропсов.

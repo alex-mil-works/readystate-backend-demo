@@ -1,8 +1,16 @@
 id: p03
 kind: fix_code
 phase: practice
-prompt: "Какое слово вводит ограничение `<T ___ { id: string }>`?"
-starter: ""
+prompt: "Значение `row.id` должно быть строкой, а у вызывающего кода должен сохраниться конкретный тип строки таблицы. Ограничьте `T` объектом с полем `id: string`."
+code: |-
+  function selectRow<T>(row: T): T {
+    selectById(row.id);
+    return row;
+  }
+starter: <T>
 accepted:
-  - extends
-explain: Ограничение гарантирует наличие строкового ID.
+  - "<T extends { id: string }>"
+input: short
+check: code_fragment
+hint: Ограничение задают в объявлении параметра типа.
+explain: "`extends` задаёт минимальные требования к `T`. Объект может содержать дополнительные поля. В возвращаемом типе они сохраняются."

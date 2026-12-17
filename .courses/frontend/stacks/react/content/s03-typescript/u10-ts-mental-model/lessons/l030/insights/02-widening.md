@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "let расширяет литерал"
+title: let расширяет литерал
 minutes: 3
 ---
 

@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Обход ключей"
+title: Обход ключей
 minutes: 3
 ---
 

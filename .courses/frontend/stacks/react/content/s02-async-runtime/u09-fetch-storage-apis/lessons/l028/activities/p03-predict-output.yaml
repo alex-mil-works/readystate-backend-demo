@@ -10,12 +10,12 @@ code: |
 question: Что напечатается в момент регистрации слушателя на видимой вкладке?
 choices:
   - id: a
-    text: '`live`'
+    text: "`live`"
     correct: true
   - id: b
-    text: '`paused`'
+    text: "`paused`"
   - id: c
-    text: '`hidden`'
+    text: "`hidden`"
   - id: d
     text: Ничего — слушатель вызывается сразу
 explain: |

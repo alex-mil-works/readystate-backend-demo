@@ -8,17 +8,17 @@ prompt: |
   `const fn = obj.method; fn();` — что произойдёт с `this` в strict mode?
 options:
   - id: a
-    text: '`this === undefined` — implicit binding потерян'
+    text: В теле метода this станет undefined
     correct: true
   - id: b
-    text: '`this === obj`'
+    text: this останется равен obj, потому что метод создан на нём
   - id: c
-    text: '`this === window`'
+    text: this станет window, как при любом вызове без владельца
   - id: d
-    text: TypeError при присваивании
+    text: Присваивание в fn сразу выбросит TypeError
 explain: |
-  Извлечение метода в переменную теряет контекст. При вызове `fn()` без объекта слева срабатывает default binding → `undefined` в strict.
+  Извлечение метода в переменную теряет контекст. При вызове `fn()` без объекта слева срабатывает default binding → `undefined` в strict mode.
 hints:
   - title: Решение
     markdown: |
-      Используйте `bind`: `const fn = obj.method.bind(obj)` или arrow function.
+      Используйте `bind`: `const fn = obj.method.bind(obj)` или передавайте метод так, чтобы вызывающая сторона сохранила получателя.

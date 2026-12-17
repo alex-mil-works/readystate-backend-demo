@@ -1,8 +1,16 @@
 id: p03
 kind: fix_code
 phase: practice
-prompt: Заполните метод `inputRef.current?.___()` для перевода фокуса.
-starter: ""
+prompt: После закрытия диалога верните фокус на кнопку открытия. Исправьте строку через `current` и опциональную цепочку, чтобы отсутствие узла было безопасно.
+code: |-
+  const triggerRef = useRef(null);
+  function restoreFocus() {
+    triggerRef.focus();
+  }
+starter: triggerRef.focus();
 accepted:
-  - focus
-explain: Вызов возможен, когда узел уже подключён.
+  - triggerRef.current?.focus();
+input: short
+check: code_fragment
+hint: DOM-узел хранится в поле объекта ссылки. После размонтирования это поле может быть `null`.
+explain: "`focus` — метод кнопки. `triggerRef.current?.focus()` вызовет его, только если ссылка уже указывает на узел."

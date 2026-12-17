@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Откуда стрелочная функция берёт this"
+title: Откуда стрелочная функция берёт this
 minutes: 5
 ---
 

@@ -1,11 +1,9 @@
 id: U04
 stageId: S01
-title: "Функции и контекст вызова"
-titleEn: 'Functions, this & Callable Objects'
-
+title: Функции и контекст вызова
+titleEn: Functions, this & Callable Objects
 lessons:
   - lessons/l011
   - lessons/l012
   - lessons/l013
-
 activities: activities

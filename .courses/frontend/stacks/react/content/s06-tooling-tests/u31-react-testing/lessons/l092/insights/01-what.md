@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Одно поведение"
+title: Одно поведение
 minutes: 3
 ---
 

@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Из чего состоит сообщение HTTP"
+title: Из чего состоит сообщение HTTP
 minutes: 3
 ---
 

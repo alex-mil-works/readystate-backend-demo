@@ -1,7 +1,7 @@
 id: p01
 kind: multi_select
 phase: practice
-prompt: Как искать кнопку с доступным именем «Отправить» без зависимости от CSS?
+prompt: Какие запросы Testing Library проверяют и роль кнопки, и доступное имя «Отправить»?
 options:
   - id: a
     text: "`screen.getByRole('button', { name: 'Отправить' })` для существующей кнопки"
@@ -13,4 +13,8 @@ options:
     text: "`document.querySelector('.btn')`"
   - id: d
     text: "`screen.getByRole('Отправить')`"
-explain: Роль определяет вид элемента. Имя передаётся отдельным параметром.
+  - id: extra-1
+    text: "`screen.getByRole('button', { description: 'Отправить' })` без проверки имени"
+  - id: extra-2
+    text: "`screen.getByText('Отправить')` без проверки роли"
+explain: "`name` фильтрует кнопки по доступному имени, `description` — по описанию. Поиск по тексту не гарантирует роль. Выбор между `getByRole` и `findByRole` зависит от того, появилась ли кнопка."

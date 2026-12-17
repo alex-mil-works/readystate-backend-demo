@@ -1,21 +1,24 @@
 id: r-u02-object-is-ref
 kind: single_choice
 phase: revision
-tags: [references, equality]
-reinforces: ['L007-js-mutation-copies']
+tags:
+  - references
+  - equality
+reinforces:
+  - L007-js-mutation-copies
 source: original
 prompt: |
   `{} === {}` — результат?
 options:
   - id: b
-    text: 'false'
+    text: "false"
     correct: true
   - id: a
-    text: 'true'
+    text: "true"
   - id: c
-    text: 'TypeError'
+    text: TypeError
   - id: d
-    text: 'undefined'
+    text: undefined
 explain: |
   Два объектных литерала создают два разных объекта, даже если у них совпадают поля.
 hints:

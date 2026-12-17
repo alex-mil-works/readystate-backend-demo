@@ -1,11 +1,18 @@
 id: r-l093-transfer
 kind: fix_code
 phase: revision
-prompt: Какой помощник Testing Library предназначен именно для ожидания удаления существующего элемента?
-starter: ""
-accepted:
-  - waitForElementToBeRemoved
-explain: Перед началом ожидания элемент должен присутствовать.
 reinforces:
   - L093-test-testing-library
 source: original
+prompt: Индикатор с ролью `progressbar` уже виден. Дождитесь его удаления через `waitForElementToBeRemoved`, передав существующий элемент `spinner`.
+code: |-
+  const spinner = screen.getByRole('progressbar');
+  await new Promise(resolve => setTimeout(resolve, 500));
+  expect(screen.getByText('Готово')).toBeVisible();
+starter: await new Promise(resolve => setTimeout(resolve, 500));
+accepted:
+  - await waitForElementToBeRemoved(spinner);
+input: short
+check: code_fragment
+hint: Привяжите ожидание к исчезновению конкретного узла.
+explain: Фиксированная задержка бывает слишком короткой или напрасно замедляет тест. Для `waitForElementToBeRemoved` элемент должен присутствовать в начале ожидания.

@@ -43,7 +43,14 @@ yarn test:run
 yarn typecheck
 ```
 
-Compile when YAML changes — **not** on every `yarn dev` (dev assumes you compiled once).
+Recompile after editing YAML or lesson Markdown. The development server reads the generated artifacts. After compiling React content, copy `artifacts/frontend/react/course.json` into the frontend as `__tests__/fixtures/courses/frontend-react.json`. Format that fixture with the frontend's Prettier and run `yarn check` there.
+
+### Editing practice and review cards
+
+- Keep the lesson ID and activity ID stable when correcting an existing task. The compiler checks pool references against all lessons in the stack, including bridges between stages. A card without `reinforces` stays out of review.
+- In `fix_code`, show context in `code` and give the learner a single editable fragment in `starter`. Use an empty starter for a free response. Keep unrelated setup, error handling and markup outside the edit when possible.
+- Use `check: exact` (default) for literal answers. Use `check: code_fragment` for small snippets with limited formatting tolerance. Specify required names or APIs in the question and include common valid alternatives in `accepted`. Put the solution learners should see first. Use `hint` for a clue after the first miss and `explain` for the final reasoning.
+- The frontend checks authored answers against its real grading and submission rules. A starter that already matches a solution makes that task impossible to submit.
 
 ### React Frontend (current)
 

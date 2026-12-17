@@ -1,8 +1,18 @@
 id: p04
 kind: fix_code
 phase: practice
-prompt: "Заполните значение в `(prefers-reduced-motion: ___)` для уменьшения движения."
-starter: ""
+prompt: Карточка двигается при наведении. Отключите переход и смещение для пользователей, которые попросили уменьшить движение. Исправьте условие медиазапроса.
+code: |-
+  .card { transition: transform 200ms; }
+  .card:hover { transform: translateY(-4px); }
+  @media (prefers-reduced-motion: no-preference) {
+    .card { transition: none; }
+    .card:hover { transform: none; }
+  }
+starter: "(prefers-reduced-motion: no-preference)"
 accepted:
-  - reduce
-explain: Это предпочтение пользователя, а не автоматическое отключение всей анимации.
+  - "(prefers-reduced-motion: reduce)"
+input: short
+check: code_fragment
+hint: "`no-preference` означает отсутствие явного запроса на уменьшение движения."
+explain: Значение `reduce` отражает предпочтение пользователя. В этом примере правило убирает и плавный переход, и само смещение карточки.

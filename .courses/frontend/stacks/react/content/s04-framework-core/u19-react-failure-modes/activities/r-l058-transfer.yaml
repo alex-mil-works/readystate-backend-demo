@@ -1,6 +1,9 @@
 id: r-l058-transfer
 kind: multi_select
 phase: revision
+reinforces:
+  - L058-react-render-profiling
+source: original
 prompt: Какие условия стоит зафиксировать при сравнении двух профилей?
 options:
   - id: a
@@ -9,11 +12,13 @@ options:
   - id: b
     text: Одинаковая сборка по режиму оптимизаций
     correct: true
+  - id: extra-1
+    text: Один и тот же сценарий ввода и состояние кэша
+    correct: true
   - id: c
     text: В одной версии отключить все данные
   - id: d
     text: Сравнить старт страницы с вводом текста
+  - id: extra-2
+    text: Измерять один вариант на телефоне, а другой на ноутбуке
 explain: Разные режимы сборки и действия смешивают эффект оптимизации с посторонними факторами.
-reinforces:
-  - L058-react-render-profiling
-source: original

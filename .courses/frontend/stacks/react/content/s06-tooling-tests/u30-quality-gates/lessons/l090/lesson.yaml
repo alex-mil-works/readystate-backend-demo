@@ -1,8 +1,8 @@
 id: L090-qa-check-loop
 order: 90
-title: "Проверки перед выпуском"
+title: Проверки перед выпуском
 titleEn: Typecheck, Lint, Test, Build as One Loop
-essence: "Локальные команды и CI проверяют типы, правила кода, тесты и сборку. Каждая проверка выявляет свой класс ошибок."
+essence: Локальные команды и CI проверяют типы, правила кода, тесты и сборку. Каждая проверка выявляет свой класс ошибок.
 depth: application
 required: true
 insights:

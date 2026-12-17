@@ -1,8 +1,21 @@
 id: p04
 kind: fix_code
 phase: practice
-prompt: Сколько разных ключей нужно для двух магазинов и трёх страниц каждого при раздельном кэшировании?
-starter: ""
+prompt: Ключ `products` сейчас различает только страницы. Включите в него числовые `shopId` и `page` через двоеточие после префикса `products:`. Для чтения и записи используйте один порядок.
+code: |
+  const cacheKey = `products:${page}`;
+  const cached = cache.get(cacheKey);
+starter: |
+  const cacheKey = `products:${page}`;
 accepted:
-  - "6"
-explain: Каждая пара магазин–страница задаёт отдельную выдачу.
+  - const cacheKey = `products:${shopId}:${page}`;
+  - const cacheKey = `products:${page}:${shopId}`;
+  - const cacheKey = ['products', shopId, page].join(':');
+  - const cacheKey = ['products', page, shopId].join(':');
+  - const cacheKey = "products:" + shopId + ":" + page;
+  - const cacheKey = "products:" + page + ":" + shopId;
+input: multiline
+check: code_fragment
+hint: |
+  В ключе должны быть и `shopId`, и `page` — порядок частей зафиксируйте один и пользуйтесь им везде одинаково.
+explain: У магазинов 7 и 8 есть своя страница 1. С ключами `products:7:1` и `products:8:1` эти результаты больше не перезаписывают друг друга.

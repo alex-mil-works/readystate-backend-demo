@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Какие страницы контролирует Service Worker"
+title: Какие страницы контролирует Service Worker
 minutes: 3
 ---
 

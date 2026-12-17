@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Публичный объект props"
+title: Публичный объект props
 minutes: 3
 ---
 

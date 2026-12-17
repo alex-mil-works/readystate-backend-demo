@@ -1,8 +1,39 @@
 id: p05
 kind: fix_code
 phase: practice
-prompt: Вставьте метод в очистку `return () => controller.___()` для отмены `fetch`.
-starter: ""
+prompt: При смене `id` предыдущий запрос продолжает работать. В двух последних строках передайте в `load` объект опций с `signal` и верните функцию очистки, которая вызывает `controller.abort()`.
+code: |-
+  useEffect(() => {
+    const controller = new AbortController();
+    async function load(options) {
+      try {
+        const res = await fetch(`/api/users/${id}`, options);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const user = await res.json();
+        if (!controller.signal.aborted) setUser(user);
+      } catch (error) {
+        if (!controller.signal.aborted) setError(error);
+      }
+    }
+    load();
+    return () => {};
+  }, [id]);
+starter: |-
+  load();
+  return () => {};
 accepted:
-  - abort
-explain: В запрос должен быть передан сигнал именно этого контроллера.
+  - |-
+    load({ signal: controller.signal });
+    return () => controller.abort();
+  - |-
+    load({ signal: controller.signal });
+    return () => { controller.abort(); };
+  - |-
+    load({ signal: controller.signal });
+    return () => {
+      controller.abort();
+    };
+input: multiline
+check: code_fragment
+hint: "`load` передаёт полученные опции в `fetch`. Контроллер должен отменить запрос именно этого запуска эффекта."
+explain: При смене `id` React вызывает функцию очистки предыдущего эффекта. Через `signal` отмена прерывает запрос или чтение тела ответа. При обычном вызове `abort()` промис отклоняется с `AbortError`. Проверка `signal.aborted` защищает и данные, и сообщение об ошибке от записи после отмены.

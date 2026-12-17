@@ -1,9 +1,8 @@
 id: L057-react-effect-pitfalls
 order: 57
-title: "Лишние эффекты и дублирование состояния"
+title: Лишние эффекты и дублирование состояния
 titleEn: Common Effect and State Mistakes
-essence: "Частые поломки: копия props в state, эффект вместо события, пустые
-  зависимости и цикл setState."
+essence: "Частые поломки: копия props в state, эффект вместо события, пустые зависимости и цикл setState."
 depth: debug
 required: true
 insights:

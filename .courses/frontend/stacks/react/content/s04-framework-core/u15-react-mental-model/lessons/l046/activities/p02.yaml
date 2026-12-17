@@ -6,10 +6,10 @@ code: |-
     if (n > 0) document.getElementById('out').textContent = String(n);
     return <output id="out">{n}</output>;
   }
-question: "Почему этот компонент может упасть при первом рендере с положительным n?"
+question: Почему этот компонент может упасть при первом рендере с положительным n?
 choices:
   - id: a
-    text: "Поиск узла может вернуть null. Его содержимое уже задаётся выражением {n} в JSX."
+    text: Поиск узла может вернуть null. Его содержимое уже задаётся выражением {n} в JSX.
     correct: true
   - id: b
     text: JSX не умеет выводить число

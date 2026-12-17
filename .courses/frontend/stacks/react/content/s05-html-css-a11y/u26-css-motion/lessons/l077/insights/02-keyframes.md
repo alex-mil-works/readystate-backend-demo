@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Больше двух кадров"
+title: Больше двух кадров
 minutes: 3
 ---
 

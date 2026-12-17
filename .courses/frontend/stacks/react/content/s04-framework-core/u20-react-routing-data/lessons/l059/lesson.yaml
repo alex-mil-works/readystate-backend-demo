@@ -1,9 +1,8 @@
 id: L059-react-routing-url
 order: 59
-title: "Маршрутизация и состояние в URL"
+title: Маршрутизация и состояние в URL
 titleEn: Client-Side Routing and URL State
-essence: URL — источник правды для экрана, которым можно поделиться. Дублировать
-  путь в useState значит получить два состояния.
+essence: URL — источник правды для экрана, которым можно поделиться. Дублировать путь в useState значит получить два состояния.
 depth: application
 required: true
 insights:

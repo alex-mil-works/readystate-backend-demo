@@ -1,8 +1,19 @@
 id: p04
 kind: fix_code
 phase: practice
-prompt: "Какое число вставить в `min-width: ___` для снятия автоматического минимума?"
-starter: ""
+prompt: В строке Flexbox длинное имя файла выталкивает кнопку за край. Разрешите элементу `.name` сжиматься до нуля. Исправьте только `min-width`.
+code: |-
+  .name {
+    flex: 1;
+    min-width: auto;
+    white-space: nowrap;
+  }
+  .actions { flex: none; }
+starter: "min-width: auto;"
 accepted:
-  - "0"
-explain: Теперь элемент может стать уже своего длинного содержимого.
+  - "min-width: 0;"
+  - "min-width: 0px;"
+input: short
+check: code_fragment
+hint: Автоматическая минимальная ширина может зависеть от ширины содержимого.
+explain: "`min-width: 0` разрешает блоку сжиматься. Для обрезки самого текста дополнительно задают `overflow: hidden` и `text-overflow: ellipsis` вместе с `white-space: nowrap`."

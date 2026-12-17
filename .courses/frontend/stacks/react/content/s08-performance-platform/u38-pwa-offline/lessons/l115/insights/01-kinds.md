@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Как выбрать хранилище"
+title: Как выбрать хранилище
 minutes: 3
 ---
 

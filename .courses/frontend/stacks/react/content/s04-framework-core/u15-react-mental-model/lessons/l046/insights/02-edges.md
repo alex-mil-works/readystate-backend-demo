@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Когда обращаться к DOM напрямую"
+title: Когда обращаться к DOM напрямую
 minutes: 3
 ---
 

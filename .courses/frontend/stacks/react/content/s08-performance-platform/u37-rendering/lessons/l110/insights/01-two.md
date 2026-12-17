@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Когда появляется HTML страницы"
+title: Когда появляется HTML страницы
 minutes: 3
 ---
 

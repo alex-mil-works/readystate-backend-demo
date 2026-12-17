@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Каждый вызов независим"
+title: Каждый вызов независим
 minutes: 3
 ---
 

@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Проверка через satisfies"
+title: Проверка через satisfies
 minutes: 3
 ---
 

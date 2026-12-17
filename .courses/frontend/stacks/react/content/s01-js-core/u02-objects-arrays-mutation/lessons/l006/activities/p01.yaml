@@ -12,8 +12,13 @@ options:
   - id: c
     text: "`prices.slice(1)`"
     correct: true
+  - id: extra-1
+    text: "`prices.concat(0)`"
+    correct: true
   - id: d
     text: "`prices.splice(1)`"
   - id: e
     text: "`prices.reverse()`"
-explain: "`splice` и `reverse` меняют получателя. Копирование массива само по себе не копирует объекты внутри."
+  - id: extra-2
+    text: "`prices.sort((a, b) => a - b)`"
+explain: "`map`, `filter`, `slice` и `concat` возвращают новые массивы. `splice` возвращает массив удалённых элементов, но меняет исходный. `sort` и `reverse` работают с исходным массивом."

@@ -1,8 +1,12 @@
 id: r-u03-var-loop
 kind: single_choice
 phase: revision
-tags: [var, closures, loops]
-reinforces: ['L010-js-var-let-const-loops']
+tags:
+  - var
+  - closures
+  - loops
+reinforces:
+  - L010-js-var-let-const-loops
 source: original
 prompt: |
   `for (var i = 0; i < 3; i++) { setTimeout(() => console.log(i), 0); }` — что выведет?

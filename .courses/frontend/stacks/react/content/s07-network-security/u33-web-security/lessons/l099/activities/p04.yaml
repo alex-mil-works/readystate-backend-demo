@@ -1,8 +1,15 @@
 id: p04
 kind: fix_code
 phase: practice
-prompt: Какое свойство `Node` вставить в `node.___ = message` для задания простого текста без HTML-парсинга?
-starter: ""
+prompt: В `message` приходит текст от пользователя. Покажите его в абзаце буквально, включая символы `<` и `>`. В присваивании используйте свойство интерфейса `Node` для текстового содержимого.
+code: |-
+  const note = document.createElement('p');
+  note.innerHTML = message;
+  container.append(note);
+starter: note.innerHTML = message;
 accepted:
-  - textContent
-explain: Текст не разбирается как набор тегов.
+  - note.textContent = message;
+input: short
+check: code_fragment
+hint: Выберите свойство, при записи в которое браузер создаёт текст без разбора HTML.
+explain: "`textContent` выводит строку как текст внутри абзаца. `innerHTML` запускает HTML-парсер, поэтому недоверенные данные могут стать разметкой."

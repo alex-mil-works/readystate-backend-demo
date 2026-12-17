@@ -1,6 +1,6 @@
 id: U15
 stageId: S04
-title: "Как React строит интерфейс"
+title: Как React строит интерфейс
 titleEn: React Mental Model
 lessons:
   - lessons/l044

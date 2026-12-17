@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Событие формы"
+title: Событие формы
 minutes: 3
 ---
 

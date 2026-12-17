@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "HTML на сборке"
+title: HTML на сборке
 minutes: 3
 ---
 

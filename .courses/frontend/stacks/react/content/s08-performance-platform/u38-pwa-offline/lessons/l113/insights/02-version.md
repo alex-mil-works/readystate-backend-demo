@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Имя кэша — версия"
+title: Имя кэша — версия
 minutes: 3
 ---
 

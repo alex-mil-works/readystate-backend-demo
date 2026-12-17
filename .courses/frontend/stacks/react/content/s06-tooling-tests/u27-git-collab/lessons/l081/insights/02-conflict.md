@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Конфликт — не ошибка Git"
+title: Конфликт — не ошибка Git
 minutes: 3
 ---
 

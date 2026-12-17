@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Связь входа и выхода"
+title: Связь входа и выхода
 minutes: 3
 ---
 

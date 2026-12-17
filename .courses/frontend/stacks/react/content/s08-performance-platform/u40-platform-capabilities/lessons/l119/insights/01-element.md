@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Тег со своим классом"
+title: Тег со своим классом
 minutes: 3
 ---
 

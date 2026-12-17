@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Тип из функции"
+title: Тип из функции
 minutes: 3
 ---
 

@@ -1,8 +1,8 @@
 id: L087-mod-vite
 order: 87
-title: "Разработка и выпуск приложения с Vite"
+title: Разработка и выпуск приложения с Vite
 titleEn: Vite Dev Server and Production Build
-essence: "Vite обслуживает модули по запросу во время разработки. Отдельная сборка для публикации обрабатывает граф приложения."
+essence: Vite обслуживает модули по запросу во время разработки. Отдельная сборка для публикации обрабатывает граф приложения.
 depth: application
 required: true
 insights:

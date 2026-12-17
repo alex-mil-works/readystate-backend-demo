@@ -1,15 +1,13 @@
 id: L019-js-promise-combinators
 order: 19
-title: "Как дождаться нескольких промисов"
+title: Как дождаться нескольких промисов
 titleEn: Promise Combinators & Concurrency
-essence: "Вызов fetch начинает запрос. Комбинаторы промисов определяют, каких результатов ждать и как обработать отказ."
+essence: Вызов fetch начинает запрос. Комбинаторы промисов определяют, каких результатов ждать и как обработать отказ.
 depth: application
 required: true
-
 insights:
   - insights/01-combinators.md
   - insights/02-concurrency.md
-
   - insights/03-case.md
 activities:
   - activities/p01.yaml

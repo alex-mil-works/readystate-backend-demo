@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Форма вызова"
+title: Форма вызова
 minutes: 3
 ---
 

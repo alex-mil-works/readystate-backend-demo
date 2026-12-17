@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Не копировать форму"
+title: Не копировать форму
 minutes: 3
 ---
 

@@ -1,15 +1,13 @@
 id: L027-js-storage-blobs
 order: 27
-title: "localStorage, File и Blob"
+title: localStorage, File и Blob
 titleEn: localStorage, Files, Blobs & Data Boundaries
-essence: "localStorage хранит строки в пределах источника. File расширяет Blob сведениями о файле, а созданный для предпросмотра объектный URL можно освободить."
+essence: localStorage хранит строки в пределах источника. File расширяет Blob сведениями о файле, а созданный для предпросмотра объектный URL можно освободить.
 depth: application
 required: true
-
 insights:
   - insights/01-web-storage.md
   - insights/02-blobs.md
-
   - insights/03-case.md
 activities:
   - activities/p01-predict-output.yaml

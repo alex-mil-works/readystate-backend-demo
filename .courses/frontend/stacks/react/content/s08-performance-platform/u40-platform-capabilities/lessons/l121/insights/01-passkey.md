@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Как работает вход с passkey"
+title: Как работает вход с passkey
 minutes: 3
 ---
 

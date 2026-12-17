@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Одни команды"
+title: Одни команды
 minutes: 3
 ---
 

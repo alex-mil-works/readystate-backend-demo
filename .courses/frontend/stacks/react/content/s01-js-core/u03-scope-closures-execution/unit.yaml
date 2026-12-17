@@ -1,11 +1,9 @@
 id: U03
 stageId: S01
-title: "Область видимости и замыкания"
+title: Область видимости и замыкания
 titleEn: Scope, Closures & Execution
-
 lessons:
   - lessons/l008
   - lessons/l009
   - lessons/l010
-
 activities: activities

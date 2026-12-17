@@ -2,7 +2,7 @@ id: L110-render-csr-ssr
 order: 110
 title: CSR, SSR и гидрация
 titleEn: CSR, SSR, and Hydration
-essence: "При SSR браузер получает HTML с содержимым. Для гидрации первый клиентский рендер должен воспроизвести это дерево."
+essence: При SSR браузер получает HTML с содержимым. Для гидрации первый клиентский рендер должен воспроизвести это дерево.
 depth: tradeoff
 required: true
 insights:

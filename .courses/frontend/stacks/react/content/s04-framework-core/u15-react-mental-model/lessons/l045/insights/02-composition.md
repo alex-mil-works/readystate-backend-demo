@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Композиция через children"
+title: Композиция через children
 minutes: 3
 ---
 

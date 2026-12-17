@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Ключ и значение связаны"
+title: Ключ и значение связаны
 minutes: 3
 ---
 

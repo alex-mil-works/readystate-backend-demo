@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Не хранить вычисленное"
+title: Не хранить вычисленное
 minutes: 3
 ---
 

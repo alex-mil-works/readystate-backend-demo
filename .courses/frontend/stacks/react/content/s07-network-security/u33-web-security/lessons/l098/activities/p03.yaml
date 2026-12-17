@@ -4,7 +4,7 @@ phase: practice
 code: |-
   Access-Control-Allow-Origin: *
   Access-Control-Allow-Credentials: true
-question: "Клиент использует credentials: \"include\". Почему с такими заголовками скрипт не сможет прочитать ответ другого источника?"
+question: 'Клиент использует credentials: "include". Почему с такими заголовками скрипт не сможет прочитать ответ другого источника?'
 choices:
   - id: a
     text: Звезда и учётные данные вместе браузер не примет
@@ -15,4 +15,4 @@ choices:
     text: Credentials запрещены только для GET
   - id: d
     text: Так устроен DNS
-explain: "В режиме include браузеру нужен конкретный разрешённый origin. Это проверка доступа к ответу, а не способ передать cookie в JavaScript."
+explain: В режиме include браузеру нужен конкретный разрешённый origin. Это проверка доступа к ответу, а не способ передать cookie в JavaScript.

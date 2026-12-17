@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Когда React снимает подписку"
+title: Когда React снимает подписку
 minutes: 3
 ---
 

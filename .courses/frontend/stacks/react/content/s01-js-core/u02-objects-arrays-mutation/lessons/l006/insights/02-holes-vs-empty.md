@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Пропуск в массиве и значение undefined"
+title: Пропуск в массиве и значение undefined
 minutes: 2
 ---
 

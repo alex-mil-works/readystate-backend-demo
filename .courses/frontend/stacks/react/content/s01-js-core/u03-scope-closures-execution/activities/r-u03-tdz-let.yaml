@@ -1,8 +1,12 @@
 id: r-u03-tdz-let
 kind: single_choice
 phase: revision
-tags: [scope, tdz, let]
-reinforces: ['L008-js-lexical-scope-tdz']
+tags:
+  - scope
+  - tdz
+  - let
+reinforces:
+  - L008-js-lexical-scope-tdz
 source: original
 prompt: |
   Что произойдёт при выполнении этого кода?

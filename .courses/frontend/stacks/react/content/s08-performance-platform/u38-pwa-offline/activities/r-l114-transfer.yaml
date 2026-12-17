@@ -1,6 +1,9 @@
 id: r-l114-transfer
 kind: multi_select
 phase: revision
+reinforces:
+  - L114-pwa-install-update
+source: original
 prompt: Что предложить при появлении новой версии и наличии черновика?
 options:
   - id: a
@@ -9,11 +12,13 @@ options:
   - id: b
     text: Отложить перезагрузку до подтверждения
     correct: true
+  - id: extra-1
+    text: После обновления предложить восстановить сохранённый черновик
+    correct: true
   - id: c
     text: Немедленно очистить хранилище
   - id: d
     text: Перезагрузить без предупреждения
+  - id: extra-2
+    text: Положиться на сохранность состояния React после перезагрузки вкладки
 explain: Выпуск новой версии не должен лишать пользователя незавершённой работы.
-reinforces:
-  - L114-pwa-install-update
-source: original

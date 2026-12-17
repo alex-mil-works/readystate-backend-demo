@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Что защищает подпись JWT"
+title: Что защищает подпись JWT
 minutes: 3
 ---
 

@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Проверка значения типа unknown"
+title: Проверка значения типа unknown
 minutes: 3
 ---
 

@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Мок на границе"
+title: Мок на границе
 minutes: 3
 ---
 

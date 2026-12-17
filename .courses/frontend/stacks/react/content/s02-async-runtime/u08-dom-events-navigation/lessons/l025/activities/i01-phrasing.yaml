@@ -1,7 +1,7 @@
 id: i01
 kind: interview_phrasing
 phase: phrasing
-prompt: "Объясните вслух, что меняет `pushState`, когда возникает `popstate` и как восстановить выбранный фильтр по ссылке."
+prompt: Объясните вслух, что меняет `pushState`, когда возникает `popstate` и как восстановить выбранный фильтр по ссылке.
 rubric: |
   Ожидаемые пункты (30–60 сек):
   - pushState / replaceState не грузят документ и не шлют popstate

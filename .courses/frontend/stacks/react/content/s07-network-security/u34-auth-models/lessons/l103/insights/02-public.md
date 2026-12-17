@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Зачем публичному клиенту PKCE"
+title: Зачем публичному клиенту PKCE
 minutes: 3
 ---
 

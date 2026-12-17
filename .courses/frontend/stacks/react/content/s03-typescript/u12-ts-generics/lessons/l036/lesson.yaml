@@ -1,8 +1,8 @@
 id: L036-ts-keyof-mapped
 order: 36
-title: "Ключи объектов и типы их свойств"
+title: Ключи объектов и типы их свойств
 titleEn: keyof, Indexed Access, and Mapped Types
-essence: "keyof даёт тип ключей, T[K] — тип соответствующего свойства. Отображаемый тип позволяет получить из этих ключей новый тип объекта."
+essence: keyof даёт тип ключей, T[K] — тип соответствующего свойства. Отображаемый тип позволяет получить из этих ключей новый тип объекта.
 depth: mechanism
 required: true
 insights:

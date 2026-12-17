@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Что экспортировать"
+title: Что экспортировать
 minutes: 3
 ---
 

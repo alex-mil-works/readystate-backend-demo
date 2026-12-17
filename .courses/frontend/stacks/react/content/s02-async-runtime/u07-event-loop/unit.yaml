@@ -1,13 +1,9 @@
-# U07 — manifest юнита (порядок уроков).
-
 id: U07
 stageId: S02
-title: "Цикл событий и планирование задач"
+title: Цикл событий и планирование задач
 titleEn: Event Loop & Scheduling
-
 lessons:
   - lessons/l020
   - lessons/l021
   - lessons/l022
-
 activities: activities

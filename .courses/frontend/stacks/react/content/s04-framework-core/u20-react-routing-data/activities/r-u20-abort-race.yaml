@@ -1,0 +1,44 @@
+id: r-u20-abort-race
+kind: fix_code
+phase: revision
+tags:
+  - react
+  - fetch
+  - abort
+reinforces:
+  - L060-react-data-loading
+source: original
+prompt: Пользователь открыл комнату B, пока загружались сообщения A. Отмена уже подключена. Исправьте тело `catch` так, чтобы ошибки отменённого запроса не попадали на экран, а остальные по-прежнему передавались в `setError`. Проверяйте `signal.aborted`.
+code: |-
+  useEffect(() => {
+    const controller = new AbortController();
+    const { signal } = controller;
+    async function load() {
+      try {
+        const res = await fetch(`/api/rooms/${roomId}/messages`, { signal });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        if (!signal.aborted) setMessages(data);
+      } catch (error) {
+        setError(error);
+      }
+    }
+    load();
+    return () => controller.abort();
+  }, [roomId]);
+starter: setError(error);
+accepted:
+  - if (!signal.aborted) setError(error);
+  - |-
+    if (!signal.aborted) {
+      setError(error);
+    }
+  - if (!signal.aborted) { setError(error); }
+  - |-
+    if (signal.aborted) return;
+    setError(error);
+  - if (signal.aborted) return; setError(error);
+input: multiline
+check: code_fragment
+hint: У каждого запуска эффекта свой сигнал. Как определить, для какой комнаты ещё можно показывать ошибку?
+explain: При переходе в B очистка эффекта A вызывает `abort()`. Возникший `AbortError` относится к прежней комнате. Если B вернула HTTP 500, её сигнал по-прежнему активен и пользователь увидит ошибку. Та же проверка защищает запись сообщений после чтения тела ответа.

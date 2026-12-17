@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Что хранится в коммите"
+title: Что хранится в коммите
 minutes: 3
 ---
 

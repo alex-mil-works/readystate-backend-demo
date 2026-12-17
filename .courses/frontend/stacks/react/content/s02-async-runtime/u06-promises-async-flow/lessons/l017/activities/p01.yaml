@@ -1,7 +1,7 @@
 id: p01
 kind: multi_select
 phase: practice
-prompt: Какие обработчики передадут результат промиса `load()` дальше?
+prompt: Какие обработчики в `.then(обработчик)` передадут следующему звену результат вызова `load()`? Функция `load` возвращает промис заказа.
 options:
   - id: a
     text: "`() => load()`"
@@ -9,8 +9,13 @@ options:
   - id: b
     text: "`() => { return load() }`"
     correct: true
+  - id: extra-1
+    text: "`async () => await load()`"
+    correct: true
   - id: c
     text: "`() => { load() }`"
   - id: d
     text: "`() => load`"
-explain: Нужен сам промис. Блок без возврата даёт `undefined`, имя без вызова — функцию.
+  - id: extra-2
+    text: "`async () => { await load() }`"
+explain: Следующее звено получает результат возвращённого промиса. Если в блоке нет `return`, даже после `await` успешный обработчик отдаст `undefined`. Выражение `() => load` возвращает саму функцию.

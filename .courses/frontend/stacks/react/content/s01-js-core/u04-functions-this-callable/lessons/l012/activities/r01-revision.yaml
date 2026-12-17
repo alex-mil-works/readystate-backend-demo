@@ -5,16 +5,16 @@ prompt: |
   Что произойдёт при вызове обычной функции без объекта слева в strict mode?
 options:
   - id: a
-    text: '`this === undefined`'
+    text: Внутри функции `this` будет `undefined`
     correct: true
   - id: b
-    text: '`this === window`'
+    text: Внутри функции `this` будет равен `window`
   - id: c
-    text: '`this === null`'
+    text: Внутри функции `this` будет равен `null`
   - id: d
-    text: TypeError
+    text: Вызов сразу завершится ошибкой TypeError
 explain: |
-  В strict mode default binding устанавливает `this = undefined`. В sloppy mode — `globalThis` (window в браузере).
+  В strict mode default binding даёт `this = undefined`. В sloppy mode — `globalThis` (в браузере часто `window`).
 hints:
   - title: Четыре правила
     markdown: |
@@ -28,4 +28,4 @@ hints:
       const fn = obj.method;
       fn(); // this потерян — default binding
       ```
-      Решение: `bind`, arrow function или вызов через объект.
+      Решение: `bind`, стрелка или вызов через объект.

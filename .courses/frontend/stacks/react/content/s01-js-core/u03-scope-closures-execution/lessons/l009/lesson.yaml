@@ -1,16 +1,14 @@
 id: L009-js-closures
 order: 9
-title: "Замыкания и переменные внешней функции"
+title: Замыкания и переменные внешней функции
 titleEn: Closures & Captured Bindings
-essence: "Замыкание (closure) читает переменную из места объявления. Две фабрики черновиков получают две разные переменные."
+essence: Замыкание (closure) читает переменную из места объявления. Две фабрики черновиков получают две разные переменные.
 depth: mechanism
 required: true
-
 insights:
   - insights/01-closure-model.md
   - insights/02-practical-closures.md
   - insights/03-two-drafts.md
-
 activities:
   - activities/p01-order.yaml
   - activities/p02-number.yaml

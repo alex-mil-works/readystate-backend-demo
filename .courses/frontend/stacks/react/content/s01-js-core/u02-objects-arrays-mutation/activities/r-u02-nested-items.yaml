@@ -1,0 +1,25 @@
+id: r-u02-nested-items
+kind: fix_code
+phase: revision
+tags: [arrays, immutability, shallow-copy]
+reinforces: ['L007-js-mutation-copies']
+source: original
+prompt: |
+  Исправьте обновление так, чтобы исходный `order.items` не мутировал. Замените `push` присваиванием нового массива через spread. Сохраните запись в `next.items`.
+code: |
+  function addBun(order) {
+    const next = { ...order };
+    next.items.push({ sku: 'bun' });
+    return next;
+  }
+starter: |
+  next.items.push({ sku: 'bun' });
+accepted:
+  - "next.items = [...next.items, { sku: 'bun' }];"
+  - "next.items = [...order.items, { sku: 'bun' }];"
+input: multiline
+check: code_fragment
+hint: |
+  Spread верхнего уровня оставил общий массив. Нужна новая ссылка на `items` через `[...]`.
+explain: |
+  `push` меняет тот же массив, что и у `order`. Присваивание нового массива через spread пишет только в копию `next`.

@@ -1,9 +1,8 @@
 id: L047-react-state-snapshot
 order: 47
-title: "Состояние как снимок рендера"
+title: Состояние как снимок рендера
 titleEn: State as a Snapshot
-essence: Обработчик видит state того рендера, в котором он создан. setState
-  планирует следующий снимок, а не меняет текущий.
+essence: Обработчик видит state того рендера, в котором он создан. setState планирует следующий снимок, а не меняет текущий.
 depth: mechanism
 required: true
 insights:

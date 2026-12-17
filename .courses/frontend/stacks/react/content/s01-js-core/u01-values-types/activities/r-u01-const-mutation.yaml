@@ -1,7 +1,7 @@
 id: r-u01-const-mutation
 kind: single_choice
 phase: revision
-tags: [const, references, mutation]
+tags: [const, mutation, references]
 reinforces: ['L001-js-values-model']
 source: original
 prompt: |

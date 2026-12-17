@@ -13,5 +13,7 @@ options:
     text: "`const next = { ...cart }; next.note = 'gift'`"
   - id: clone
     text: "`const next = { ...cart, items: cart.items.map((item) => ({ ...item })) }; next.items[0].qty = 9`"
+  - id: rebind
+    text: "`const next = cart; next = { items: [] }`"
 explain: |
-  `draft` и `cart` — одна ссылка, поэтому запись `qty` и `push` меняют исходную корзину. `next.note` пишет в новый объект. `map` с копией позиции меняет уже другой товар, не исходный.
+  `draft` и `cart` — одна ссылка, поэтому запись `qty` и `push` меняют исходную корзину. `next.note` пишет в новый объект. `map` с копией позиции меняет уже другой товар, не исходный. Попытка присвоить переменной `next`, объявленной через `const`, другое значение выбросит `TypeError`. Исходная корзина останется без изменений.

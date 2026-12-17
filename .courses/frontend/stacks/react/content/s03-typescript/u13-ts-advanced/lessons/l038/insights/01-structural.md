@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Совместима форма"
+title: Совместима форма
 minutes: 3
 ---
 

@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Элемент — это описание"
+title: Элемент — это описание
 minutes: 3
 ---
 

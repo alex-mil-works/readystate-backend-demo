@@ -1,8 +1,8 @@
 id: L054-react-refs-dom
 order: 54
-title: "useRef и доступ к DOM"
+title: useRef и доступ к DOM
 titleEn: Refs, Escape Hatches, and DOM Interop
-essence: "Объект ref сохраняется между рендерами. Изменение current не обновляет экран, зато позволяет обратиться к узлу или таймеру из обработчика."
+essence: Объект ref сохраняется между рендерами. Изменение current не обновляет экран, зато позволяет обратиться к узлу или таймеру из обработчика.
 depth: application
 required: true
 insights:

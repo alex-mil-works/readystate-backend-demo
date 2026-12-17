@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Какие гарантии даёт HTTPS"
+title: Какие гарантии даёт HTTPS
 minutes: 3
 ---
 

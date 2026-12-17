@@ -1,0 +1,23 @@
+id: r-u05-map-identity
+kind: fix_code
+phase: revision
+tags: [map, identity, cache]
+reinforces: ['L015-js-map-set-symbol']
+source: original
+prompt: |
+  Идентификаторы пользователей всегда числовые. Кэш должен обновлять запись с тем же `id`, а не создавать вторую. Исправьте ключ в `set`, передав сам `user.id`.
+code: |
+  const cache = new Map();
+  function put(user) {
+    cache.set({ id: user.id }, user);
+  }
+starter: |
+  cache.set({ id: user.id }, user);
+accepted:
+  - "cache.set(user.id, user);"
+input: multiline
+check: code_fragment
+hint: |
+  Объектный литерал каждый раз — новая ссылка. Для `Map` это другой ключ.
+explain: |
+  Ключи-объекты сравниваются по идентичности. Новый `{ id: user.id }` не совпадёт с прошлым. Числовой `user.id` стабилен между вызовами; `String(user.id)` склеил бы `1` и `"1"`, если типы когда-нибудь смешаются.

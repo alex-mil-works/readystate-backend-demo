@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Адрес — это состояние"
+title: Адрес — это состояние
 minutes: 3
 ---
 

@@ -1,9 +1,8 @@
 id: L032-ts-object-types
 order: 32
-title: "Типы объектов, псевдонимы и интерфейсы"
+title: Типы объектов, псевдонимы и интерфейсы
 titleEn: Object Types, Aliases, and Interfaces
-essence: Объектный тип описывает форму. Свежий литерал проверяют на лишние поля.
-  `interface` умеет сливаться, union удобнее писать через `type`.
+essence: Объектный тип описывает форму. Свежий литерал проверяют на лишние поля. `interface` умеет сливаться, union удобнее писать через `type`.
 depth: application
 required: true
 insights:

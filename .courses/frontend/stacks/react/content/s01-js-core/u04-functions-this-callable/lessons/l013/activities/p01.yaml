@@ -1,7 +1,7 @@
 id: p01
 kind: multi_select
 phase: practice
-prompt: Какие вызовы сразу передают обычной функции `sum(a, b)` числа 2 и 3 отдельными аргументами?
+prompt: Какие вызовы используют `call` или `apply` и сразу передают обычной функции `sum(a, b)` числа 2 и 3 отдельными аргументами?
 options:
   - id: a
     text: "`sum.call(null, 2, 3)`"
@@ -11,9 +11,11 @@ options:
     correct: true
   - id: c
     text: "`sum(...[2, 3])`"
-    correct: true
   - id: d
     text: "`sum.call(null, [2, 3])`"
   - id: e
     text: "`sum.bind(null, 2, 3)`"
-explain: "`apply` разворачивает список, `call` принимает аргументы по одному. `bind` откладывает вызов."
+  - id: f
+    text: "`sum.apply(null, 2, 3)`"
+explain: |
+  Нужны именно `call`/`apply` с немедленным вызовом: `call` принимает список аргументов, `apply` — массив или массивоподобный объект. Spread вызывает `sum` без этих методов. `bind` только создаёт новую функцию. `apply` с двумя числами вместо массива — ошибка использования.

@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Что показывает балл Lighthouse"
+title: Что показывает балл Lighthouse
 minutes: 3
 ---
 

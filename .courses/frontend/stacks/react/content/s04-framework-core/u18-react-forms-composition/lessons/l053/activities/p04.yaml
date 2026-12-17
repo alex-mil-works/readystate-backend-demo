@@ -1,8 +1,37 @@
 id: p04
 kind: fix_code
 phase: practice
-prompt: Какой атрибут задаёт имя поля в `FormData`?
-starter: ""
+prompt: Сделайте поле управляемым. После `type="search"` укажите `value` из `query`, затем `onChange` с вызовом `setQuery`. Параметр стрелочной функции назовите `event` или `e`.
+code: |
+  function SearchBox() {
+    const [query, setQuery] = useState('');
+    return <input type="search" defaultValue={query} />;
+  }
+starter: |
+  <input type="search" defaultValue={query} />
 accepted:
-  - name
-explain: Одного `id` для включения поля недостаточно.
+  - <input type="search" value={query} onChange={e => setQuery(e.target.value)} />
+  - |-
+    <input type="search"
+      value={query}
+      onChange={e => setQuery(e.target.value)} />
+  - <input type="search" value={query} onChange={e => setQuery(e.currentTarget.value)} />
+  - |-
+    <input type="search"
+      value={query}
+      onChange={e => setQuery(e.currentTarget.value)} />
+  - <input type="search" value={query} onChange={event => setQuery(event.target.value)} />
+  - |-
+    <input type="search"
+      value={query}
+      onChange={event => setQuery(event.target.value)} />
+  - <input type="search" value={query} onChange={event => setQuery(event.currentTarget.value)} />
+  - |-
+    <input type="search"
+      value={query}
+      onChange={event => setQuery(event.currentTarget.value)} />
+input: multiline
+check: code_fragment
+hint: |
+  Управляемое поле использует `value` и `onChange`, а не `defaultValue`.
+explain: "`defaultValue` задаёт начальный текст неуправляемого поля. В управляемом поле `value` приходит из состояния, а `onChange` сразу обновляет его при вводе."

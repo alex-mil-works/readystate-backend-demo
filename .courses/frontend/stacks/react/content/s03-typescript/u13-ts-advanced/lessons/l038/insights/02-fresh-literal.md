@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Свежий литерал строже"
+title: Свежий литерал строже
 minutes: 3
 ---
 

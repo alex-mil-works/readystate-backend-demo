@@ -1,16 +1,13 @@
 id: L028-js-capability-apis
 order: 28
-title: "Возможности браузера, разрешения и видимость страницы"
+title: Возможности браузера, разрешения и видимость страницы
 titleEn: Permissions, Visibility & Capability APIs
-essence: >-
-  Запрос разрешения и проверка возможности — разные шаги. Скрытая вкладка не должна крутить ту же работу, что видимая.
+essence: Запрос разрешения и проверка возможности — разные шаги. Скрытая вкладка не должна крутить ту же работу, что видимая.
 depth: tradeoff
 required: true
-
 insights:
   - insights/01-permissions.md
   - insights/02-visibility.md
-
   - insights/03-case.md
 activities:
   - activities/p01.yaml

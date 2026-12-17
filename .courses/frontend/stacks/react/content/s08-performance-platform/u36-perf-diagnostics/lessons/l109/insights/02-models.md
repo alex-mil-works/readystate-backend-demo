@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Для чего применяют RAIL и PRPL"
+title: Для чего применяют RAIL и PRPL
 minutes: 3
 ---
 

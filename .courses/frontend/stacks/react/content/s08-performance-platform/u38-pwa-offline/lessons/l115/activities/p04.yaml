@@ -1,8 +1,16 @@
 id: p04
 kind: fix_code
 phase: practice
-prompt: Какое событие транзакции IndexedDB означает её успешное завершение? Без префикса on.
-starter: ""
+prompt: Нужно показать «Сохранено» только после успешного завершения всей транзакции IndexedDB. Перенесите обработчик на нужное событие объекта `tx`. Используйте запись через свойство `on…`.
+code: |-
+  const tx = db.transaction('drafts', 'readwrite');
+  const request = tx.objectStore('drafts').put(draft);
+  request.onsuccess = showSaved;
+  tx.onabort = showFailure;
+starter: request.onsuccess = showSaved;
 accepted:
-  - complete
-explain: Успех отдельного запроса ещё не гарантирует успех всей транзакции.
+  - tx.oncomplete = showSaved;
+input: short
+check: code_fragment
+hint: Успешная запись одного объекта ещё не гарантирует завершения транзакции.
+explain: После `success` отдельного запроса вся транзакция ещё может откатиться. `complete` приходит при успешном завершении транзакции.

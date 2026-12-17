@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Что впекается в клиент"
+title: Что впекается в клиент
 minutes: 3
 ---
 

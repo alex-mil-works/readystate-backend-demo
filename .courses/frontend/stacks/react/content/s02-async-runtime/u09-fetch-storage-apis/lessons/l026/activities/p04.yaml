@@ -1,8 +1,18 @@
 id: p04
 kind: fix_code
 phase: practice
-prompt: "Вставьте свойство в `fetch(url, { signal: controller.___ })`."
-starter: ""
+prompt: "`load` получает `AbortSignal` вторым аргументом. Исправьте опции `fetch`, чтобы отмена запроса дошла до браузера. Сохраните имя параметра `signal`."
+code: |-
+  async function load(url, signal) {
+    const res = await fetch(url, {});
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return res.json();
+  }
+starter: fetch(url, {})
 accepted:
-  - signal
-explain: Контроллер управляет отменой, а сигнал передают операции.
+  - fetch(url, { signal })
+  - "fetch(url, { signal: signal })"
+input: short
+check: code_fragment
+hint: У второго аргумента `fetch` есть поле для сигнала отмены.
+explain: "`fetch` слушает сигнал, переданный в опциях. Вызывающий код может отменить запрос через контроллер и отдельно обработать отмену. Ответ HTTP 404 сам по себе промис `fetch` не отклоняет."

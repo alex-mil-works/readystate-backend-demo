@@ -1,0 +1,51 @@
+id: r-u17-stale-cleanup
+kind: fix_code
+phase: revision
+tags: [react, effects, cleanup]
+reinforces: ['L051-react-effects-cleanup']
+source: original
+prompt: |
+  Компонент получает пропсы `onTick` и `delay`. Интервал продолжает тикать после размонтирования и плодит лишние таймеры при смене пропсов. Исправьте эффект: верните cleanup и перечислите оба пропса в массиве зависимостей.
+code: |
+  useEffect(() => {
+    const id = setInterval(() => {
+      onTick();
+    }, delay);
+  });
+starter: |
+  useEffect(() => {
+    const id = setInterval(() => {
+      onTick();
+    }, delay);
+  });
+accepted:
+  - |
+    useEffect(() => {
+      const id = setInterval(() => {
+        onTick();
+      }, delay);
+      return () => clearInterval(id);
+    }, [onTick, delay]);
+  - |
+    useEffect(() => {
+      const id = setInterval(() => {
+        onTick();
+      }, delay);
+      return () => clearInterval(id);
+    }, [delay, onTick]);
+  - |
+    useEffect(() => {
+      const id = setInterval(onTick, delay);
+      return () => clearInterval(id);
+    }, [onTick, delay]);
+  - |
+    useEffect(() => {
+      const id = setInterval(onTick, delay);
+      return () => clearInterval(id);
+    }, [delay, onTick]);
+input: multiline
+check: code_fragment
+hint: |
+  Cleanup снимает тот же `id`, который создал эффект. В зависимости входят все реактивные значения, которые читает эффект — здесь и `delay`, и `onTick`.
+explain: |
+  Эффект без массива зависимостей запускается после каждого commit и без cleanup оставляет прежние интервалы. Верните функцию очистки `() => clearInterval(id)` и укажите `[onTick, delay]` (порядок в массиве не важен), чтобы при смене пропсов React сначала очистил старый таймер, а затем создал новый.

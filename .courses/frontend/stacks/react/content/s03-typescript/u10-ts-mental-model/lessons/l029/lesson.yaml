@@ -1,8 +1,8 @@
 id: L029-ts-compile-boundary
 order: 29
-title: "Что TypeScript проверяет до запуска"
+title: Что TypeScript проверяет до запуска
 titleEn: What TypeScript Adds — and What It Does Not
-essence: "Аннотации типов помогают проверить программу до запуска. Полученные из сети значения всё равно требуют проверки."
+essence: Аннотации типов помогают проверить программу до запуска. Полученные из сети значения всё равно требуют проверки.
 depth: mechanism
 required: true
 insights:

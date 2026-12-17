@@ -5,19 +5,19 @@ tags: [functions, declaration, expression, arrow]
 reinforces: ['L011-js-function-forms']
 source: original
 prompt: |
-  Какая форма функции поднимается (hoisting) целиком — имя и тело?
+  Какая форма функции поднимается целиком — и имя, и тело?
 options:
   - id: a
-    text: Function declaration
+    text: Объявление `function foo() {}`
     correct: true
   - id: b
-    text: Function expression
+    text: Выражение `const foo = function () {}`
   - id: c
-    text: Arrow function
+    text: Стрелка `const foo = () => {}`
   - id: d
-    text: Все три
+    text: Любая из трёх форм поднимается одинаково
 explain: |
-  Только `function foo() {}` поднимается целиком. Expression и arrow поднимаются только как binding (var → undefined, let/const → TDZ).
+  Только `function foo() {}` поднимается целиком. У expression и arrow поднимается binding: для `var` это `undefined`, для `let`/`const` — TDZ.
 hints:
   - title: Hoisting форм функций
     markdown: |

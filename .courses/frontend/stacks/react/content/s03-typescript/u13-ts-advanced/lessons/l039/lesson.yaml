@@ -1,8 +1,8 @@
 id: L039-ts-discriminated-satisfies
 order: 39
-title: "Объединения с общим признаком и satisfies"
+title: Объединения с общим признаком и satisfies
 titleEn: Discriminated Unions, Guards, and satisfies
-essence: "Проверка общего поля с литеральными значениями сужает тип. Оператор satisfies проверяет совместимость выражения с заданным типом."
+essence: Проверка общего поля с литеральными значениями сужает тип. Оператор satisfies проверяет совместимость выражения с заданным типом.
 depth: application
 required: true
 insights:

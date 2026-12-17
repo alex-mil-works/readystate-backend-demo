@@ -2,14 +2,12 @@ id: L011-js-function-forms
 order: 11
 title: Формы функций и способы вызова
 titleEn: Function Forms & Invocation Patterns
-essence: "Объявление, функциональное выражение и стрелочная функция отличаются правилами вызова и доступностью до строки объявления."
+essence: Объявление, функциональное выражение и стрелочная функция отличаются правилами вызова и доступностью до строки объявления.
 depth: mechanism
 required: true
-
 insights:
   - insights/01-function-forms.md
   - insights/02-invocation-and-arguments.md
-
   - insights/03-case.md
 activities:
   - activities/p01.yaml

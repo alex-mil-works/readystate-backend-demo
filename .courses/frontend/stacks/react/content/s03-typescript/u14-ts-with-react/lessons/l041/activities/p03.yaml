@@ -1,8 +1,16 @@
 id: p03
 kind: fix_code
 phase: practice
-prompt: Вставьте имя DOM-типа в `React.ChangeEvent<___>` для `textarea`.
-starter: ""
+prompt: Обработчик передают в `onChange` элемента `<textarea>`. Исправьте параметр типа `React.ChangeEvent`, сохранив полное имя типа события.
+code: |-
+  function onNote(event: React.ChangeEvent<HTMLInputElement>) {
+    setNote(event.currentTarget.value);
+  }
+  <textarea onChange={onNote} />
+starter: React.ChangeEvent<HTMLInputElement>
 accepted:
-  - HTMLTextAreaElement
-explain: Параметр описывает элемент, на котором зарегистрирован обработчик.
+  - React.ChangeEvent<HTMLTextAreaElement>
+input: short
+check: code_fragment
+hint: Тип DOM-элемента определяет, какие свойства доступны у `currentTarget`.
+explain: У многострочного поля тип `HTMLTextAreaElement`. Параметр `ChangeEvent` описывает элемент, на котором установлен обработчик.

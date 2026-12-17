@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Когда полезны useMemo и useCallback"
+title: Когда полезны useMemo и useCallback
 minutes: 3
 ---
 

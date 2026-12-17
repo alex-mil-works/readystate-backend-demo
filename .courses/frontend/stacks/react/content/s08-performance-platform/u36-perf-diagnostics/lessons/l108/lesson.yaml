@@ -1,8 +1,8 @@
 id: L108-perf-devtools
 order: 108
-title: "Профиль производительности и отчёт Lighthouse"
+title: Профиль производительности и отчёт Lighthouse
 titleEn: DevTools, Lighthouse, and Timelines
-essence: "Отчёт Lighthouse помогает выдвинуть гипотезу. Запись взаимодействия в DevTools и данные реальных посещений позволяют её проверить."
+essence: Отчёт Lighthouse помогает выдвинуть гипотезу. Запись взаимодействия в DevTools и данные реальных посещений позволяют её проверить.
 depth: perf
 required: true
 insights:

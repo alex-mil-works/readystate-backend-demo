@@ -1,8 +1,46 @@
 id: p04
 kind: fix_code
 phase: practice
-prompt: Какой пропс читает компонент `Frame` для отображения `<Frame><List /></Frame>`?
-starter: ""
+prompt: |
+  Оболочка `Frame` должна показать вложенный `<List />` из вызова `<Frame title="Заказы"><List /></Frame>`. Исправьте параметры и JSX: прочитайте `children` и отрендерите его под заголовком.
+code: |
+  function Frame({ title }) {
+    return (
+      <section>
+        <h2>{title}</h2>
+      </section>
+    );
+  }
+starter: |
+  function Frame({ title }) {
+    return (
+      <section>
+        <h2>{title}</h2>
+      </section>
+    );
+  }
 accepted:
-  - children
-explain: Список создан снаружи, а место отображения задаёт оболочка.
+  - |
+    function Frame({ title, children }) {
+      return (
+        <section>
+          <h2>{title}</h2>
+          {children}
+        </section>
+      );
+    }
+  - |
+    function Frame({ children, title }) {
+      return (
+        <section>
+          <h2>{title}</h2>
+          {children}
+        </section>
+      );
+    }
+input: multiline
+check: code_fragment
+hint: |
+  Вложенные элементы приходят в проп `children`.
+explain: |
+  Список создаётся снаружи; оболочка лишь выбирает место через `{children}`.

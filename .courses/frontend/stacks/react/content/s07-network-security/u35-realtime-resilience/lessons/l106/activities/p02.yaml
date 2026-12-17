@@ -1,9 +1,18 @@
 id: p02
 kind: fix_code
 phase: practice
-prompt: Какой заголовок передаёт ожидаемый ETag для условного обновления?
-starter: ""
+prompt: Клиент сохранил сильный ETag загруженной версии. Сервер поддерживает условную запись. Исправьте имя заголовка так, чтобы `PUT` прошёл только при совпадении текущей версии с `etag`.
+code: |-
+  await fetch(url, {
+    method: 'PUT',
+    headers: { 'If-None-Match': etag },
+    body: draft
+  });
+starter: "{ 'If-None-Match': etag }"
 accepted:
-  - If-Match
-  - if-match
-explain: Это предусловие защищает от записи поверх другой версии.
+  - "{ 'If-Match': etag }"
+  - "{ 'if-match': etag }"
+input: short
+check: code_fragment
+hint: Сервер должен выполнить операцию при совпадении тега.
+explain: "`If-Match` позволяет серверу проверить версию перед изменением данных. Если она устарела, ожидайте `412 Precondition Failed`. Сохраните черновик и предложите сравнить его с новой версией."

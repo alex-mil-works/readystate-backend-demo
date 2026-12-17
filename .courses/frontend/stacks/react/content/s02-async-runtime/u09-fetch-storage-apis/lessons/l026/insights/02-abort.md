@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Как отменить запрос"
+title: Как отменить запрос
 minutes: 3
 ---
 

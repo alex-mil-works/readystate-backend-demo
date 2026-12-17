@@ -1,8 +1,24 @@
 id: p04
 kind: fix_code
 phase: practice
-prompt: "В `setRows(prev => prev.___(r => r.id === id ? { ...r, qty } : r))` заполните метод преобразования без смены длины."
-starter: ""
+prompt: Увеличьте `qty` на единицу у строки с нужным `id`. Напишите один вызов `setRows` с функцией обновления `prev => prev.map(...)`. Параметр `map` назовите `r`. Используйте `r.id === id`, тернарный оператор и spread. Сохраните ссылки остальных строк.
+code: |
+  function bumpQty(id) {
+    const row = rows.find((r) => r.id === id);
+    row.qty += 1;
+    setRows(rows);
+  }
+starter: |
+  const row = rows.find((r) => r.id === id);
+  row.qty += 1;
+  setRows(rows);
 accepted:
-  - map
-explain: Получаем новый массив, а остальные элементы остаются прежними.
+  - "setRows((prev) => prev.map((r) => (r.id === id ? { ...r, qty: r.qty + 1 } : r)));"
+  - "setRows(prev => prev.map(r => (r.id === id ? { ...r, qty: r.qty + 1 } : r)));"
+  - "setRows(prev => prev.map(r => r.id === id ? { ...r, qty: r.qty + 1 } : r));"
+  - "setRows((prev) => prev.map((r) => r.id === id ? { ...r, qty: r.qty + 1 } : r));"
+input: multiline
+check: code_fragment
+hint: |
+  Нужен новый массив и новый объект изменённой строки — обычно через `map` и spread.
+explain: Если изменить объект, найденный через `find`, поменяется и предыдущий снимок состояния. `map` создаёт новый массив, а spread копирует только изменяемую строку. Когда `id` отсутствует, обращение к `row.qty` в исходном коде также вызвало бы ошибку.

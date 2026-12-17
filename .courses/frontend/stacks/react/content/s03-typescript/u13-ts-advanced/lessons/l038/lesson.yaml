@@ -1,8 +1,8 @@
 id: L038-ts-structural-excess
 order: 38
-title: "Структурная типизация и лишние свойства"
+title: Структурная типизация и лишние свойства
 titleEn: Structural Typing and Excess Properties
-essence: "TypeScript сравнивает структуру типов. Литерал, переданный напрямую, в некоторых случаях проходит дополнительную проверку на лишние поля."
+essence: TypeScript сравнивает структуру типов. Литерал, переданный напрямую, в некоторых случаях проходит дополнительную проверку на лишние поля.
 depth: tradeoff
 required: true
 insights:

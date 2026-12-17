@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "State и два вида ref"
+title: State и два вида ref
 minutes: 3
 ---
 

@@ -1,16 +1,13 @@
 id: L015-js-map-set-symbol
 order: 15
-title: "Map, Set, Symbol и протокол итерации"
+title: Map, Set, Symbol и протокол итерации
 titleEn: Map, Set, Symbol & Iteration Protocols
-essence: >-
-  Коллекции с произвольными ключами, уникальные значения, символы и протокол итерации — for...of, spread, деструктуризация.
+essence: Коллекции с произвольными ключами, уникальные значения, символы и протокол итерации — for...of, spread, деструктуризация.
 depth: application
 required: true
-
 insights:
   - insights/01-map-set.md
   - insights/02-symbol-iteration.md
-
   - insights/03-case.md
 activities:
   - activities/p01.yaml

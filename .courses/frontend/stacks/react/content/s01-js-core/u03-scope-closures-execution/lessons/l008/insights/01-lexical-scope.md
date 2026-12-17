@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Где JavaScript ищет переменную"
+title: Где JavaScript ищет переменную
 minutes: 4
 ---
 

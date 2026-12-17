@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Ссылка на узел DOM"
+title: Ссылка на узел DOM
 minutes: 3
 ---
 

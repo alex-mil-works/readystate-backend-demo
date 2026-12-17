@@ -1,8 +1,18 @@
 id: p04
 kind: fix_code
 phase: practice
-prompt: Дополните `icon.___('button')` для поиска ближайшей кнопки вверх по дереву.
-starter: ""
+prompt: Внутри кнопки может быть иконка. Исправьте поиск через `closest`, чтобы клик по иконке тоже находил кнопку. Оставьте селектор `button`.
+code: |-
+  list.addEventListener('click', (event) => {
+    const target = event.target;
+    if (!(target instanceof Element)) return;
+    const button = target.querySelector('button');
+    if (button && list.contains(button)) openOrder(button.dataset.id);
+  });
+starter: target.querySelector('button')
 accepted:
-  - closest
-explain: Поиск начинается с самого элемента.
+  - target.closest('button')
+input: short
+check: code_fragment
+hint: Поиск нужно начинать с самого элемента и продолжать по его предкам.
+explain: "`closest` проверяет элемент и его предков. `querySelector` ищет потомка. Проверка `list.contains` не даёт обработчику выбрать кнопку за пределами списка."

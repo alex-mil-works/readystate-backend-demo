@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Где живут стили"
+title: Где живут стили
 minutes: 3
 ---
 

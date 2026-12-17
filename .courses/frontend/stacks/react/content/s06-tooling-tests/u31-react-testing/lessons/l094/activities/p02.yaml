@@ -1,8 +1,13 @@
 id: p02
 kind: fix_code
 phase: practice
-prompt: "Какой метод Playwright вставить в `page.___('button', { name: 'Купить' })`?"
-starter: ""
+prompt: После смены CSS-классов тест перестал находить кнопку «Купить». Замените локатор на `getByRole`, укажите роль и доступное имя. Оставьте вызов `click` за пределами ответа.
+code: await page.locator('.buy-btn').click();
+starter: page.locator('.buy-btn')
 accepted:
-  - getByRole
-explain: Поиск описывает роль и доступное имя кнопки.
+  - "page.getByRole('button', { name: 'Купить' })"
+  - "page.getByRole('button', { name: 'Купить', exact: true })"
+input: short
+check: code_fragment
+hint: Первый аргумент — роль элемента. Имя передаётся в опциях.
+explain: При изменении класса локатор продолжит искать кнопку по роли и доступному имени. Если таких кнопок несколько, сначала ограничьте поиск нужной карточкой товара.
