@@ -2,19 +2,19 @@ id: r01
 kind: single_choice
 phase: revision
 prompt: |
-  Почему arrow function удобна для callback в `setInterval` внутри конструктора?
+  Почему стрелка удобна как callback в setInterval внутри конструктора?
 options:
   - id: a
-    text: Arrow берёт this из лексического scope — в конструкторе это экземпляр
+    text: Она замыкает this конструктора — экземпляр
     correct: true
   - id: b
-    text: Arrow автоматически вызывает bind
+    text: Движок сам вызывает для неё bind перед таймером
   - id: c
-    text: setInterval специально обрабатывает arrow functions
+    text: setInterval отдельно распознаёт стрелочные функции
   - id: d
-    text: Arrow function получает this = window
+    text: У стрелки в колбэке this всегда равен window
 explain: |
-  Arrow function не имеет собственного `this` — берёт из scope, где определена. Внутри конструктора `this` = новый экземпляр, и arrow замыкается на него.
+  У стрелки нет собственного `this` — берётся scope, где она объявлена. В конструкторе это новый экземпляр, поэтому таймер пишет в его поля.
 hints:
   - title: Arrow vs обычная в callback
     markdown: |
@@ -24,9 +24,9 @@ hints:
         // Обычная: this = globalThis (default binding)
         setInterval(function() { this.sec++; }, 1000);
         // Arrow: this = экземпляр Timer
-        setInterval(() => { this.sec--; }, 1000);
+        setInterval(() => { this.sec++; }, 1000);
       }
       ```
   - title: call/apply/bind на arrow
     markdown: |
-      `call`, `apply`, `bind` **не меняют** `this` у arrow function. Но `bind` может частично применить аргументы.
+      `call`, `apply`, `bind` **не меняют** `this` у стрелки. Но `bind` всё ещё может частично зафиксировать аргументы.

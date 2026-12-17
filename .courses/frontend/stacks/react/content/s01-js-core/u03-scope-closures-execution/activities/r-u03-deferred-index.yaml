@@ -1,0 +1,27 @@
+id: r-u03-deferred-index
+kind: fix_code
+phase: revision
+tags: [closures, var, handlers]
+reinforces: ['L010-js-var-let-const-loops']
+source: original
+prompt: |
+  В цикле с `var` все кнопки вызывают `save` с одним и тем же индексом. Сохраните текущий индекс в блочной переменной `index` внутри тела цикла. Используйте её в отложенном обработчике. Сохраните объявление `var i` в заголовке цикла.
+code: |
+  for (var i = 0; i < rows.length; i++) {
+    rows[i].onclick = () => save(i);
+  }
+starter: |
+  rows[i].onclick = () => save(i);
+accepted:
+  - |
+    const index = i;
+    rows[i].onclick = () => save(index);
+  - |
+    let index = i;
+    rows[i].onclick = () => save(index);
+input: multiline
+check: code_fragment
+hint: |
+  Внутри итерации нужна блочная переменная с именем `index` — `const` или `let`.
+explain: |
+  `var i` одна на весь цикл. Переменная `index` внутри тела фиксирует значение на этой итерации, и отложенный обработчик читает уже её.

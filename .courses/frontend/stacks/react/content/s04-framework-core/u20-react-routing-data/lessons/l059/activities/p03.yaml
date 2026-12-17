@@ -1,8 +1,20 @@
 id: p03
 kind: fix_code
 phase: practice
-prompt: Заполните метод `params.___('page', '2')`, заменяющий все прежние значения ключа одним.
-starter: ""
+prompt: |
+  В адресе уже есть `page=1`. Нужно заменить значение ключа на `2`, а не добавить второе. Исправьте вызов метода `URLSearchParams`.
+code: |
+  const params = new URLSearchParams(search);
+  params.append('page', '2');
+  navigate(`?${params}`);
+starter: |
+  params.append('page', '2');
 accepted:
-  - set
-explain: "`append` добавил бы ещё одно значение."
+  - "params.set('page', '2');"
+  - 'params.set("page", "2");'
+input: multiline
+check: code_fragment
+hint: |
+  `set` перезаписывает все значения ключа одним, `append` добавляет ещё одно.
+explain: |
+  `append` оставил бы `page=1&page=2`. `set` заменяет прежние значения ключа одним новым — удобно для пагинации в query.

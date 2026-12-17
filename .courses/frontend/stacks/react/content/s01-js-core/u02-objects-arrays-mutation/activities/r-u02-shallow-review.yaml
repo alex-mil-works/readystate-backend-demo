@@ -1,0 +1,36 @@
+id: r-u02-shallow-review
+kind: multi_select
+phase: revision
+tags: [mutation, shallow-copy, review]
+reinforces: ['L007-js-mutation-copies']
+source: original
+prompt: |
+  Code review. Функция должна вернуть обновлённую копию заказа и не трогать исходный `order`. Какие строки всё же меняют исходные данные?
+  ```js
+  function bump(order) {
+    const next = { ...order };
+    next.items[0].qty += 1;
+    next.note = 'rush';
+    order.updatedAt = Date.now();
+    next.items = order.items.map((item) => ({ ...item }));
+    return next;
+  }
+  ```
+  Рассматривайте фрагмент до любых исправлений: отметьте вредные операции.
+options:
+  - id: nested
+    text: "`next.items[0].qty += 1`"
+    correct: true
+  - id: stamp
+    text: "`order.updatedAt = Date.now()`"
+    correct: true
+  - id: spread
+    text: "`const next = { ...order }`"
+  - id: note
+    text: "`next.note = 'rush'`"
+  - id: remap
+    text: "`next.items = order.items.map((item) => ({ ...item }))`"
+  - id: ret
+    text: "`return next`"
+explain: |
+  Spread копирует только верхний уровень, поэтому запись в `items[0]` бьёт по общему объекту позиции. Прямая запись в `order.updatedAt` меняет исходник явно. Новое поле `note`, переназначение `items` через `map` и `return` сами по себе исходный заказ не мутируют — но строка с `qty` уже успела повредить данные до `map`.

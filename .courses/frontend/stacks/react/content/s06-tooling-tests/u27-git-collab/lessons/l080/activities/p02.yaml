@@ -2,9 +2,10 @@ id: p02
 kind: predict_output
 phase: practice
 code: |-
-  git checkout -b lesson-keyboard
-  # правка, затем
-  git commit -m "feat: стрелки в плеере урока"
+  git switch -c lesson-keyboard
+  # После изменения отслеживаемого файла:
+  git add -u
+  git commit -m "Добавить навигацию стрелками в уроке"
 question: Где окажется новый коммит?
 choices:
   - id: a

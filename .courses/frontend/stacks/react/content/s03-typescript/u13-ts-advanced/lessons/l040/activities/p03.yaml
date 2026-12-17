@@ -1,8 +1,16 @@
 id: p03
 kind: fix_code
 phase: practice
-prompt: Какой метод вставить в `Number.___(price)` для проверки конечного числа без приведения?
-starter: ""
+prompt: Из API иногда приходит строка `"20"`. Замените глобальную проверку её строгим аналогом из `Number`, чтобы пропускать только конечные числа без приведения.
+code: |-
+  function readPrice(price) {
+    if (!isFinite(price)) throw new TypeError('Invalid price');
+    return price;
+  }
+starter: isFinite(price)
 accepted:
-  - isFinite
-explain: Глобальная функция может преобразовать строку.
+  - Number.isFinite(price)
+input: short
+check: code_fragment
+hint: Глобальная функция сначала пытается преобразовать аргумент в число.
+explain: '`Number.isFinite` отклоняет строки, `null`, `NaN` и бесконечности. В TypeScript у параметра `unknown` для сужения типа дополнительно проверьте `typeof price === "number"`.'

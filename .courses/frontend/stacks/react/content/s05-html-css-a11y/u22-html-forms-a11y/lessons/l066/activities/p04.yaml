@@ -1,8 +1,16 @@
 id: p04
 kind: fix_code
 phase: practice
-prompt: Заполните `<label for="___">Email</label><input id="mail">`.
-starter: ""
+prompt: В обычном HTML подпись не связана с полем. Исправьте значение `for` в теге `label`.
+code: |
+  <label for="">Email</label>
+  <input id="mail" type="email" name="email" />
+starter: |
+  <label for="">Email</label>
 accepted:
-  - mail
-explain: "`for` ссылается на ID поля."
+  - <label for="mail">Email</label>
+input: multiline
+check: code_fragment
+hint: Сопоставьте значение `for` с идентификатором поля. В JSX этот атрибут назывался бы `htmlFor`.
+explain: |
+  `for` ссылается на ID поля. Тогда клик по подписи фокусирует input и улучшает доступность.

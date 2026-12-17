@@ -1,0 +1,45 @@
+id: r-u18-controlled-fix
+kind: fix_code
+phase: revision
+tags:
+  - react
+  - forms
+  - controlled
+reinforces:
+  - L053-react-controlled-inputs
+source: original
+prompt: Сделайте флажок управляемым. После `type="checkbox"` укажите `checked` из `agree`, затем `onChange` с вызовом `setAgree`. Параметр стрелочной функции назовите `e` или `event`.
+code: |
+  function Terms() {
+    const [agree, setAgree] = useState(false);
+    return <input type="checkbox" defaultChecked={agree} />;
+  }
+starter: |
+  <input type="checkbox" defaultChecked={agree} />
+accepted:
+  - <input type="checkbox" checked={agree} onChange={e => setAgree(e.target.checked)} />
+  - |-
+    <input type="checkbox"
+      checked={agree}
+      onChange={e => setAgree(e.target.checked)} />
+  - <input type="checkbox" checked={agree} onChange={e => setAgree(e.currentTarget.checked)} />
+  - |-
+    <input type="checkbox"
+      checked={agree}
+      onChange={e => setAgree(e.currentTarget.checked)} />
+  - <input type="checkbox" checked={agree} onChange={event => setAgree(event.target.checked)} />
+  - |-
+    <input type="checkbox"
+      checked={agree}
+      onChange={event => setAgree(event.target.checked)} />
+  - <input type="checkbox" checked={agree} onChange={event => setAgree(event.currentTarget.checked)} />
+  - |-
+    <input type="checkbox"
+      checked={agree}
+      onChange={event => setAgree(event.currentTarget.checked)} />
+input: multiline
+check: code_fragment
+hint: |
+  Для флажка пара — `checked` / `onChange`, а не `defaultChecked`.
+explain: |
+  `defaultChecked` задаёт только старт. Управляемый чекбокс читает `checked` из state и обновляет его в `onChange`.

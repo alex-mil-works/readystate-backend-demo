@@ -1,8 +1,14 @@
 id: p04
 kind: fix_code
 phase: practice
-prompt: Заполните `Promise.___([a,b])` для ожидания первого успеха, даже если первым пришёл отказ.
-starter: ""
+prompt: Два зеркала отдают одну и ту же версию каталога. Нужен первый успешный результат, даже если другое зеркало уже ответило ошибкой. Замените метод `Promise`, сохранив массив запросов.
+code: |-
+  const requests = [load(primary), load(mirror)];
+  const catalog = await Promise.race(requests);
+starter: Promise.race(requests)
 accepted:
-  - any
-explain: "`race` завершился бы при первом исходе."
+  - Promise.any(requests)
+input: short
+check: code_fragment
+hint: Первый завершившийся запрос может оказаться неудачным.
+explain: "`Promise.any` принимает первый успешный результат. Если отклонены все запросы, итоговый промис отклоняется с `AggregateError`. `race` завершился бы уже на первой ошибке."

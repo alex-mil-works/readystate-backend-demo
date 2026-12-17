@@ -9,8 +9,15 @@ options:
   - id: b
     text: "`e => Promise.reject(e)`"
     correct: true
+  - id: extra-1
+    text: "`async e => { throw e }`"
+    correct: true
   - id: c
     text: "`e => e`"
   - id: d
     text: "`() => null`"
-explain: Обычное возвращаемое значение, даже объект ошибки, означает успешное продолжение.
+  - id: extra-2
+    text: "`async e => e`"
+  - id: extra-3
+    text: "`e => Promise.resolve(e)`"
+explain: "`throw` и возврат отклонённого промиса сохраняют состояние ошибки. Возвращённый объект ошибки становится обычным успешным результатом, в том числе в `async`-функции."

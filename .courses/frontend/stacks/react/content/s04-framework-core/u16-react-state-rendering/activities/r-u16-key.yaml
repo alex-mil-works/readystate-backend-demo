@@ -1,24 +1,24 @@
 id: r-u16-key
 kind: single_choice
 phase: revision
-prompt: Список переставляют, у строки есть локальный черновик. Какой key?
-options:
-  - id: a
-    text: Индекс после сортировки
-  - id: b
-    text: Math.random() каждый рендер
-  - id: c
-    text: Длина имени
-  - id: d
-    text: Стабильный id сущности
-    correct: true
-explain: Индекс и random не сохраняют личность строки.
-hints:
-  - title: Тип
-    markdown: Смена типа компонента на том же месте сбрасывает state.
 tags:
   - react
   - keys
 reinforces:
   - L048-react-keys-identity
 source: original
+prompt: После сортировки корзины черновик должен остаться у своего товара. Какой `key` выбрать, если у каждой позиции есть уникальный постоянный ID?
+options:
+  - id: d
+    text: Стабильный id сущности
+    correct: true
+  - id: a
+    text: Индекс после сортировки
+  - id: b
+    text: Math.random() каждый рендер
+  - id: c
+    text: Длина имени
+explain: Стабильный ID позволяет связать состояние с позицией заказа после сортировки. Индекс может перейти к другой позиции, а случайное значение будет каждый раз сбрасывать состояние.
+hints:
+  - title: Тип
+    markdown: Смена типа компонента на том же месте сбрасывает state.

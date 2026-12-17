@@ -3,11 +3,11 @@ kind: single_choice
 phase: revision
 prompt: Два `setN(n + 1)` в одном клике при n = 0 дают следующее n…
 options:
-  - id: a
-    text: "2"
   - id: b
     text: "1"
     correct: true
+  - id: a
+    text: "2"
   - id: c
     text: "0"
   - id: d

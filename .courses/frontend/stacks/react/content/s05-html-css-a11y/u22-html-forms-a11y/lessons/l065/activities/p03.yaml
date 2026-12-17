@@ -1,8 +1,20 @@
 id: p03
 kind: fix_code
 phase: practice
-prompt: Какой атрибут делает заполнение текстового поля обязательным?
-starter: ""
+prompt: Пустой адрес сейчас проходит нативную проверку формы. Добавьте к полю один булевый атрибут без значения. Сохраните порядок остальных атрибутов.
+code: |
+  <form>
+    <input type="email" name="email" />
+    <button type="submit">Send</button>
+  </form>
+starter: |
+  <input type="email" name="email" />
 accepted:
-  - required
-explain: Пустое значение вызовет ошибку нативной проверки.
+  - <input type="email" name="email" required />
+  - <input required type="email" name="email" />
+  - <input type="email" required name="email" />
+input: multiline
+check: code_fragment
+hint: '`type="email"` проверяет формат заполненного адреса. Что заставит браузер отклонить пустое значение?'
+explain: |
+  Пустое значение с `required` вызовет ошибку нативной проверки до отправки формы.

@@ -1,7 +1,7 @@
 id: p01
 kind: multi_select
 phase: practice
-prompt: Какие пары корректны для редактируемых полей?
+prompt: Какие сочетания пропсов и способов чтения значения корректны для указанных полей, включая режим только для чтения?
 options:
   - id: a
     text: "`value={text}` и чтение `e.target.value` у текста"
@@ -9,8 +9,13 @@ options:
   - id: b
     text: "`checked={ok}` и чтение `e.target.checked` у флажка"
     correct: true
+  - id: f
+    text: "`readOnly` с `value={text}`, если поле показывают, но не редактируют"
+    correct: true
   - id: c
     text: "`value={text}` без обработчика и без режима чтения"
   - id: d
     text: "`checked={ok}` и запись строки `e.target.value` в логическое состояние"
-explain: Состояние должно отражать ввод в соответствующем типе.
+  - id: e
+    text: "`defaultValue={text}` вместе с контролируемым `value={text}` на одном input"
+explain: У текста текущее значение хранится в `value`, у флажка отметка хранится в `checked`. Для ввода нужен обработчик, который обновляет состояние. Если редактирование не предусмотрено, это явно указывают через `readOnly`.

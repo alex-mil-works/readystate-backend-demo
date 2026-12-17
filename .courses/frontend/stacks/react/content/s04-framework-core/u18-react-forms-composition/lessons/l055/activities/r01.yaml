@@ -1,11 +1,67 @@
 id: r01
 kind: fix_code
 phase: revision
-prompt: Для `<Panel footer={<Save />}>Текст</Panel>` через какой пропс оболочка получит кнопку сохранения?
-starter: ""
+prompt: |
+  Вызов выглядит так: `<Panel footer={<Save />}>Текст</Panel>`. Исправьте компонент: примите `footer` и покажите кнопку под текстом из `children`.
+code: |
+  function Panel({ children }) {
+    return (
+      <div className="panel">
+        <div className="body">{children}</div>
+      </div>
+    );
+  }
+starter: |
+  function Panel({ children }) {
+    return (
+      <div className="panel">
+        <div className="body">{children}</div>
+      </div>
+    );
+  }
 accepted:
-  - footer
-explain: Именованная область содержимого позволяет вызывающему коду выбрать кнопку. Текст придёт отдельно через children.
+  - |
+    function Panel({ children, footer }) {
+      return (
+        <div className="panel">
+          <div className="body">{children}</div>
+          <div className="actions">{footer}</div>
+        </div>
+      );
+    }
+  - |
+    function Panel({ footer, children }) {
+      return (
+        <div className="panel">
+          <div className="body">{children}</div>
+          {footer}
+        </div>
+      );
+    }
+  - |
+    function Panel({ children, footer }) {
+      return (
+        <div className="panel">
+          <div className="body">{children}</div>
+          {footer}
+        </div>
+      );
+    }
+  - |-
+    function Panel({ footer, children }) {
+      return (
+        <div className="panel">
+          <div className="body">{children}</div>
+          <div className="actions">{footer}</div>
+        </div>
+      );
+    }
+input: multiline
+check: code_fragment
+hint: |
+  Кнопка приходит через проп `footer`, текст — через `children`.
+explain: |
+  Именованная область содержимого позволяет вызывающему коду выбрать кнопку. Текст придёт отдельно через `children`.
 hints:
   - title: Композиция и границы компонентов
     markdown: Проверьте имя атрибута, через который передан элемент.

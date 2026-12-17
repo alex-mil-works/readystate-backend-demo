@@ -1,23 +1,26 @@
 id: r-u02-object-is-ref
 kind: single_choice
 phase: revision
-tags: [references, equality]
-reinforces: ['L007-js-mutation-copies']
+tags:
+  - references
+  - equality
+reinforces:
+  - L007-js-mutation-copies
 source: original
 prompt: |
   `{} === {}` — результат?
 options:
-  - id: a
-    text: 'true'
   - id: b
-    text: 'false'
+    text: "false"
     correct: true
+  - id: a
+    text: "true"
   - id: c
-    text: 'TypeError'
+    text: TypeError
   - id: d
-    text: 'undefined'
+    text: undefined
 explain: |
-  Разные объекты в heap — разные ссылки, даже при одинаковой структуре.
+  Два объектных литерала создают два разных объекта, даже если у них совпадают поля.
 hints:
   - title: Reference identity
     markdown: |

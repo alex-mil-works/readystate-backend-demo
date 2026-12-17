@@ -3,13 +3,13 @@ kind: single_choice
 phase: revision
 prompt: Эффект с пустым массивом логирует count раз в секунду. Count уже 3. Что в логе?
 options:
+  - id: c
+    text: 0, снимок первого запуска
+    correct: true
   - id: a
     text: "3"
   - id: b
     text: Интервал сам подписан на state
-  - id: c
-    text: 0, снимок первого запуска
-    correct: true
   - id: d
     text: cleanup подставляет новое число
 explain: Зависимости перечисляют прочитанные значения.

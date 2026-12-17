@@ -1,8 +1,20 @@
 id: p03
 kind: fix_code
 phase: practice
-prompt: Какое слово вставить в `try { return ___ load() } catch (e) { report(e) }`, чтобы поймать асинхронное отклонение внутри этой функции `async`?
-starter: ""
+prompt: При отказе `loadOrder` заказ должен попасть в журнал ошибок, а вызывающий код получить `null`. Измените только строку `return`, оставив обработку ошибки в этом `catch`.
+code: |-
+  async function readOrder(id) {
+    try {
+      return loadOrder(id);
+    } catch (error) {
+      report(error);
+      return null;
+    }
+  }
+starter: return loadOrder(id);
 accepted:
-  - await
-explain: Без ожидания отклонение произойдёт уже за пределами этого `try`.
+  - return await loadOrder(id);
+input: short
+check: code_fragment
+hint: В какой точке отклонение промиса должно превратиться в исключение?
+explain: "`return await` дожидается результата внутри `try`. Тогда и отклонение промиса попадает в локальный `catch`. При прямом возврате промиса его последующий отказ получит вызывающий код."

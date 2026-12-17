@@ -1,8 +1,23 @@
 id: p04
 kind: fix_code
 phase: practice
-prompt: Как называется компонент `<___ id="Rows" onRender={log}>` из React для измерения вложенного дерева?
-starter: ""
+prompt: |
+  Нужно измерить время рендера списка. Оберните `Rows` в компонент React для профилирования и передайте `id="Rows"` и `onRender={log}`.
+code: |
+  function Board() {
+    return <Rows items={items} />;
+  }
+starter: |
+  <Rows items={items} />
 accepted:
-  - Profiler
-explain: Он вызывает обработчик при фиксации обновлений измеряемой части.
+  - '<Profiler id="Rows" onRender={log}><Rows items={items} /></Profiler>'
+  - |
+    <Profiler id="Rows" onRender={log}>
+      <Rows items={items} />
+    </Profiler>
+input: multiline
+check: code_fragment
+hint: |
+  Компонент называется `Profiler` и принимает `id` с `onRender`.
+explain: |
+  `Profiler` вызывает обработчик при фиксации обновлений измеряемой части дерева. `actualDuration` — время на этот проход, `baseDuration` — оценка без мемоизации.

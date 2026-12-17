@@ -3,15 +3,15 @@ kind: single_choice
 phase: revision
 prompt: Что утилита отступа не заменяет?
 options:
+  - id: d
+    text: Тег кнопки или ссылки и доступное имя
+    correct: true
   - id: a
     text: gap
   - id: b
     text: класс модуля
   - id: c
     text: Шкалу темы
-  - id: d
-    text: Тег кнопки или ссылки и доступное имя
-    correct: true
 explain: Утилита задаёт шаг темы. Роль элемента она не создаёт.
 hints:
   - title: Семантика

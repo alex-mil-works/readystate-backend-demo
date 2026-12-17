@@ -1,0 +1,24 @@
+id: r-u19-memo-handler
+kind: fix_code
+phase: revision
+tags: [react, memo, usecallback]
+reinforces: ['L056-react-memo-stability']
+source: original
+prompt: |
+  `memo(Row)` всё равно рендерится: родитель каждый раз создаёт новый `onSelect`. Исправьте объявление обработчика через `useCallback` с зависимостью `[id]`.
+code: |
+  function Parent({ id }) {
+    const onSelect = () => selectRow(id);
+    return <Row onSelect={onSelect} />;
+  }
+starter: |
+  const onSelect = () => selectRow(id);
+accepted:
+  - "const onSelect = useCallback(() => selectRow(id), [id]);"
+  - "const onSelect = useCallback(() => { selectRow(id); }, [id]);"
+input: multiline
+check: code_fragment
+hint: |
+  `useCallback` сохраняет ту же ссылку на функцию, пока зависимости не изменились.
+explain: |
+  Новая функция на каждый рендер ломает поверхностное сравнение пропсов у `memo`. `useCallback` с `[id]` стабилизирует обработчик между обновлениями.

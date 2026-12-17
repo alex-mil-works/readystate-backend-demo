@@ -1,7 +1,7 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 
-import type { CourseContentBundle, StageContentBundle } from '../../src/content/types.js';
+import type { CourseContentBundle, PoolActivity, StageContentBundle } from '../../src/content/types.js';
 import type { StageContent } from '../../src/content/schemas/stage.js';
 import { courseCompositeId } from '../../src/content/content-uid.js';
 import { injectContentUids } from './inject-content-uids.js';
@@ -65,6 +65,20 @@ async function loadStackStage(
   // Touch courseId for pool loaders (validates paths resolve)
   void courseId;
   return stage;
+}
+
+/** A bridge may reference a lesson in any stage, so validate after loading the full stack. */
+export function assertPoolReferences(
+  cards: readonly Pick<PoolActivity, 'sourcePath' | 'reinforces'>[],
+  lessonIds: ReadonlyMap<string, string>,
+): void {
+  for (const card of cards) {
+    for (const id of card.reinforces ?? []) {
+      if (!lessonIds.has(id)) {
+        throw new Error(`${card.sourcePath}: unknown lesson "${id}" in reinforces`);
+      }
+    }
+  }
 }
 
 /** Merge skeleton stage order with stack-authored stage folders. */
@@ -174,6 +188,12 @@ export async function compileStack(
     courseId,
   });
   poolCount += coursePool.length;
+
+  assertPoolReferences(coursePool, lessonIds);
+  for (const stage of stages) {
+    assertPoolReferences(stage.pools.stage, lessonIds);
+    for (const unit of stage.units) assertPoolReferences(unit.pools.unit, lessonIds);
+  }
 
   let bundle: CourseContentBundle = {
     courseId,

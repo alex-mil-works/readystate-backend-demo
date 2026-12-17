@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Действие как union"
+title: Действие как union
 minutes: 3
 ---
 
@@ -23,5 +23,3 @@ function reducer(state: number, action: Action): number {
 ```
 
 Свой хук возвращает кортеж, если порядок стабилен: `[boolean, () => void]`. Объект — когда полей много и их читают по имени.
-
-Коротко: _тип действия защищает dispatch, тип возврата хука — вызывающего_.

@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "let расширяет литерал"
+title: let расширяет литерал
 minutes: 3
 ---
 
@@ -16,5 +16,3 @@ status = 'closed';
 ```
 
 Если нужен узкий набор, это union: `let status: 'open' | 'closed' = 'open'`.
-
-Коротко: _ширина типа следует из того, можно ли значение сменить_.

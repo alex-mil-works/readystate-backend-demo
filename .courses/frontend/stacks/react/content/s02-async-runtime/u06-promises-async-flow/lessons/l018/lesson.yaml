@@ -1,16 +1,13 @@
 id: L018-js-async-await-errors
 order: 18
-title: Rejection, ошибки и async/await
+title: Ошибки в промисах и async/await
 titleEn: Rejection, Errors & async/await
-essence: >-
-  async-функция всегда возвращает промис. await пробрасывает rejection как throw, но только внутри этой функции.
+essence: async-функция всегда возвращает промис. await пробрасывает rejection как throw, но только внутри этой функции.
 depth: mechanism
 required: true
-
 insights:
   - insights/01-rejection-paths.md
   - insights/02-async-await.md
-
   - insights/03-case.md
 activities:
   - activities/p01-predict-output.yaml

@@ -1,0 +1,28 @@
+id: r-u16-immutable-fix
+kind: fix_code
+phase: revision
+tags: [react, state, immutability]
+reinforces: ['L049-react-immutable-derived']
+source: original
+prompt: |
+  Имя пользователя на экране не обновляется. Исправьте вызов `setUser`: передайте новый объект без мутации текущего state.
+code: |
+  function rename(nextName) {
+    user.name = nextName;
+    setUser(user);
+  }
+starter: |
+  user.name = nextName;
+  setUser(user);
+accepted:
+  - "setUser({ ...user, name: nextName });"
+  - "setUser({...user, name: nextName});"
+  - "setUser(prev => ({ ...prev, name: nextName }));"
+  - "setUser((prev) => ({ ...prev, name: nextName }));"
+  - "setUser(prev => ({...prev, name: nextName}));"
+input: multiline
+check: code_fragment
+hint: |
+  Нужна новая ссылка объекта. Spread копирует поля, затем перезаписывает `name`. Допустим и updater от предыдущего state.
+explain: |
+  Запись в `user.name` портит текущий снимок и оставляет ту же ссылку, поэтому React может пропустить обновление. Новый объект через spread или updater создаёт ссылку следующего рендера.

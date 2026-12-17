@@ -3,13 +3,21 @@ import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import type { Activity, CourseContentBundle } from '../../src/content/types';
 
-import { compileStack } from '../../tools/content-compiler/compile-stack';
+import { assertPoolReferences, compileStack } from '../../tools/content-compiler/compile-stack';
 import { discoverDisciplines } from '../../tools/content-compiler/load-discipline';
 import { loadLesson } from '../../tools/content-compiler/load-lesson';
 import { loadPoolDir } from '../../tools/content-compiler/load-pool';
 import { loadStage, loadStagePool } from '../../tools/content-compiler/load-stage';
 import { loadUnit, unitToLessonContentArray } from '../../tools/content-compiler/load-unit';
 import { paths } from '../../tools/content-compiler/paths';
+
+it('reports a broken bridge at its source and allows unlinked cards', () => {
+  const ids = new Map([['L001', 'S01/U01'], ['L050', 'S04/U17']]);
+  const bridge = { sourcePath: 'bridge.yaml', reinforces: ['L001', 'L050'] };
+  expect(() => assertPoolReferences([bridge, { sourcePath: 'draft.yaml' }], ids)).not.toThrow();
+  ids.delete('L050');
+  expect(() => assertPoolReferences([bridge], ids)).toThrow(/bridge\.yaml.*L050.*reinforces/);
+});
 
 const frontendDir = path.join(paths.coursesDir, 'frontend');
 const reactStackDir = path.join(frontendDir, 'stacks/react');
@@ -93,8 +101,8 @@ describe.skipIf(!hasFrontendCurriculum)('content-compiler frontend react', () =>
       courseId: 'frontend/react',
     });
 
-    expect(u01Pool).toHaveLength(9);
-    expect(u02Pool).toHaveLength(12);
+    expect(u01Pool).toHaveLength(10);
+    expect(u02Pool).toHaveLength(14);
     expect(stagePool).toHaveLength(6);
     expect(coursePool).toEqual([]);
   });

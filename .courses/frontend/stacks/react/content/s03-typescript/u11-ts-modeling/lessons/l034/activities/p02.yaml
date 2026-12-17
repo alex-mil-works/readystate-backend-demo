@@ -9,8 +9,13 @@ options:
   - id: b
     text: "`typeof id === 'number'`"
     correct: true
+  - id: extra-1
+    text: "`id != null`"
+    correct: true
   - id: c
     text: "`Boolean(id)`"
   - id: d
     text: "`!!id`"
-explain: У нуля ложное логическое значение, но числовой тип.
+  - id: extra-2
+    text: "`id !== 0 && id !== null`"
+explain: У `number | null` подходят обе проверки на отсутствие `null` и проверка типа. При `id != null` дополнительно исключался бы `undefined`, если бы он входил в тип. Проверка истинности отбрасывает допустимый ноль.

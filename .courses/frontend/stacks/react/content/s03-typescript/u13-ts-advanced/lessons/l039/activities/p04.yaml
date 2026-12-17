@@ -1,8 +1,17 @@
 id: p04
 kind: fix_code
 phase: practice
-prompt: "Какой оператор в `const theme = { dark: true } ___ Theme` проверяет совместимость без приведения?"
-starter: ""
+prompt: Пропущенное поле `error` должно обнаруживаться при проверке типов. Замените приведение `as` проверкой через `satisfies`, сохранив `as const`.
+code: |-
+  type Labels = Record<'idle' | 'error', string>;
+  const labels = {
+    idle: 'Готово',
+    error: 'Ошибка',
+  } as const as Labels;
+starter: as const as Labels
 accepted:
-  - satisfies
-explain: Оператор проверяет выражение на соответствие типу.
+  - as const satisfies Labels
+input: short
+check: code_fragment
+hint: Сначала сохраните литеральные типы, затем проверьте совместимость с `Labels`.
+explain: "`as const` сохраняет строковые литералы. `satisfies Labels` проверяет, что объект содержит обе подписи. Приведение `as Labels` может скрыть пропущенное поле."

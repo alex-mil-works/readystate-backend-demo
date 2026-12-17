@@ -1,0 +1,33 @@
+id: r-u04-remove-listener
+kind: fix_code
+phase: revision
+tags: [this, bind, events]
+reinforces: ['L012-js-this-binding']
+source: original
+prompt: |
+  Обработчик уже сохранён в `this.onClick`. Исправьте снятие слушателя так, чтобы `removeEventListener` получил ту же функцию, что и при регистрации.
+code: |
+  class Counter {
+    constructor(button) {
+      this.count = 0;
+      this.button = button;
+      this.onClick = this.onClick.bind(this);
+      button.addEventListener('click', this.onClick);
+    }
+    destroy() {
+      this.button.removeEventListener('click', this.onClick.bind(this));
+    }
+    onClick() {
+      this.count += 1;
+    }
+  }
+starter: |
+  this.button.removeEventListener('click', this.onClick.bind(this));
+accepted:
+  - this.button.removeEventListener('click', this.onClick);
+input: multiline
+check: code_fragment
+hint: |
+  Каждый вызов `bind` создаёт новую функцию. Для снятия нужна та же ссылка, что передали в `addEventListener`.
+explain: |
+  `removeEventListener` сравнивает функции по ссылке. Повторный `bind` даёт другой объект, поэтому слушатель не снимается. Нужна сохранённая ссылка `this.onClick`.

@@ -13,4 +13,7 @@ options:
     text: "`row => { row.price }`"
   - id: d
     text: "`row => ({ price: row.price })`"
-explain: Блок без возврата даёт `undefined`. Последняя форма с объектом возвращает целый объект.
+  - id: e
+    text: "`function price() { return this.price }`"
+explain: |
+  Блок без `return` даёт `undefined`. Объектный литерал возвращает объект, а не число. При обычном вызове `price({ price: 8 })` в строгом режиме `this` равен `undefined`. Обращение к `this.price` выбросит `TypeError`. Переданный аргумент не становится значением `this`.

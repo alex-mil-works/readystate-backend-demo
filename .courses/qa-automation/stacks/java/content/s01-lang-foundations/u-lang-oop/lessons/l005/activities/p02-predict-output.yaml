@@ -16,13 +16,13 @@ code: |
   }
 question: Что выведет программа?
 choices:
-  - id: a
-    text: '3'
   - id: b
-    text: '9'
+    text: "9"
     correct: true
+  - id: a
+    text: "3"
   - id: c
-    text: '0'
+    text: "0"
   - id: d
     text: ошибка компиляции
 explain: |

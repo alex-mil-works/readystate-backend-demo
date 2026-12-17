@@ -9,8 +9,13 @@ options:
   - id: b
     text: "`setN(prev => prev + 1)`"
     correct: true
+  - id: extra-1
+    text: "`setN(() => 0)`"
+    correct: true
   - id: c
     text: "`setN('2')`"
   - id: d
     text: "`setN(null)`"
-explain: Число и функция из числа в число соответствуют контракту.
+  - id: extra-2
+    text: "`setN(prev => { prev + 1 })`"
+explain: Сеттер принимает число или функцию, которая возвращает число. Функция без параметров может вернуть постоянное значение. Блок без `return` возвращает `undefined`.

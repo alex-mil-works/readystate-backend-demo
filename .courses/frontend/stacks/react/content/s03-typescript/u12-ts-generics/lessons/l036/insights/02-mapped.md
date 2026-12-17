@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Обход ключей"
+title: Обход ключей
 minutes: 3
 ---
 
@@ -16,5 +16,3 @@ type UserFlags = Flags<{ id: string; active: boolean }>;
 ```
 
 `Record<K, V>` — готовый mapped type: ключи `K`, значения `V`.
-
-Коротко: _mapped type — цикл по ключам на уровне типов_.

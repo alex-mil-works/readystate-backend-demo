@@ -1,11 +1,20 @@
 id: r-l071-transfer
 kind: fix_code
 phase: revision
-prompt: Какое значение `flex-wrap` включает обычный перенос на новые строки?
-starter: ""
-accepted:
-  - wrap
-explain: Начальное значение nowrap сохраняет одну линию.
 reinforces:
   - L071-css-flexbox
 source: original
+prompt: На узком экране кнопки панели сжимаются в одну строку. Исправьте `flex-wrap`, чтобы разрешить перенос на следующие строки в обычном порядке.
+code: |-
+  .toolbar {
+    display: flex;
+    gap: 8px;
+    flex-wrap: nowrap;
+  }
+starter: "flex-wrap: nowrap;"
+accepted:
+  - "flex-wrap: wrap;"
+input: short
+check: code_fragment
+hint: Разрешите дополнительные строки без изменения их направления.
+explain: "`wrap` позволяет следующей кнопке перейти на новую строку, когда места по главной оси не хватает. `wrap-reverse` поменял бы направление расположения строк."

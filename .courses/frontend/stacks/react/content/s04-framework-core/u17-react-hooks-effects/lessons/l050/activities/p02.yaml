@@ -9,13 +9,13 @@ code: |-
   }
 question: Счётчик равен 0. Чему он станет равен после одного вызова addTwice?
 choices:
+  - id: c
+    text: "2"
+    correct: true
   - id: a
     text: "1"
   - id: b
     text: "0"
-  - id: c
-    text: "2"
-    correct: true
   - id: d
     text: undefined
 explain: Первая функция получает 0 и возвращает 1. Вторая получает 1 и возвращает 2.

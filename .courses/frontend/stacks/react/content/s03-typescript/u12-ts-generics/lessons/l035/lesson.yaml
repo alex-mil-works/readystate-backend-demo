@@ -1,9 +1,8 @@
 id: L035-ts-generics-constraints
 order: 35
-title: Generic functions и constraints
+title: Параметры типов и их ограничения
 titleEn: Generic Functions and Constraints
-essence: Параметр типа сохраняет связь входа и выхода. Constraint ограничивает,
-  чем этот параметр может быть.
+essence: Параметр типа сохраняет связь входа и выхода. Constraint ограничивает, чем этот параметр может быть.
 depth: application
 required: true
 insights:

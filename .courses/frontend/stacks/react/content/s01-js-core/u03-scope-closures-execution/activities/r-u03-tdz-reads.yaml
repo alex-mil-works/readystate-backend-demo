@@ -1,0 +1,25 @@
+id: r-u03-tdz-reads
+kind: multi_select
+phase: revision
+tags: [tdz, let, scope]
+reinforces: ['L008-js-lexical-scope-tdz']
+source: original
+prompt: |
+  В блоке ниже объявят `let ready = true`. Какие действия до этой строки безопасны и не выбросят ошибку, если выполнить каждое отдельно?
+options:
+  - id: arrow
+    text: "`const later = () => ready`"
+    correct: true
+  - id: typeof-missing
+    text: "`typeof missingName`, если имени нигде нет"
+    correct: true
+  - id: read
+    text: "`console.log(ready)`"
+  - id: assign
+    text: "`ready = false`"
+  - id: typeof-ready
+    text: "`typeof ready`"
+  - id: add
+    text: "`ready + 1`"
+explain: |
+  Создание функции только откладывает чтение, а `typeof` для необъявленного имени не бросает. Обращение к `ready` в TDZ — в том числе через `typeof ready`, чтение и запись — даёт `ReferenceError`.

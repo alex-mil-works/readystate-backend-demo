@@ -1,7 +1,7 @@
 ---
 id: i01
 kind: insight
-title: "Ключ и значение связаны"
+title: Ключ и значение связаны
 minutes: 3
 ---
 
@@ -16,5 +16,3 @@ function prop<T, K extends keyof T>(obj: T, key: K): T[K] {
 ```
 
 `prop(user, 'id')` имеет тип поля `id`, не `string | number | undefined` наугад.
-
-Коротко: _ключ — не строка вообще, а имя из этого объекта_.

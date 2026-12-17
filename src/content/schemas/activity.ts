@@ -209,6 +209,19 @@ export const FixCodeActivitySchema = v.object({
       'Accepted answers must be unique after normalization',
     ),
   ),
+  /**
+   * Keyboard mode. When omitted, inferred from newlines in starter/accepted
+   * (`multiline`) or digit-only accepted answers (`number`).
+   */
+  input: v.optional(v.picklist(['short', 'multiline', 'number'])),
+  /**
+   * How to compare the learner's text to `accepted`.
+   * `exact` (default): trim + newline unify.
+   * `code_fragment`: also ignore trailing `;` and light spacing around tokens.
+   */
+  check: v.optional(v.picklist(['exact', 'code_fragment'])),
+  /** Soft hint after the first miss — no answer key. */
+  hint: v.optional(NonBlankString),
   explain: NonBlankString,
   ...ActivityMetaFields,
 });

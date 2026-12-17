@@ -7,11 +7,11 @@ code: |-
   expect(screen.getByText('1')).toBeInTheDocument();
 question: Что доказано?
 choices:
-  - id: a
-    text: Что useState вызван один раз
   - id: b
     text: Клик по кнопке с этим именем показывает текст 1
     correct: true
+  - id: a
+    text: Что useState вызван один раз
   - id: c
     text: Что прод-роут открывается в Chrome
   - id: d

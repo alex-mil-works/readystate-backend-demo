@@ -1,16 +1,13 @@
 id: L024-js-events-delegation
 order: 24
-title: Event propagation, delegation и default actions
+title: Распространение событий и делегирование
 titleEn: Propagation, Delegation & Default Actions
-essence: >-
-  Событие идёт через capture и bubble. Остановить всплытие и отменить действие браузера — разные операции.
+essence: Событие идёт через capture и bubble. Остановить всплытие и отменить действие браузера — разные операции.
 depth: mechanism
 required: true
-
 insights:
   - insights/01-propagation.md
   - insights/02-delegation.md
-
   - insights/03-case.md
 activities:
   - activities/p01.yaml

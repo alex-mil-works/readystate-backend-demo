@@ -9,10 +9,13 @@ options:
   - id: b
     text: "`-3`"
     correct: true
+  - id: extra-1
+    text: '`Number("20")`'
+    correct: true
   - id: c
     text: "`NaN`"
   - id: d
     text: "`'20'`"
   - id: e
     text: "`Infinity`"
-explain: Проверка отсеивает строки и неограниченные значения, но допускает отрицательные числа.
+explain: Проверяется уже вычисленное значение. Вызов `Number("20")` даёт число 20, а сама строка проверку не пройдёт. `NaN` и бесконечности исключает `Number.isFinite`.

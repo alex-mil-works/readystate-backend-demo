@@ -1,16 +1,13 @@
 id: L020-js-event-loop-tasks
 order: 20
-title: Call stack, tasks и microtasks
+title: Стек вызовов, задачи и микрозадачи
 titleEn: Call Stack, Tasks & Microtasks
-essence: >-
-  Сначала дорабатывает текущий стек, затем очередь микрозадач целиком, и только потом следующая задача.
+essence: Сначала дорабатывает текущий стек, затем очередь микрозадач целиком, и только потом следующая задача.
 depth: mechanism
 required: true
-
 insights:
   - insights/01-stack-and-queues.md
   - insights/02-drain-order.md
-
   - insights/03-case.md
 activities:
   - activities/p01-predict-output.yaml

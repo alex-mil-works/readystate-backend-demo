@@ -9,9 +9,13 @@ options:
   - id: block
     text: "`for (var i = 0; i < rows.length; i++) { const index = i; rows[i].onclick = () => save(rows[index]); }`"
     correct: true
+  - id: foreach
+    text: "`rows.forEach((row, i) => { row.onclick = () => save(rows[i]); })`"
+    correct: true
   - id: var
     text: "`for (var i = 0; i < rows.length; i++) { rows[i].onclick = () => save(rows[i]); }`"
   - id: outer
     text: "`var i; for (i = 0; i < rows.length; i++) { rows[i].onclick = () => save(rows[i]); }`"
-explain: |
-  `let` в заголовке `for` и `const` внутри итерации создают отдельную переменную на проход. Обычный `var`, в том числе объявленный снаружи, остаётся одной переменной.
+  - id: extra-1
+    text: "`let i; for (i = 0; i < rows.length; i++) { rows[i].onclick = () => save(rows[i]); }`"
+explain: "`let` в заголовке `for` создаёт отдельную привязку на каждой итерации. Такой же результат дают локальная `const index` и параметр вызова `forEach`. Если вынести `let i` за цикл, все обработчики прочтут одну переменную, как при `var i`."

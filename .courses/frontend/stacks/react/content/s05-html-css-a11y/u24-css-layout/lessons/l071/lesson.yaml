@@ -1,9 +1,8 @@
 id: L071-css-flexbox
 order: 71
-title: Ментальная модель Flexbox
+title: Оси Flexbox и размеры элементов
 titleEn: The Flexbox Mental Model
-essence: Flex — одномерный ряд или колонка. Главная ось распределяет свободное
-  место, поперечная выравнивает строку.
+essence: Flex — одномерный ряд или колонка. Главная ось распределяет свободное место, поперечная выравнивает строку.
 depth: mechanism
 required: true
 insights:

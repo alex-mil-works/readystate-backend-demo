@@ -1,8 +1,26 @@
 id: p04
 kind: fix_code
 phase: practice
-prompt: Из снимка `qty = 5` вызваны `setQty(qty + 2); setQty(qty + 3)`. Итоговое число?
-starter: ""
+prompt: |
+  Счётчик должен вырасти на 2 за один клик. Сейчас оба вызова читают один снимок. Исправьте обе строки через функцию обновления с параметром `prev`.
+code: |
+  function onClick() {
+    setQty(qty + 1);
+    setQty(qty + 1);
+  }
+starter: |
+  setQty(qty + 1);
+  setQty(qty + 1);
 accepted:
-  - "8"
-explain: Очередь содержит замены на 7 и 8. Вторая использует исходные 5.
+  - |
+    setQty((prev) => prev + 1);
+    setQty((prev) => prev + 1);
+  - |
+    setQty(prev => prev + 1);
+    setQty(prev => prev + 1);
+input: multiline
+check: code_fragment
+hint: |
+  Каждый вызов должен опираться на результат предыдущего обновления, а не на `qty` из снимка.
+explain: |
+  Оба `setQty(qty + 1)` читают одно и то же значение рендера, поэтому итог +1. React последовательно применяет обе функции обновления. Вторая получает результат первой, поэтому счётчик увеличивается на два.

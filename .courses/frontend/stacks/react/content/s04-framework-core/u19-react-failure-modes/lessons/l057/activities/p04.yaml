@@ -1,8 +1,31 @@
 id: p04
 kind: fix_code
 phase: practice
-prompt: Сколько эффектов нужно для обычного сложения `price + delivery` в JSX?
-starter: ""
+prompt: |
+  Сумма `price + delivery` полностью выводится из пропсов. Уберите лишний эффект и state: посчитайте значение прямо при рендере.
+code: |
+  function Total({ price, delivery }) {
+    const [total, setTotal] = useState(0);
+    useEffect(() => {
+      setTotal(price + delivery);
+    }, [price, delivery]);
+    return <p>{total}</p>;
+  }
+starter: |
+  const [total, setTotal] = useState(0);
+  useEffect(() => {
+    setTotal(price + delivery);
+  }, [price, delivery]);
+  return <p>{total}</p>;
 accepted:
-  - "0"
-explain: Результат полностью определяется входными данными.
+  - "return <p>{price + delivery}</p>;"
+  - "return <p>{price+delivery}</p>;"
+  - |
+    const total = price + delivery;
+    return <p>{total}</p>;
+input: multiline
+check: code_fragment
+hint: |
+  Производное значение не нужно синхронизировать эффектом — его считают в рендере.
+explain: |
+  Эффект лишь копирует уже известные данные в лишний state. Для обычного сложения достаточно выражения в JSX или локальной константы.

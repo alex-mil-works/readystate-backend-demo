@@ -1,8 +1,15 @@
 id: p04
 kind: fix_code
 phase: practice
-prompt: Какой метод `react-dom/client` подключает React к существующему серверному HTML?
-starter: ""
+prompt: Сервер уже прислал HTML для `<App />`. Подключите React к этому дереву одним вызовом импортированного `hydrateRoot`, сохранив `container`.
+code: |-
+  import { createRoot, hydrateRoot } from 'react-dom/client';
+  const container = document.getElementById('root');
+  createRoot(container).render(<App />);
+starter: createRoot(container).render(<App />);
 accepted:
-  - hydrateRoot
-explain: "`createRoot` применяют для нового клиентского корня."
+  - hydrateRoot(container, <App />);
+input: short
+check: code_fragment
+hint: Передайте контейнер и JSX вместе. Начальный HTML должен совпадать с выводом компонента.
+explain: "`hydrateRoot` связывает компоненты с существующими узлами и подключает обработчики. `createRoot` предназначен для клиентского рендера. Первое клиентское дерево при гидрации должно совпадать с серверной разметкой."

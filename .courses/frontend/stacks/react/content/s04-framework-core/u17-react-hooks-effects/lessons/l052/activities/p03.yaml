@@ -1,8 +1,21 @@
 id: p03
 kind: fix_code
 phase: practice
-prompt: Какой префикс нужен вместо пропуска в `___Draft` у собственного хука?
-starter: ""
+prompt: |
+  Собственный хук должен соблюдать соглашение об имени. Исправьте только строку объявления функции: добавьте префикс `use` к имени `Draft`.
+code: |
+  function Draft(initial) {
+    const [text, setText] = useState(initial);
+    return [text, setText];
+  }
+starter: |
+  function Draft(initial) {
 accepted:
-  - use
-explain: После префикса идёт заглавная буква. Имя помогает проверять правила хуков.
+  - "function useDraft(initial) {"
+  - "function useDraft(initial){"
+input: short
+check: code_fragment
+hint: |
+  Префикс `use`, затем заглавная буква остального имени.
+explain: |
+  Имя `useDraft` помечает функцию как хук: линтер и правила порядка вызовов применяются к ней так же, как к встроенным хукам.

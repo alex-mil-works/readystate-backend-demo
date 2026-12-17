@@ -1,8 +1,33 @@
 id: p04
 kind: fix_code
 phase: practice
-prompt: Пусть `currentId = 9`, `requestId = 8`. Что вернёт `requestId === currentId`?
-starter: ""
+prompt: |
+  После переключения пользователя ответ предыдущего запроса может прийти последним. Используйте флаг `ignore`, который устанавливается при очистке эффекта, чтобы устаревший ответ не обновил состояние.
+code: |
+  useEffect(() => {
+    let ignore = false;
+    fetchUser(id).then((user) => {
+      setUser(user);
+    });
+    return () => {
+      ignore = true;
+    };
+  }, [id]);
+starter: |
+  setUser(user);
 accepted:
-  - "false"
-explain: Результат для другого ID устарел. Для повторных запросов одного ID нужен ещё и номер запроса или флаг конкретного запуска.
+  - |
+    if (!ignore) {
+      setUser(user);
+    }
+  - |
+    if (!ignore) setUser(user);
+  - if (!ignore) { setUser(user); }
+  - |-
+    if (ignore) return;
+    setUser(user);
+input: multiline
+check: code_fragment
+hint: |
+  Флаг `ignore` становится true в cleanup предыдущего эффекта.
+explain: Каждый запуск эффекта создаёт свой `ignore`. Перед загрузкой следующего пользователя React вызывает очистку предыдущего эффекта. Поздний ответ по-прежнему видит старый `id`, но теперь видит и `ignore === true`. Запрос при этом может завершиться.

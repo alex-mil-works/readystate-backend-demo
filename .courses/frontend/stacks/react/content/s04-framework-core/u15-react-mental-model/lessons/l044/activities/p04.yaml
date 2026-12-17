@@ -1,8 +1,15 @@
 id: p04
 kind: fix_code
 phase: practice
-prompt: Какой регистр нужен для первой буквы имени пользовательского компонента в JSX? Введите исправленное имя `invoice`.
-starter: ""
+prompt: JSX создал неизвестный HTML-элемент вместо вызова компонента `Invoice`. Исправьте тег и сохраните пропс `order`.
+code: |-
+  function Receipt({ order }) {
+    return <invoice order={order} />;
+  }
+starter: <invoice order={order} />
 accepted:
-  - Invoice
-explain: Строчные имена JSX обозначают встроенные или пользовательские HTML-теги.
+  - <Invoice order={order} />
+input: short
+check: code_fragment
+hint: По регистру первой буквы JSX различает имя тега и ссылку на компонент.
+explain: "`<Invoice />` ссылается на переменную `Invoice` в области видимости. Имя со строчной буквы JSX передаёт как строку."

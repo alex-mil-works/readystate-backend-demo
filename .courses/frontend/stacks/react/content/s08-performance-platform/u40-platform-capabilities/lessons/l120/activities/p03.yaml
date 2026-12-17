@@ -13,4 +13,4 @@ choices:
     text: Нужен Shadow DOM
   - id: d
     text: localStorage её заменяет
-explain: Чувствительные API не работают на голом http.
+explain: Чувствительные API не работают при обычном HTTP.

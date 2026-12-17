@@ -1,8 +1,30 @@
 id: p03
 kind: fix_code
 phase: practice
-prompt: Как называется поле `timer.___` для сохранения ID между рендерами?
-starter: ""
+prompt: |
+  Хук должен хранить ID таймера между рендерами и отдавать `schedule` наружу. Исправьте тело `schedule`: работайте с `timer.current`. Сохраните очистку при размонтировании.
+code: |
+  function useDebouncedSave(save) {
+    const timer = useRef(null);
+    function schedule() {
+      clearTimeout(timer);
+      timer = setTimeout(save, 300);
+    }
+    useEffect(() => {
+      return () => clearTimeout(timer.current);
+    }, []);
+    return schedule;
+  }
+starter: |
+  clearTimeout(timer);
+  timer = setTimeout(save, 300);
 accepted:
-  - current
-explain: Один объект ссылки переживает повторные рендеры.
+  - |
+    clearTimeout(timer.current);
+    timer.current = setTimeout(save, 300);
+input: multiline
+check: code_fragment
+hint: |
+  Объект, который вернул `useRef`, переживет рендер. Меняют его поле `current`, а не саму переменную.
+explain: |
+  `useRef` возвращает объект, который сохраняется между рендерами. Идентификатор таймера хранится в `timer.current`. Присваивание самой переменной `timer`, объявленной через `const`, вызовет `TypeError`. Изменение `current` не вызывает повторный рендер. Эффект очистки снимает ожидающий таймер при размонтировании.

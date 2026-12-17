@@ -1,0 +1,29 @@
+id: r-u04-lost-this-fix
+kind: fix_code
+phase: revision
+tags: [this, bind, events]
+reinforces: ['L012-js-this-binding']
+source: original
+prompt: |
+  При нажатии на кнопку счётчик экземпляра `Counter` должен увеличиваться на единицу. Сейчас обработчик получает неправильный `this`. Исправьте строку регистрации обработчика, используя `bind` или стрелочную функцию. Сохраните вызов `addEventListener`.
+code: |
+  class Counter {
+    constructor(button) {
+      this.count = 0;
+      button.addEventListener('click', this.onClick);
+    }
+    onClick() {
+      this.count += 1;
+    }
+  }
+starter: |
+  button.addEventListener('click', this.onClick);
+accepted:
+  - button.addEventListener('click', this.onClick.bind(this));
+  - button.addEventListener('click', () => this.onClick());
+input: multiline
+check: code_fragment
+hint: |
+  В addEventListener уходит «голая» функция. Нужно заранее зафиксировать получателя или вызвать метод через стрелку.
+explain: |
+  При передаче `this.onClick` отдельно от экземпляра метод теряет связь с `Counter`. Браузер вызывает обработчик с `this`, равным DOM-элементу кнопки. `bind(this)` заранее закрепляет экземпляр, а стрелочная функция сохраняет `this` конструктора. Если обработчик позже снимают через `removeEventListener`, ссылку на созданную функцию нужно сохранить.

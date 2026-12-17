@@ -3,13 +3,13 @@ kind: single_choice
 phase: revision
 prompt: Счётчик видимых строк нужен в двух местах. Куда его писать?
 options:
+  - id: c
+    text: В константу рендера от уже отфильтрованного списка
+    correct: true
   - id: a
     text: В state, который эффект догоняет
   - id: b
     text: В key списка
-  - id: c
-    text: В константу рендера от уже отфильтрованного списка
-    correct: true
   - id: d
     text: В document.title
 explain: Производное не хранят.

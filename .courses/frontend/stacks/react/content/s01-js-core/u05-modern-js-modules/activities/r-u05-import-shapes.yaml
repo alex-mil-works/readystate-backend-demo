@@ -1,0 +1,26 @@
+id: r-u05-import-shapes
+kind: multi_select
+phase: revision
+tags: [modules, import, export]
+reinforces: ['L016-js-classes-modules']
+source: original
+prompt: |
+  Модуль `api.js` содержит `export function fetchUser() {}` и `export default class Client {}`.
+  Какие варианты импортируют функцию `fetchUser` или класс `Client` под их исходными именами?
+options:
+  - id: named
+    text: "`import { fetchUser } from './api.js'`"
+    correct: true
+  - id: default
+    text: "`import Client from './api.js'`"
+    correct: true
+  - id: default-braces
+    text: "`import { Client } from './api.js'`"
+  - id: named-as-default
+    text: "`import fetchUser from './api.js'`"
+  - id: require
+    text: "`const { fetchUser } = require('./api.js')` в браузерном ESM"
+  - id: side-effect-named
+    text: "`import './api.js'` затем обращение к глобальному `fetchUser`"
+explain: |
+  Именованный экспорт берут в `{ }` — так `fetchUser` сохраняет имя. Default можно назвать как угодно: `import Client from` даёт класс под исходным именем, а `import fetchUser from` тоже синтаксически корректен, но локальное имя `fetchUser` указывает на класс `Client`, не на функцию. `{ Client }` ищет именованный экспорт. `require` и side-effect import в браузерном ESM именованный экспорт не подставляют.

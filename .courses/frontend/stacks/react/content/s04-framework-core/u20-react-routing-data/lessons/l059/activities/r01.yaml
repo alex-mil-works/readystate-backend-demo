@@ -1,11 +1,24 @@
 id: r01
 kind: fix_code
 phase: revision
-prompt: Сколько событий `popstate` автоматически вызовет один успешный `history.pushState` без перехода назад или вперёд?
-starter: ""
+prompt: Единственный параметр адреса — `tag`. При выборе фильтра запишите `next` в URL через `setSearchParams`. Допустимы новая запись истории и замена текущей.
+code: |-
+  function Filters() {
+    const [searchParams, setSearchParams] = useSearchParams();
+    const tag = searchParams.get('tag') ?? '';
+    function apply(next) {
+      window.location.search = '?tag=' + next;
+    }
+    return <Chip active={tag === 'hooks'} onClick={() => apply('hooks')} />;
+  }
+starter: window.location.search = '?tag=' + next;
 accepted:
-  - "0"
-explain: Приложение должно согласовать новый адрес с экраном. Маршрутизатор обычно делает это при собственной навигации.
+  - "setSearchParams({ tag: next });"
+  - "setSearchParams({ tag: next }, { replace: true });"
+input: multiline
+check: code_fragment
+hint: Передайте сеттеру объект с ключом `tag`. Роутер обновит адрес без перезагрузки документа.
+explain: "`setSearchParams` запускает навигацию, а `searchParams.get` возвращает значение из нового адреса. Обычный переход сохраняет предыдущий фильтр в истории. Вариант с `replace: true` заменяет текущую запись. Если в URL нужны другие параметры, скопируйте их перед изменением `tag`."
 hints:
   - title: Маршрутизация и состояние в URL
-    markdown: Добавление записи и переход по истории — разные операции.
+    markdown: Адрес и экран должны описывать одно и то же состояние фильтра.

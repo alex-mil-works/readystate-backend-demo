@@ -6,21 +6,21 @@ code: |-
     const [open, setOpen] = useState(false);
     return (
       <>
+        <button onClick={() => setOpen(true)}>Открыть</button>
         <HeavyTree />
         <Dialog open={open} />
       </>
     );
   }
-question: Почему при смене `open` может перерисоваться и тяжёлое дерево?
+explain: Состояние диалога хранится в `App`. При его изменении React может снова вызвать дочерние компоненты. Если диалогом управляет только отдельная кнопка, объедините их в компонент с собственным состоянием.
+question: В профиле видно, что при открытии диалога React снова вызвал `HeavyTree`. Почему это возможно, если `open` в него не передали?
 choices:
   - id: a
-    text: State лежит в App, рендер App заново вызывает HeavyTree
+    text: Изменился `App`, который создаёт `<HeavyTree />`
     correct: true
   - id: b
-    text: Dialog всегда рендерит соседей сам
+    text: Обновление `Dialog` распространяется на соседей
   - id: c
-    text: useState в App запрещён
+    text: Изменение `open` сбрасывает ключ `HeavyTree`
   - id: d
-    text: open сравнивается по key
-explain: Граница state слишком высока. Диалог со своим state или выделенный
-  родитель не трогает HeavyTree.
+    text: "`useState` передаёт `open` всем потомкам через контекст"

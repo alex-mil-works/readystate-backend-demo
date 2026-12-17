@@ -1,7 +1,7 @@
 ---
 id: i02
 kind: insight
-title: "Не хранить вычисленное"
+title: Не хранить вычисленное
 minutes: 3
 ---
 
@@ -14,5 +14,3 @@ const visible = lessons.filter((lesson) => lesson.stageId === stageId);
 ```
 
 Держать в state стоит источник: ввод пользователя, выбор, ответ сервера. Не его проекцию.
-
-Коротко: _derived value живёт в теле рендера_.

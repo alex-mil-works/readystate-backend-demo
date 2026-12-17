@@ -4,17 +4,21 @@ phase: revision
 reinforces:
   - L001-js-values-model
 source: original
-prompt: "Пусть `const cart = { items: [{ qty: 1 }] }; let draft = cart`. Какие операции изменят исходную корзину? Варианты независимы."
+prompt: "Пусть `const cache = { users: [{ id: 1, profile: { name: 'Ada' } }] }; let draft = cache`. Какие операции изменят исходный кэш? Варианты независимы."
 options:
-  - id: qty
-    text: "`draft.items[0].qty = 3`"
+  - id: name
+    text: "`draft.users[0].profile.name = 'Grace'`"
     correct: true
   - id: push
-    text: "`draft.items.push({ sku: 'bun', qty: 1 })`"
+    text: "`draft.users.push({ id: 2, profile: { name: 'Lin' } })`"
+    correct: true
+  - id: extra-1
+    text: "`const users = [...draft.users]; users[0].profile.name = 'Lin'`"
     correct: true
   - id: copy
-    text: "`const next = { ...cart, items: cart.items.map((item) => ({ ...item })) }`"
+    text: "`const next = { ...cache, users: cache.users.map((user) => ({ ...user, profile: { ...user.profile } })) }`"
   - id: rebind
-    text: "`draft = { items: [] }`"
-explain: |
-  Запись поля и `push` идут в общий объект. Новая структура из spread и присваивание `draft = ...` исходную корзину не меняют.
+    text: "`draft = { users: [] }`"
+  - id: extra-2
+    text: "`const users = draft.users.slice(); users.pop()`"
+explain: У копии массива отдельный набор элементов, но сами объекты пользователей остаются общими. `pop()` на копии не меняет `cache.users`. Запись в общий `profile` видна и через `cache`. Присваивание нового объекта переменной `draft` меняет только её привязку.

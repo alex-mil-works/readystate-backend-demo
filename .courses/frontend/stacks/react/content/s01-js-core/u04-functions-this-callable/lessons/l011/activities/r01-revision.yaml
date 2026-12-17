@@ -2,25 +2,25 @@ id: r01
 kind: single_choice
 phase: revision
 prompt: |
-  Что из перечисленного **нельзя** сделать с arrow function?
+  Что из перечисленного **нельзя** сделать со стрелочной функцией?
 options:
   - id: a
-    text: Использовать как конструктор (`new`)
+    text: Вызвать её через `new` как конструктор
     correct: true
   - id: b
-    text: Передать как callback
+    text: Передать её как callback в другой вызов
   - id: c
-    text: Присвоить переменной
+    text: Присвоить её константе или полю объекта
   - id: d
-    text: Вернуть из другой функции
+    text: Вернуть её из другой функции
 explain: |
-  Arrow function не имеет `prototype` и `[[Construct]]` — вызов `new (() => {})` бросит TypeError.
+  У стрелки нет `[[Construct]]` и `prototype` — `new (() => {})` бросает TypeError. Как значение её по-прежнему можно передавать и возвращать.
 hints:
   - title: Три формы
     markdown: |
       - **Declaration**: `function foo() {}` — hoisting целиком.
       - **Expression**: `const foo = function() {}` — hoisting только binding.
-      - **Arrow**: `const foo = () => {}` — нет `this`, `arguments`, `new`.
+      - **Arrow**: `const foo = () => {}` — нет собственного `this`, `arguments`, `new`.
   - title: Функции — объекты
     markdown: |
       Функция — вызываемый объект с `.name`, `.length`, `.call`, `.apply`, `.bind`. Можно передавать как значение.

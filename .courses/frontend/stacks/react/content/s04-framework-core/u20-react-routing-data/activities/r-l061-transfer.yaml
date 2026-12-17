@@ -1,6 +1,9 @@
 id: r-l061-transfer
 kind: multi_select
 phase: revision
+reinforces:
+  - L061-react-state-placement
+source: original
 prompt: Какие данные обычно можно оставить внутри одного виджета, если их больше никто не использует?
 options:
   - id: a
@@ -9,11 +12,11 @@ options:
   - id: b
     text: Неотправленный поисковый черновик
     correct: true
+  - id: extra-1
+    text: Какой пункт локального списка подсвечен при навигации с клавиатуры
+    correct: true
   - id: c
     text: Общий для всего приложения язык
   - id: d
     text: Общий результат загрузки профиля для нескольких экранов
 explain: Владельца выбирают по кругу потребителей и сроку жизни значения.
-reinforces:
-  - L061-react-state-placement
-source: original

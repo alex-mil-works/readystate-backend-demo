@@ -1,6 +1,9 @@
 id: r-l110-transfer
 kind: multi_select
 phase: revision
+reinforces:
+  - L110-render-csr-ssr
+source: original
 prompt: Какие данные разумно передать для воспроизводимого первого рендера?
 options:
   - id: a
@@ -9,11 +12,13 @@ options:
   - id: b
     text: Снимок показанного списка заказов без закрытых полей
     correct: true
+  - id: extra-1
+    text: Тот же часовой пояс, который сервер использовал для вывода дат
+    correct: true
   - id: c
     text: Секрет подписи серверной сессии
   - id: d
     text: Новый случайный ID, созданный отдельно на клиенте
+  - id: extra-2
+    text: Текущее клиентское время вместо показанного сервером момента
 explain: Первый рендер использует общие данные. Всё отправленное в браузер доступно клиенту.
-reinforces:
-  - L110-render-csr-ssr
-source: original

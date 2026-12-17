@@ -1,53 +1,25 @@
 ---
 id: i01
 kind: insight
-title: var, let и const
+title: "Область видимости var, let и const"
 minutes: 4
 ---
 
-# Три способа объявить переменную
+# Область видимости var, let и const
 
-## `var` — function scope
-
-`var` видна во всей функции, независимо от блока, где объявлена:
+Внутри функции переменная `var` доступна за пределами блока, в котором её объявили. У `let` и `const` область видимости ограничена блоком (block scope).
 
 ```js
-function example() {
-  if (true) {
-    var x = 1;
+function showTotal(hasDiscount) {
+  if (hasDiscount) {
+    var rate = 0.1;
+    const label = 'Скидка';
   }
-  console.log(x); // 1 — var не ограничен блоком if
+  console.log(rate);  // 0.1 или undefined
+  console.log(label); // ReferenceError
 }
 ```
 
-Это counter-intuitive: `x` «утекает» из блока `if` наружу.
+Привязка `rate` существует во всей функции (function scope). Если условие ложно, присваивание пропускается. Переменная `label` доступна только внутри `if`.
 
-## `let` — block scope
-
-`let` ограничена ближайшим блоком `{}`:
-
-```js
-function example() {
-  if (true) {
-    let y = 2;
-  }
-  console.log(y); // ReferenceError — y не видна за пределами if
-}
-```
-
-## `const` — block scope + нельзя переприсвоить
-
-`const` работает как `let`, но запрещает переприсваивание binding:
-
-```js
-const z = 3;
-z = 4; // TypeError: Assignment to constant variable
-```
-
-Помните из U01: `const` не делает объект immutable — он фиксирует **ссылку**, не содержимое.
-
-## Что выбирать в продуктовом коде
-
-1. **`const`** по умолчанию — ясный сигнал «binding не меняется».
-2. **`let`** — когда нужно переприсваивание (счётчики, аккумуляторы).
-3. **`var`** — в новом коде почти не нужен. Если видите `var`, это legacy или осознанное решение (например, function-scope scoping в скриптах без модулей).
+Начните с `const`. Используйте `let`, если переменной предстоит присваивать новые значения. Повторное присваивание переменной `const` вызовет `TypeError`, но у связанного с ней объекта по-прежнему можно менять свойства. При чтении старого кода с `var` проверьте, какие обработчики разделяют одну переменную.

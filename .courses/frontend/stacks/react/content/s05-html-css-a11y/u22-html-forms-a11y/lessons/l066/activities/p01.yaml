@@ -13,4 +13,8 @@ options:
     text: '`tabindex="0"`'
   - id: d
     text: "`aria-describedby` без имени"
-explain: Описание дополняет имя. Порядок фокуса не задаёт текст действия.
+  - id: extra-1
+    text: '`aria-hidden="true"` на самой кнопке'
+  - id: extra-2
+    text: '`role="button"` на кнопке с иконкой'
+explain: Используйте `aria-label` или свяжите кнопку с подходящим видимым текстом через `aria-labelledby`. Описание, роль и порядок фокуса сами имени не задают.

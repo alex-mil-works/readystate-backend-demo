@@ -1,17 +1,21 @@
 id: r-u01-typeof-null
 kind: single_choice
 phase: revision
-tags: [typeof, 'null', primitives]
-reinforces: ['L002-js-typeof-primitives']
+tags:
+  - typeof
+  - "null"
+  - primitives
+reinforces:
+  - L002-js-typeof-primitives
 source: original
 prompt: |
   Что вернёт `typeof null`?
 options:
-  - id: a
-    text: '"null"'
   - id: b
     text: '"object"'
     correct: true
+  - id: a
+    text: '"null"'
   - id: c
     text: '"undefined"'
   - id: d

@@ -1,8 +1,14 @@
 id: r-u03-function-vs-block
 kind: single_choice
 phase: revision
-tags: [scope, var, let, block]
-reinforces: ['L008-js-lexical-scope-tdz', 'L010-js-var-let-const-loops']
+tags:
+  - scope
+  - var
+  - let
+  - block
+reinforces:
+  - L008-js-lexical-scope-tdz
+  - L010-js-var-let-const-loops
 source: original
 prompt: |
   ```js
@@ -13,13 +19,13 @@ prompt: |
   ```
   Что произойдёт?
 options:
-  - id: a
-    text: '1, 2'
   - id: b
-    text: '1, затем ReferenceError для b'
+    text: 1, затем ReferenceError для b
     correct: true
+  - id: a
+    text: 1, 2
   - id: c
-    text: 'undefined, undefined'
+    text: undefined, undefined
   - id: d
     text: ReferenceError для обоих
 explain: |

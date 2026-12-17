@@ -1,0 +1,27 @@
+id: r-u01-form-defaults
+kind: fix_code
+phase: revision
+tags: [nullish, forms, defaults]
+reinforces: ['L003-js-equality-and-defaults']
+source: original
+prompt: |
+  В настройках формы нужно сохранить явный `0` и пустую строку. Сейчас оба значения затираются. Замените оба оператора на `??`. Сохраните имена `label` и `pageSize`.
+code: |
+  function formDefaults({ title, limit }) {
+    const label = title || 'Untitled';
+    const pageSize = limit || 20;
+    return { label, pageSize };
+  }
+starter: |
+  const label = title || 'Untitled';
+  const pageSize = limit || 20;
+accepted:
+  - |
+    const label = title ?? 'Untitled';
+    const pageSize = limit ?? 20;
+input: multiline
+check: code_fragment
+hint: |
+  Нужен оператор, который подставляет запасное значение только для `null` и `undefined`.
+explain: |
+  `||` считает ложными `0` и `''`, поэтому форма теряет допустимые значения. `??` подставляет запас только при `null` или `undefined`.

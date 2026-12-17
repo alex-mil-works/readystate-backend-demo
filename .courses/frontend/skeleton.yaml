@@ -5,23 +5,23 @@ stages:
     title: Ядро языка JavaScript
     titleEn: JavaScript Language Core
   - id: S02
-    title: Async JS и runtime браузера
+    title: Асинхронный JavaScript и среда браузера
     titleEn: Async JS & Browser Runtime
   - id: S03
-    title: TypeScript для frontend
+    title: TypeScript для фронтенда
     titleEn: TypeScript for Frontend
   - id: S04
-    title: Framework core
+    title: Основы UI-фреймворка
     titleEn: Framework Core
   - id: S05
-    title: HTML, CSS и accessible UI
+    title: HTML, CSS и доступность интерфейса
     titleEn: HTML, CSS & Accessible UI
   - id: S06
-    title: Tooling, VCS и тесты
+    title: Инструменты разработки, Git и тесты
     titleEn: Tooling, VCS & Testing
   - id: S07
-    title: Сеть, security и auth
+    title: Сеть, безопасность и аутентификация
     titleEn: Network, Security & Auth
   - id: S08
-    title: Performance, rendering и platform
+    title: Производительность, рендеринг и веб-платформа
     titleEn: Performance, Rendering & Platform
